@@ -1,0 +1,25 @@
+{
+  "timestamp": "2026-12-21T12:15:21.857425+00:00",
+  "power": "battery",
+  "sensors": [
+    "emi0:RAPL_Package0_PKG",
+    "emi0:RAPL_Package0_DRAM",
+    "emi0:RAPL_Package0_PP0",
+    "emi0:RAPL_Package0_PP1",
+    "gpu:energy_j",
+    "gpu:power_w",
+    "gpu:temperature_c",
+    "gpu:clock_mhz",
+    "host:cpu_s",
+    "battery:power_w",
+    "battery:percent"
+  ],
+  "sensor_errors": {},
+  "errors": [],
+  "seconds": [
+    45,
+    75
+  ],
+  "power_scheme": "Power Scheme GUID: 4773ea57-c9c5-4064-bed3-cabc789e8a98  (Acer)",
+  "nvidia": "name, driver_version, pstate\nNVIDIA GeForce RTX 5070 Ti Laptop GPU, 610.91, P8"
+}

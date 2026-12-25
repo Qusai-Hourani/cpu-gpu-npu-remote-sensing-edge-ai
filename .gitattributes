@@ -1,0 +1,2 @@
+# Store every file exactly as it is, so that checksums do not change between systems.
+* -text

@@ -1,0 +1,14 @@
+# Data, models and environments are not part of the repository
+/data/
+/models_converged/
+/onnx_models_converged_3datasets/
+*_env/
+__pycache__/
+*.pyc
+*.npy
+# New runs write here. Only the split lists are part of the repository
+/benchmark/results_new/*
+!/benchmark/results_new/t3_splits/
+!/benchmark/results_new/t4_splits/
+*.pth
+*.onnx

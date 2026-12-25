@@ -1,0 +1,786 @@
+tile_a,tile_b,link,overlap_fraction_estimate,evidence
+HSRS-SC/HSI/agriculture/agriculture_001.tif,HSRS-SC/HSI/building/building_001.tif,same_pixels,0.4335,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_006.tif,HSRS-SC/HSI/building/building_006.tif,same_pixels,0.2587,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_007.tif,HSRS-SC/HSI/building/building_013.tif,same_pixels,0.0932,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_008.tif,HSRS-SC/HSI/building/building_011.tif,same_pixels,0.0272,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_009.tif,HSRS-SC/HSI/building/building_007.tif,same_pixels,0.163,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_010.tif,HSRS-SC/HSI/building/building_009.tif,same_pixels,0.354,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_010.tif,HSRS-SC/HSI/building/building_012.tif,same_pixels,0.042,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_011.tif,HSRS-SC/HSI/agriculture/agriculture_314.tif,same_ground_rot180,0.0609,"4 keypoints, pass 2 or 3, NCC 0.82"
+HSRS-SC/HSI/agriculture/agriculture_011.tif,HSRS-SC/HSI/building/building_014.tif,same_pixels,0.2067,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_013.tif,HSRS-SC/HSI/agriculture/agriculture_267.tif,same_ground_rot180,0.0768,"5 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_013.tif,HSRS-SC/HSI/building/building_015.tif,same_pixels,0.0705,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_014.tif,HSRS-SC/HSI/agriculture/agriculture_264.tif,same_ground_rot180,0.0998,"9 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_015.tif,HSRS-SC/HSI/building/building_019.tif,same_pixels,0.0151,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_022.tif,HSRS-SC/HSI/agriculture/agriculture_257.tif,same_ground_rot180,0.598,"143 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_022.tif,HSRS-SC/HSI/building/building_138.tif,same_ground_rot180,0.2374,"36 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_029.tif,HSRS-SC/HSI/building/building_021.tif,same_pixels,0.6564,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_032.tif,HSRS-SC/HSI/building/building_020.tif,same_pixels,0.0991,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_032.tif,HSRS-SC/HSI/building/building_022.tif,same_pixels,0.1165,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_033.tif,HSRS-SC/HSI/building/building_022.tif,same_pixels,0.0793,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_033.tif,HSRS-SC/HSI/building/building_023.tif,same_pixels,0.0952,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_034.tif,HSRS-SC/HSI/building/building_023.tif,same_pixels,0.0656,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_035.tif,HSRS-SC/HSI/building/building_020.tif,same_pixels,0.234,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_036.tif,HSRS-SC/HSI/building/building_020.tif,same_pixels,0.005,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_036.tif,HSRS-SC/HSI/building/building_022.tif,same_pixels,0.2966,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_036.tif,HSRS-SC/HSI/building/building_024.tif,same_pixels,0.003,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_037.tif,HSRS-SC/HSI/agriculture/agriculture_041.tif,same_pixels,0.0053,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_038.tif,HSRS-SC/HSI/building/building_023.tif,same_pixels,0.1763,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_039.tif,HSRS-SC/HSI/agriculture/agriculture_042.tif,same_pixels,0.0651,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_039.tif,HSRS-SC/HSI/building/building_024.tif,same_pixels,0.2905,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_039.tif,HSRS-SC/HSI/building/building_025.tif,same_pixels,0.33,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_040.tif,HSRS-SC/HSI/agriculture/agriculture_043.tif,same_pixels,0.1052,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_040.tif,HSRS-SC/HSI/agriculture/agriculture_248.tif,same_ground_rot180,0.8723,"106 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_041.tif,HSRS-SC/HSI/building/building_026.tif,same_pixels,0.1102,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_041.tif,HSRS-SC/HSI/building/building_027.tif,same_pixels,0.4256,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_041.tif,HSRS-SC/HSI/building/building_028.tif,same_pixels,0.1855,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_042.tif,HSRS-SC/HSI/agriculture/agriculture_046.tif,touching,0.0,edge continuity score 1.50
+HSRS-SC/HSI/agriculture/agriculture_042.tif,HSRS-SC/HSI/building/building_025.tif,same_pixels,0.1368,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_042.tif,HSRS-SC/HSI/building/building_032.tif,same_pixels,0.0343,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_043.tif,HSRS-SC/HSI/agriculture/agriculture_248.tif,same_ground_rot180,0.0703,"5 keypoints, pass 2 or 3, NCC 0.79"
+HSRS-SC/HSI/agriculture/agriculture_044.tif,HSRS-SC/HSI/building/building_025.tif,same_pixels,0.0806,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_044.tif,HSRS-SC/HSI/building/building_028.tif,same_pixels,0.3996,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_044.tif,HSRS-SC/HSI/building/building_031.tif,same_pixels,0.0451,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_045.tif,HSRS-SC/HSI/building/building_030.tif,same_pixels,0.2023,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_045.tif,HSRS-SC/HSI/building/building_032.tif,same_pixels,0.1954,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_045.tif,HSRS-SC/HSI/building/building_033.tif,same_pixels,0.108,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_046.tif,HSRS-SC/HSI/building/building_030.tif,same_pixels,0.0372,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_046.tif,HSRS-SC/HSI/building/building_032.tif,same_pixels,0.0581,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_047.tif,HSRS-SC/HSI/building/building_029.tif,same_pixels,0.6303,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_049.tif,HSRS-SC/HSI/building/building_031.tif,same_pixels,0.0028,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_049.tif,HSRS-SC/HSI/building/building_033.tif,same_pixels,0.0449,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_050.tif,HSRS-SC/HSI/building/building_034.tif,same_pixels,0.0288,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_053.tif,HSRS-SC/HSI/agriculture/agriculture_243.tif,same_ground_rot180,0.9219,"161 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_053.tif,HSRS-SC/HSI/building/building_034.tif,same_pixels,0.0469,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_053.tif,HSRS-SC/HSI/idle region/idle region_190.tif,same_ground_rot180,0.0329,"9 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_057.tif,HSRS-SC/HSI/agriculture/agriculture_241.tif,same_ground_rot180,0.9019,"335 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_058.tif,HSRS-SC/HSI/agriculture/agriculture_238.tif,same_ground_rot180,0.158,"18 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_058.tif,HSRS-SC/HSI/building/building_035.tif,same_pixels,0.1266,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_059.tif,HSRS-SC/HSI/building/building_035.tif,same_pixels,0.0316,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_060.tif,HSRS-SC/HSI/agriculture/agriculture_234.tif,same_ground_rot180,0.4502,"109 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_060.tif,HSRS-SC/HSI/agriculture/agriculture_238.tif,same_ground_rot180,0.3565,"83 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_061.tif,HSRS-SC/HSI/agriculture/agriculture_232.tif,same_ground_rot180,0.0848,"6 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_062.tif,HSRS-SC/HSI/agriculture/agriculture_231.tif,same_ground_rot180,0.5481,"148 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_062.tif,HSRS-SC/HSI/agriculture/agriculture_232.tif,same_ground_rot180,0.3123,"62 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_065.tif,HSRS-SC/HSI/water/water_032.tif,same_pixels,0.194,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_066.tif,HSRS-SC/HSI/agriculture/agriculture_219.tif,same_ground_rot180,0.887,"185 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_067.tif,HSRS-SC/HSI/water/water_034.tif,same_pixels,0.6637,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_069.tif,HSRS-SC/HSI/agriculture/agriculture_218.tif,same_ground_rot180,0.9347,"167 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_073.tif,HSRS-SC/HSI/building/building_037.tif,same_pixels,0.0368,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_076.tif,HSRS-SC/HSI/building/building_039.tif,same_pixels,0.1416,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_076.tif,HSRS-SC/HSI/building/building_128.tif,same_ground_rot180,0.1312,"6 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_078.tif,HSRS-SC/HSI/building/building_038.tif,same_pixels,0.1572,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_080.tif,HSRS-SC/HSI/building/building_039.tif,same_pixels,0.2835,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_080.tif,HSRS-SC/HSI/building/building_128.tif,same_ground_rot180,0.1836,"38 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_081.tif,HSRS-SC/HSI/building/building_038.tif,same_pixels,0.0031,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_082.tif,HSRS-SC/HSI/building/building_040.tif,same_pixels,0.0775,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_082.tif,HSRS-SC/HSI/building/building_042.tif,same_pixels,0.0038,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_083.tif,HSRS-SC/HSI/building/building_040.tif,same_pixels,0.2305,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_084.tif,HSRS-SC/HSI/building/building_042.tif,same_pixels,0.0081,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_085.tif,HSRS-SC/HSI/agriculture/agriculture_209.tif,same_ground_rot180,0.2847,"59 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_086.tif,HSRS-SC/HSI/building/building_041.tif,same_pixels,0.1224,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_088.tif,HSRS-SC/HSI/building/building_042.tif,same_pixels,0.0208,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_088.tif,HSRS-SC/HSI/building/building_044.tif,same_pixels,0.231,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_089.tif,HSRS-SC/HSI/building/building_045.tif,same_pixels,0.2341,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_092.tif,HSRS-SC/HSI/building/building_044.tif,same_pixels,0.0095,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_094.tif,HSRS-SC/HSI/agriculture/agriculture_207.tif,same_ground_rot180,0.0891,"12 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_095.tif,HSRS-SC/HSI/building/building_051.tif,same_pixels,0.0041,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_096.tif,HSRS-SC/HSI/building/building_048.tif,same_pixels,0.0586,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_097.tif,HSRS-SC/HSI/building/building_047.tif,same_pixels,0.1887,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_098.tif,HSRS-SC/HSI/building/building_046.tif,same_pixels,0.127,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_099.tif,HSRS-SC/HSI/building/building_047.tif,same_pixels,0.0601,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_099.tif,HSRS-SC/HSI/building/building_049.tif,same_pixels,0.2547,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_100.tif,HSRS-SC/HSI/building/building_051.tif,same_pixels,0.4948,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_101.tif,HSRS-SC/HSI/building/building_056.tif,same_pixels,0.1553,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_102.tif,HSRS-SC/HSI/building/building_056.tif,same_pixels,0.2568,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_103.tif,HSRS-SC/HSI/building/building_053.tif,same_pixels,0.0018,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_103.tif,HSRS-SC/HSI/building/building_054.tif,same_pixels,0.171,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_103.tif,HSRS-SC/HSI/building/building_055.tif,same_pixels,0.2579,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_104.tif,HSRS-SC/HSI/building/building_056.tif,same_pixels,0.0052,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_104.tif,HSRS-SC/HSI/building/building_057.tif,same_pixels,0.0612,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_104.tif,HSRS-SC/HSI/building/building_059.tif,same_pixels,0.0488,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_105.tif,HSRS-SC/HSI/building/building_062.tif,same_pixels,0.0212,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_105.tif,HSRS-SC/HSI/building/building_063.tif,same_pixels,0.012,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_106.tif,HSRS-SC/HSI/building/building_064.tif,same_pixels,0.1541,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_107.tif,HSRS-SC/HSI/agriculture/agriculture_196.tif,same_ground_rot180,0.1267,"15 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_107.tif,HSRS-SC/HSI/building/building_060.tif,same_pixels,0.0037,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_110.tif,HSRS-SC/HSI/building/building_067.tif,same_pixels,0.0093,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_111.tif,HSRS-SC/HSI/building/building_067.tif,same_pixels,0.0858,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_111.tif,HSRS-SC/HSI/building/building_068.tif,same_pixels,0.0603,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_113.tif,HSRS-SC/HSI/building/building_070.tif,same_pixels,0.1606,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_114.tif,HSRS-SC/HSI/building/building_073.tif,same_pixels,0.1424,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_119.tif,HSRS-SC/HSI/agriculture/agriculture_181.tif,same_ground_rot180,0.8589,"300 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_119.tif,HSRS-SC/HSI/building/building_082.tif,same_pixels,0.0797,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_120.tif,HSRS-SC/HSI/building/building_078.tif,same_pixels,0.0144,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_120.tif,HSRS-SC/HSI/building/building_079.tif,same_pixels,0.3658,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_126.tif,HSRS-SC/HSI/building/building_083.tif,same_pixels,0.2702,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_129.tif,HSRS-SC/HSI/building/building_084.tif,same_pixels,0.0092,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_136.tif,HSRS-SC/HSI/agriculture/agriculture_170.tif,same_ground_rot180,0.7766,"251 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_136.tif,HSRS-SC/HSI/building/building_085.tif,same_pixels,0.0379,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_139.tif,HSRS-SC/HSI/agriculture/agriculture_161.tif,same_ground_rot180,0.1996,"39 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_139.tif,HSRS-SC/HSI/agriculture/agriculture_162.tif,same_ground_rot180,0.2008,"46 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_139.tif,HSRS-SC/HSI/idle region/idle region_048.tif,same_pixels,0.0205,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_140.tif,HSRS-SC/HSI/agriculture/agriculture_141.tif,same_pixels,0.0039,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_140.tif,HSRS-SC/HSI/agriculture/agriculture_429.tif,same_ground_rot180,0.3726,"151 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_140.tif,HSRS-SC/HSI/idle region/idle region_131.tif,same_pixels,0.1373,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_140.tif,HSRS-SC/HSI/idle region/idle region_271.tif,same_ground_rot180,0.2,"122 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_141.tif,HSRS-SC/HSI/agriculture/agriculture_424.tif,same_ground_rot180,0.5263,"190 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_141.tif,HSRS-SC/HSI/agriculture/agriculture_425.tif,same_ground_rot180,0.236,"58 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_142.tif,HSRS-SC/HSI/agriculture/agriculture_144.tif,same_pixels,0.0019,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_142.tif,HSRS-SC/HSI/agriculture/agriculture_424.tif,same_ground_rot180,0.3399,"100 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_142.tif,HSRS-SC/HSI/idle region/idle region_133.tif,same_pixels,0.0177,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_143.tif,HSRS-SC/HSI/idle region/idle region_136.tif,same_pixels,0.0546,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_144.tif,HSRS-SC/HSI/agriculture/agriculture_415.tif,same_ground_rot180,0.0988,"4 keypoints, pass 2 or 3, NCC 0.76"
+HSRS-SC/HSI/agriculture/agriculture_144.tif,HSRS-SC/HSI/agriculture/agriculture_417.tif,same_ground_rot180,0.7146,"229 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_144.tif,HSRS-SC/HSI/agriculture/agriculture_424.tif,same_ground_rot180,0.0992,"9 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_145.tif,HSRS-SC/HSI/agriculture/agriculture_415.tif,same_ground_rot180,0.4847,"127 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_145.tif,HSRS-SC/HSI/agriculture/agriculture_417.tif,same_ground_rot180,0.1329,"22 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_146.tif,HSRS-SC/HSI/agriculture/agriculture_148.tif,touching,0.0,edge continuity score 1.71
+HSRS-SC/HSI/agriculture/agriculture_146.tif,HSRS-SC/HSI/agriculture/agriculture_410.tif,same_ground_rot180,0.4719,"191 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_146.tif,HSRS-SC/HSI/agriculture/agriculture_415.tif,same_ground_rot180,0.1699,"58 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_146.tif,HSRS-SC/HSI/agriculture/agriculture_416.tif,same_ground_rot180,0.0719,"8 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_147.tif,HSRS-SC/HSI/agriculture/agriculture_410.tif,same_ground_rot180,0.2239,"54 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_147.tif,HSRS-SC/HSI/agriculture/agriculture_415.tif,same_ground_rot180,0.094,"18 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_147.tif,HSRS-SC/HSI/idle region/idle region_139.tif,same_pixels,0.007,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_148.tif,HSRS-SC/HSI/agriculture/agriculture_151.tif,touching,0.0,edge continuity score 1.54
+HSRS-SC/HSI/agriculture/agriculture_148.tif,HSRS-SC/HSI/agriculture/agriculture_409.tif,same_ground_rot180,0.4449,"134 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_148.tif,HSRS-SC/HSI/agriculture/agriculture_410.tif,same_ground_rot180,0.2105,"96 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_148.tif,HSRS-SC/HSI/agriculture/agriculture_411.tif,same_ground_rot180,0.0829,"13 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_149.tif,HSRS-SC/HSI/agriculture/agriculture_409.tif,same_ground_rot180,0.2006,"34 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_149.tif,HSRS-SC/HSI/agriculture/agriculture_410.tif,same_ground_rot180,0.11,"17 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_150.tif,HSRS-SC/HSI/idle region/idle region_140.tif,same_pixels,0.0034,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_151.tif,HSRS-SC/HSI/agriculture/agriculture_406.tif,same_ground_rot180,0.4011,"109 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_151.tif,HSRS-SC/HSI/agriculture/agriculture_407.tif,same_ground_rot180,0.1313,"6 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_151.tif,HSRS-SC/HSI/agriculture/agriculture_409.tif,same_ground_rot180,0.239,"33 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_152.tif,HSRS-SC/HSI/agriculture/agriculture_406.tif,same_ground_rot180,0.1992,"20 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_152.tif,HSRS-SC/HSI/agriculture/agriculture_409.tif,same_ground_rot180,0.1056,"14 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_154.tif,HSRS-SC/HSI/agriculture/agriculture_406.tif,same_ground_rot180,0.0431,"12 keypoints, pass 2 or 3, NCC 0.89"
+HSRS-SC/HSI/agriculture/agriculture_157.tif,HSRS-SC/HSI/building/building_090.tif,same_pixels,0.0247,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_158.tif,HSRS-SC/HSI/building/building_091.tif,same_pixels,0.0464,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_159.tif,HSRS-SC/HSI/agriculture/agriculture_163.tif,same_pixels,0.0068,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_159.tif,HSRS-SC/HSI/building/building_091.tif,same_pixels,0.0069,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_160.tif,HSRS-SC/HSI/building/building_094.tif,same_pixels,0.1871,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_163.tif,HSRS-SC/HSI/building/building_091.tif,same_pixels,0.0037,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_163.tif,HSRS-SC/HSI/building/building_092.tif,same_pixels,0.0138,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_165.tif,HSRS-SC/HSI/agriculture/agriculture_398.tif,same_ground_rot180,0.5755,"133 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_165.tif,HSRS-SC/HSI/building/building_093.tif,same_pixels,0.1434,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_165.tif,HSRS-SC/HSI/building/building_095.tif,same_pixels,0.0938,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_165.tif,HSRS-SC/HSI/building/building_197.tif,same_ground_rot180,0.1078,"4 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_166.tif,HSRS-SC/HSI/agriculture/agriculture_396.tif,same_ground_rot180,0.751,"111 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_166.tif,HSRS-SC/HSI/building/building_095.tif,same_pixels,0.2498,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_166.tif,HSRS-SC/HSI/building/building_097.tif,same_pixels,0.0516,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_167.tif,HSRS-SC/HSI/building/building_092.tif,same_pixels,0.0734,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_167.tif,HSRS-SC/HSI/building/building_094.tif,same_pixels,0.1046,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_168.tif,HSRS-SC/HSI/building/building_096.tif,same_pixels,0.1645,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_171.tif,HSRS-SC/HSI/agriculture/agriculture_394.tif,same_ground_rot180,0.9038,"154 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_171.tif,HSRS-SC/HSI/building/building_097.tif,same_pixels,0.2357,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_172.tif,HSRS-SC/HSI/building/building_096.tif,same_pixels,0.0575,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_172.tif,HSRS-SC/HSI/building/building_098.tif,same_pixels,0.061,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_175.tif,HSRS-SC/HSI/building/building_099.tif,same_pixels,0.4696,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_176.tif,HSRS-SC/HSI/building/building_099.tif,same_pixels,0.0993,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_177.tif,HSRS-SC/HSI/building/building_097.tif,same_pixels,0.0565,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_177.tif,HSRS-SC/HSI/building/building_098.tif,same_pixels,0.1904,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_178.tif,HSRS-SC/HSI/agriculture/agriculture_392.tif,same_ground_rot180,0.6655,"149 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_178.tif,HSRS-SC/HSI/building/building_100.tif,same_pixels,0.0663,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_179.tif,HSRS-SC/HSI/agriculture/agriculture_392.tif,same_ground_rot180,0.3009,"58 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_179.tif,HSRS-SC/HSI/building/building_100.tif,same_pixels,0.1865,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_180.tif,HSRS-SC/HSI/building/building_101.tif,same_pixels,0.0012,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_181.tif,HSRS-SC/HSI/building/building_082.tif,same_ground_rot180,0.0857,"16 keypoints, pass 2 or 3, NCC 0.69"
+HSRS-SC/HSI/agriculture/agriculture_181.tif,HSRS-SC/HSI/building/building_102.tif,same_pixels,0.0579,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_182.tif,HSRS-SC/HSI/agriculture/agriculture_390.tif,same_ground_rot180,0.0641,"4 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_183.tif,HSRS-SC/HSI/building/building_080.tif,same_ground_rot180,0.4139,"101 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_185.tif,HSRS-SC/HSI/building/building_104.tif,same_pixels,0.2179,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_186.tif,HSRS-SC/HSI/agriculture/agriculture_386.tif,same_ground_rot180,0.3131,"95 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_188.tif,HSRS-SC/HSI/agriculture/agriculture_383.tif,same_ground_rot180,0.1295,"38 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_188.tif,HSRS-SC/HSI/agriculture/agriculture_384.tif,same_ground_rot180,0.7983,"291 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_189.tif,HSRS-SC/HSI/building/building_110.tif,same_pixels,0.0555,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_194.tif,HSRS-SC/HSI/agriculture/agriculture_377.tif,same_ground_rot180,0.1489,"29 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_194.tif,HSRS-SC/HSI/agriculture/agriculture_378.tif,same_ground_rot180,0.7543,"324 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_195.tif,HSRS-SC/HSI/agriculture/agriculture_371.tif,same_ground_rot180,0.1155,"12 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_195.tif,HSRS-SC/HSI/agriculture/agriculture_377.tif,same_ground_rot180,0.7649,"178 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_196.tif,HSRS-SC/HSI/building/building_114.tif,same_pixels,0.0311,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_198.tif,HSRS-SC/HSI/agriculture/agriculture_371.tif,same_ground_rot180,0.7865,"78 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_199.tif,HSRS-SC/HSI/building/building_113.tif,same_pixels,0.0243,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_200.tif,HSRS-SC/HSI/agriculture/agriculture_369.tif,same_ground_rot180,0.7607,"168 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_201.tif,HSRS-SC/HSI/building/building_115.tif,same_pixels,0.0479,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_202.tif,HSRS-SC/HSI/building/building_118.tif,same_pixels,0.0774,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_203.tif,HSRS-SC/HSI/building/building_117.tif,same_pixels,0.1139,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_204.tif,HSRS-SC/HSI/building/building_117.tif,same_pixels,0.0607,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_206.tif,HSRS-SC/HSI/building/building_120.tif,same_pixels,0.1035,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_207.tif,HSRS-SC/HSI/building/building_045.tif,same_ground_rot180,0.15,"14 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_207.tif,HSRS-SC/HSI/building/building_121.tif,same_pixels,0.0774,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_212.tif,HSRS-SC/HSI/building/building_123.tif,same_pixels,0.0345,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_213.tif,HSRS-SC/HSI/agriculture/agriculture_358.tif,same_ground_rot180,0.2087,"17 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_213.tif,HSRS-SC/HSI/building/building_123.tif,same_pixels,0.0167,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_213.tif,HSRS-SC/HSI/building/building_124.tif,same_pixels,0.0445,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_213.tif,HSRS-SC/HSI/building/building_174.tif,same_ground_rot180,0.1464,"18 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_214.tif,HSRS-SC/HSI/building/building_125.tif,same_pixels,0.0063,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_215.tif,HSRS-SC/HSI/agriculture/agriculture_351.tif,same_ground_rot180,0.3501,"25 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_216.tif,HSRS-SC/HSI/agriculture/agriculture_346.tif,same_ground_rot180,0.081,"11 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_216.tif,HSRS-SC/HSI/agriculture/agriculture_351.tif,same_ground_rot180,0.0501,"6 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_220.tif,HSRS-SC/HSI/agriculture/agriculture_338.tif,same_ground_rot180,0.3692,"68 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_220.tif,HSRS-SC/HSI/agriculture/agriculture_339.tif,same_ground_rot180,0.4116,"84 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_220.tif,HSRS-SC/HSI/building/building_130.tif,same_pixels,0.1769,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_220.tif,HSRS-SC/HSI/building/building_167.tif,same_ground_rot180,0.132,"15 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_221.tif,HSRS-SC/HSI/agriculture/agriculture_339.tif,same_ground_rot180,0.2992,"84 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_222.tif,HSRS-SC/HSI/agriculture/agriculture_342.tif,same_ground_rot180,0.8059,"225 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_224.tif,HSRS-SC/HSI/idle region/idle region_145.tif,same_pixels,0.1861,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_224.tif,HSRS-SC/HSI/idle region/idle region_146.tif,same_pixels,0.0476,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_227.tif,HSRS-SC/HSI/agriculture/agriculture_330.tif,same_ground_rot180,0.1647,"22 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_227.tif,HSRS-SC/HSI/agriculture/agriculture_331.tif,same_ground_rot180,0.3463,"89 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_227.tif,HSRS-SC/HSI/agriculture/agriculture_333.tif,same_ground_rot180,0.4038,"78 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_228.tif,HSRS-SC/HSI/idle region/idle region_147.tif,same_pixels,0.2983,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_228.tif,HSRS-SC/HSI/water/water_041.tif,same_pixels,0.0461,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_229.tif,HSRS-SC/HSI/agriculture/agriculture_230.tif,touching,0.0,edge continuity score 1.48
+HSRS-SC/HSI/agriculture/agriculture_229.tif,HSRS-SC/HSI/agriculture/agriculture_329.tif,same_ground_rot180,0.3398,"67 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_229.tif,HSRS-SC/HSI/agriculture/agriculture_330.tif,same_ground_rot180,0.4687,"95 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_229.tif,HSRS-SC/HSI/building/building_165.tif,same_ground_rot180,0.0488,"4 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_230.tif,HSRS-SC/HSI/agriculture/agriculture_327.tif,same_ground_rot180,0.9621,"154 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_231.tif,HSRS-SC/HSI/agriculture/agriculture_232.tif,touching,0.0,edge continuity score 1.64
+HSRS-SC/HSI/agriculture/agriculture_233.tif,HSRS-SC/HSI/building/building_132.tif,same_pixels,0.0221,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_234.tif,HSRS-SC/HSI/building/building_036.tif,same_ground_rot180,0.2213,"13 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_235.tif,HSRS-SC/HSI/idle region/idle region_180.tif,same_pixels,0.0582,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_236.tif,HSRS-SC/HSI/idle region/idle region_181.tif,same_pixels,0.057,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_242.tif,HSRS-SC/HSI/idle region/idle region_190.tif,same_pixels,0.0179,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_243.tif,HSRS-SC/HSI/idle region/idle region_190.tif,same_pixels,0.0434,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_244.tif,HSRS-SC/HSI/building/building_133.tif,same_pixels,0.0527,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_245.tif,HSRS-SC/HSI/building/building_133.tif,same_pixels,0.0898,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_246.tif,HSRS-SC/HSI/agriculture/agriculture_314.tif,same_ground_rot180,0.074,"12 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_246.tif,HSRS-SC/HSI/agriculture/agriculture_316.tif,same_ground_rot180,0.8044,"332 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_247.tif,HSRS-SC/HSI/agriculture/agriculture_314.tif,same_ground_rot180,0.3115,"90 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_247.tif,HSRS-SC/HSI/idle region/idle region_199.tif,same_pixels,0.0378,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_249.tif,HSRS-SC/HSI/building/building_162.tif,same_ground_rot180,0.1473,"21 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_251.tif,HSRS-SC/HSI/agriculture/agriculture_309.tif,same_ground_rot180,0.1641,"56 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_251.tif,HSRS-SC/HSI/agriculture/agriculture_310.tif,same_ground_rot180,0.3251,"64 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_252.tif,HSRS-SC/HSI/agriculture/agriculture_309.tif,same_ground_rot180,0.0678,"7 keypoints, pass 2 or 3, NCC 0.90"
+HSRS-SC/HSI/agriculture/agriculture_254.tif,HSRS-SC/HSI/building/building_135.tif,same_pixels,0.0635,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_254.tif,HSRS-SC/HSI/idle region/idle region_204.tif,same_pixels,0.0196,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_256.tif,HSRS-SC/HSI/agriculture/agriculture_306.tif,same_ground_rot180,0.4154,"95 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_256.tif,HSRS-SC/HSI/building/building_136.tif,same_pixels,0.2508,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_256.tif,HSRS-SC/HSI/building/building_160.tif,same_ground_rot180,0.174,"13 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_257.tif,HSRS-SC/HSI/building/building_138.tif,same_pixels,0.1958,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_258.tif,HSRS-SC/HSI/building/building_138.tif,same_pixels,0.1423,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_260.tif,HSRS-SC/HSI/building/building_137.tif,same_pixels,0.0278,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_262.tif,HSRS-SC/HSI/building/building_143.tif,same_pixels,0.0288,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_263.tif,HSRS-SC/HSI/agriculture/agriculture_295.tif,same_ground_rot180,0.8985,"169 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_263.tif,HSRS-SC/HSI/building/building_140.tif,same_pixels,0.1685,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_264.tif,HSRS-SC/HSI/building/building_017.tif,same_ground_rot180,0.1918,"10 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_266.tif,HSRS-SC/HSI/agriculture/agriculture_291.tif,same_ground_rot180,0.6676,"152 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_266.tif,HSRS-SC/HSI/agriculture/agriculture_292.tif,same_ground_rot180,0.0838,"15 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_266.tif,HSRS-SC/HSI/building/building_144.tif,same_pixels,0.0262,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_266.tif,HSRS-SC/HSI/building/building_153.tif,same_ground_rot180,0.0595,"5 keypoints, pass 2 or 3, NCC 0.77"
+HSRS-SC/HSI/agriculture/agriculture_267.tif,HSRS-SC/HSI/building/building_148.tif,same_pixels,0.087,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_268.tif,HSRS-SC/HSI/agriculture/agriculture_285.tif,same_ground_rot180,0.8162,"167 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_271.tif,HSRS-SC/HSI/agriculture/agriculture_279.tif,same_ground_rot180,0.5571,"151 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_288.tif,HSRS-SC/HSI/building/building_145.tif,same_ground_rot180,0.1608,"26 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_291.tif,HSRS-SC/HSI/building/building_144.tif,same_ground_rot180,0.0709,"6 keypoints, pass 2 or 3, NCC 0.82"
+HSRS-SC/HSI/agriculture/agriculture_291.tif,HSRS-SC/HSI/building/building_153.tif,same_pixels,0.1463,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_293.tif,HSRS-SC/HSI/building/building_155.tif,same_pixels,0.0851,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_293.tif,HSRS-SC/HSI/building/building_157.tif,same_pixels,0.0481,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_295.tif,HSRS-SC/HSI/building/building_140.tif,same_ground_rot180,0.1884,"26 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_296.tif,HSRS-SC/HSI/building/building_157.tif,same_pixels,0.0263,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_297.tif,HSRS-SC/HSI/building/building_158.tif,same_pixels,0.0612,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_299.tif,HSRS-SC/HSI/building/building_157.tif,same_pixels,0.1088,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_303.tif,HSRS-SC/HSI/idle region/idle region_206.tif,same_pixels,0.0043,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_306.tif,HSRS-SC/HSI/building/building_136.tif,same_ground_rot180,0.1342,"20 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_308.tif,HSRS-SC/HSI/idle region/idle region_208.tif,same_pixels,0.0126,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_310.tif,HSRS-SC/HSI/building/building_134.tif,same_ground_rot180,0.1099,"5 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_310.tif,HSRS-SC/HSI/building/building_161.tif,same_pixels,0.1788,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_312.tif,HSRS-SC/HSI/building/building_162.tif,same_pixels,0.0288,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_315.tif,HSRS-SC/HSI/idle region/idle region_218.tif,same_pixels,0.0114,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_317.tif,HSRS-SC/HSI/building/building_163.tif,same_pixels,0.0145,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_318.tif,HSRS-SC/HSI/idle region/idle region_267.tif,same_pixels,0.0279,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_320.tif,HSRS-SC/HSI/building/building_164.tif,same_pixels,0.3493,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_325.tif,HSRS-SC/HSI/building/building_165.tif,same_pixels,0.1131,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_327.tif,HSRS-SC/HSI/building/building_165.tif,same_pixels,0.0458,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_327.tif,HSRS-SC/HSI/idle region/idle region_270.tif,same_pixels,0.013,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_329.tif,HSRS-SC/HSI/idle region/idle region_148.tif,same_ground_rot180,0.0629,"14 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_330.tif,HSRS-SC/HSI/building/building_165.tif,same_pixels,0.1436,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_332.tif,HSRS-SC/HSI/agriculture/agriculture_446.tif,same_ground_rot180,0.4554,"76 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_332.tif,HSRS-SC/HSI/building/building_166.tif,same_pixels,0.0528,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_335.tif,HSRS-SC/HSI/building/building_168.tif,same_pixels,0.0122,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_336.tif,HSRS-SC/HSI/building/building_166.tif,same_pixels,0.0423,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_337.tif,HSRS-SC/HSI/building/building_166.tif,same_pixels,0.0125,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_338.tif,HSRS-SC/HSI/building/building_130.tif,same_ground_rot180,0.0893,"11 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_338.tif,HSRS-SC/HSI/building/building_167.tif,same_pixels,0.0674,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_339.tif,HSRS-SC/HSI/building/building_130.tif,same_ground_rot180,0.153,"29 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_339.tif,HSRS-SC/HSI/building/building_167.tif,same_pixels,0.1411,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_340.tif,HSRS-SC/HSI/building/building_168.tif,same_pixels,0.1467,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_346.tif,HSRS-SC/HSI/building/building_170.tif,same_pixels,0.0133,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_351.tif,HSRS-SC/HSI/building/building_170.tif,same_pixels,0.0103,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_352.tif,HSRS-SC/HSI/building/building_126.tif,same_ground_rot180,0.1492,"18 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_352.tif,HSRS-SC/HSI/building/building_171.tif,same_pixels,0.2341,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_353.tif,HSRS-SC/HSI/building/building_172.tif,same_pixels,0.1435,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_354.tif,HSRS-SC/HSI/building/building_173.tif,same_pixels,0.0748,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_355.tif,HSRS-SC/HSI/building/building_174.tif,same_pixels,0.0334,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_357.tif,HSRS-SC/HSI/building/building_176.tif,same_pixels,0.0022,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_359.tif,HSRS-SC/HSI/building/building_176.tif,same_pixels,0.1012,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_360.tif,HSRS-SC/HSI/building/building_178.tif,same_pixels,0.089,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_368.tif,HSRS-SC/HSI/agriculture/agriculture_372.tif,touching,0.0,edge continuity score 1.45
+HSRS-SC/HSI/agriculture/agriculture_375.tif,HSRS-SC/HSI/building/building_181.tif,same_pixels,0.0288,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_380.tif,HSRS-SC/HSI/building/building_182.tif,same_pixels,0.099,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_382.tif,HSRS-SC/HSI/building/building_188.tif,same_pixels,0.022,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_385.tif,HSRS-SC/HSI/building/building_187.tif,same_pixels,0.0427,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_388.tif,HSRS-SC/HSI/building/building_189.tif,same_pixels,0.0737,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_392.tif,HSRS-SC/HSI/building/building_100.tif,same_ground_rot180,0.1556,"6 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_394.tif,HSRS-SC/HSI/building/building_097.tif,same_ground_rot180,0.2985,"20 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_396.tif,HSRS-SC/HSI/building/building_095.tif,same_ground_rot180,0.2831,"35 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_396.tif,HSRS-SC/HSI/building/building_097.tif,same_ground_rot180,0.2042,"24 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_397.tif,HSRS-SC/HSI/building/building_199.tif,same_pixels,0.0271,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_398.tif,HSRS-SC/HSI/building/building_093.tif,same_ground_rot180,0.2004,"25 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_398.tif,HSRS-SC/HSI/building/building_094.tif,same_ground_rot180,0.0603,"6 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_398.tif,HSRS-SC/HSI/building/building_095.tif,same_ground_rot180,0.1289,"16 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_399.tif,HSRS-SC/HSI/building/building_199.tif,same_pixels,0.0603,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_399.tif,HSRS-SC/HSI/building/building_200.tif,same_pixels,0.0417,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_406.tif,HSRS-SC/HSI/building/building_089.tif,same_ground_rot180,0.2123,"26 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_429.tif,HSRS-SC/HSI/idle region/idle region_131.tif,same_ground_rot180,0.0399,"6 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_429.tif,HSRS-SC/HSI/idle region/idle region_271.tif,same_pixels,0.0262,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_432.tif,HSRS-SC/HSI/agriculture/agriculture_442.tif,same_ground_rot180,0.2377,"16 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_435.tif,HSRS-SC/HSI/agriculture/agriculture_442.tif,same_ground_rot180,0.4416,"39 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_437.tif,HSRS-SC/HSI/idle region/idle region_274.tif,same_pixels,0.0574,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_437.tif,HSRS-SC/HSI/idle region/idle region_275.tif,same_pixels,0.1113,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_438.tif,HSRS-SC/HSI/agriculture/agriculture_468.tif,same_ground_rot180,0.608,"228 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_439.tif,HSRS-SC/HSI/agriculture/agriculture_466.tif,same_ground_rot180,0.1136,"14 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_452.tif,HSRS-SC/HSI/agriculture/agriculture_457.tif,same_ground_rot180,0.4322,"146 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_454.tif,HSRS-SC/HSI/agriculture/agriculture_480.tif,same_ground_rot180,0.835,"247 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_464.tif,HSRS-SC/HSI/agriculture/agriculture_472.tif,same_ground_rot180,0.4807,"151 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_469.tif,HSRS-SC/HSI/building/building_216.tif,same_ground_rot180,0.1818,"53 keypoints, pass 1"
+HSRS-SC/HSI/agriculture/agriculture_471.tif,HSRS-SC/HSI/building/building_221.tif,same_pixels,0.0818,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_472.tif,HSRS-SC/HSI/building/building_221.tif,same_pixels,0.0294,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_473.tif,HSRS-SC/HSI/building/building_222.tif,same_pixels,0.0952,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/agriculture/agriculture_482.tif,HSRS-SC/HSI/building/building_226.tif,same_pixels,0.0841,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/building/building_003.tif,HSRS-SC/HSI/building/building_004.tif,touching,0.0,edge continuity score 1.48
+HSRS-SC/HSI/building/building_008.tif,HSRS-SC/HSI/building/building_150.tif,same_ground_rot180,0.5346,"120 keypoints, pass 1"
+HSRS-SC/HSI/building/building_013.tif,HSRS-SC/HSI/building/building_148.tif,same_ground_rot180,0.509,"116 keypoints, pass 1"
+HSRS-SC/HSI/building/building_013.tif,HSRS-SC/HSI/building/building_149.tif,same_ground_rot180,0.187,"47 keypoints, pass 1"
+HSRS-SC/HSI/building/building_017.tif,HSRS-SC/HSI/building/building_142.tif,same_ground_rot180,0.4647,"60 keypoints, pass 1"
+HSRS-SC/HSI/building/building_017.tif,HSRS-SC/HSI/building/building_143.tif,same_ground_rot180,0.1573,"6 keypoints, pass 1"
+HSRS-SC/HSI/building/building_018.tif,HSRS-SC/HSI/building/building_019.tif,touching,0.0,edge continuity score 1.59
+HSRS-SC/HSI/building/building_018.tif,HSRS-SC/HSI/building/building_141.tif,same_ground_rot180,0.307,"41 keypoints, pass 1"
+HSRS-SC/HSI/building/building_018.tif,HSRS-SC/HSI/building/building_142.tif,same_ground_rot180,0.4275,"54 keypoints, pass 1"
+HSRS-SC/HSI/building/building_019.tif,HSRS-SC/HSI/building/building_141.tif,same_ground_rot180,0.5241,"103 keypoints, pass 1"
+HSRS-SC/HSI/building/building_030.tif,HSRS-SC/HSI/building/building_133.tif,same_ground_rot180,0.8337,"172 keypoints, pass 1"
+HSRS-SC/HSI/building/building_039.tif,HSRS-SC/HSI/building/building_128.tif,same_ground_rot180,0.8307,"240 keypoints, pass 1"
+HSRS-SC/HSI/building/building_043.tif,HSRS-SC/HSI/building/building_122.tif,same_ground_rot180,0.1755,"13 keypoints, pass 1"
+HSRS-SC/HSI/building/building_045.tif,HSRS-SC/HSI/building/building_121.tif,same_ground_rot180,0.4261,"75 keypoints, pass 1"
+HSRS-SC/HSI/building/building_048.tif,HSRS-SC/HSI/building/building_119.tif,same_ground_rot180,0.7442,"132 keypoints, pass 1"
+HSRS-SC/HSI/building/building_050.tif,HSRS-SC/HSI/building/building_118.tif,same_ground_rot180,0.2627,"60 keypoints, pass 1"
+HSRS-SC/HSI/building/building_050.tif,HSRS-SC/HSI/building/building_119.tif,same_ground_rot180,0.2517,"32 keypoints, pass 1"
+HSRS-SC/HSI/building/building_058.tif,HSRS-SC/HSI/building/building_063.tif,same_pixels,0.0002,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/building/building_060.tif,HSRS-SC/HSI/building/building_114.tif,same_ground_rot180,0.468,"101 keypoints, pass 1"
+HSRS-SC/HSI/building/building_061.tif,HSRS-SC/HSI/building/building_062.tif,touching,0.0,edge continuity score 1.62
+HSRS-SC/HSI/building/building_071.tif,HSRS-SC/HSI/building/building_108.tif,same_ground_rot180,0.8354,"176 keypoints, pass 1"
+HSRS-SC/HSI/building/building_072.tif,HSRS-SC/HSI/building/building_109.tif,same_ground_rot180,0.4862,"116 keypoints, pass 1"
+HSRS-SC/HSI/building/building_075.tif,HSRS-SC/HSI/building/building_107.tif,same_ground_rot180,0.9146,"216 keypoints, pass 1"
+HSRS-SC/HSI/building/building_082.tif,HSRS-SC/HSI/building/building_102.tif,same_ground_rot180,0.9434,"284 keypoints, pass 1"
+HSRS-SC/HSI/building/building_089.tif,HSRS-SC/HSI/building/building_200.tif,same_ground_rot180,0.46,"104 keypoints, pass 1"
+HSRS-SC/HSI/building/building_090.tif,HSRS-SC/HSI/building/building_200.tif,same_ground_rot180,0.3509,"43 keypoints, pass 1"
+HSRS-SC/HSI/building/building_093.tif,HSRS-SC/HSI/building/building_197.tif,same_ground_rot180,0.0714,"8 keypoints, pass 1"
+HSRS-SC/HSI/building/building_100.tif,HSRS-SC/HSI/building/building_193.tif,same_ground_rot180,0.3504,"56 keypoints, pass 1"
+HSRS-SC/HSI/building/building_105.tif,HSRS-SC/HSI/building/building_190.tif,same_ground_rot180,0.4624,"62 keypoints, pass 1"
+HSRS-SC/HSI/building/building_111.tif,HSRS-SC/HSI/building/building_185.tif,same_ground_rot180,0.6032,"119 keypoints, pass 1"
+HSRS-SC/HSI/building/building_112.tif,HSRS-SC/HSI/building/building_183.tif,same_ground_rot180,0.9388,"258 keypoints, pass 1"
+HSRS-SC/HSI/building/building_115.tif,HSRS-SC/HSI/building/building_180.tif,same_ground_rot180,0.742,"146 keypoints, pass 1"
+HSRS-SC/HSI/building/building_123.tif,HSRS-SC/HSI/building/building_174.tif,same_ground_rot180,0.0902,"14 keypoints, pass 1"
+HSRS-SC/HSI/building/building_124.tif,HSRS-SC/HSI/building/building_174.tif,same_ground_rot180,0.6868,"117 keypoints, pass 1"
+HSRS-SC/HSI/building/building_126.tif,HSRS-SC/HSI/building/building_171.tif,same_ground_rot180,0.8892,"244 keypoints, pass 1"
+HSRS-SC/HSI/building/building_130.tif,HSRS-SC/HSI/building/building_167.tif,same_ground_rot180,0.9166,"238 keypoints, pass 1"
+HSRS-SC/HSI/building/building_131.tif,HSRS-SC/HSI/idle region/idle region_174.tif,same_pixels,0.0057,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/building/building_134.tif,HSRS-SC/HSI/building/building_161.tif,same_ground_rot180,0.8408,"237 keypoints, pass 1"
+HSRS-SC/HSI/building/building_134.tif,HSRS-SC/HSI/building/building_162.tif,same_ground_rot180,0.0829,"17 keypoints, pass 1"
+HSRS-SC/HSI/building/building_136.tif,HSRS-SC/HSI/building/building_160.tif,same_ground_rot180,0.7141,"167 keypoints, pass 1"
+HSRS-SC/HSI/building/building_139.tif,HSRS-SC/HSI/building/building_158.tif,same_ground_rot180,0.9283,"268 keypoints, pass 1"
+HSRS-SC/HSI/building/building_144.tif,HSRS-SC/HSI/building/building_153.tif,same_ground_rot180,0.8162,"210 keypoints, pass 1"
+HSRS-SC/HSI/building/building_145.tif,HSRS-SC/HSI/building/building_151.tif,same_ground_rot180,0.0904,"25 keypoints, pass 1"
+HSRS-SC/HSI/building/building_146.tif,HSRS-SC/HSI/building/building_151.tif,same_ground_rot180,0.6742,"189 keypoints, pass 1"
+HSRS-SC/HSI/building/building_163.tif,HSRS-SC/HSI/building/building_205.tif,same_ground_rot180,0.6534,"153 keypoints, pass 1"
+HSRS-SC/HSI/building/building_203.tif,HSRS-SC/HSI/building/building_212.tif,same_ground_rot180,0.6995,"196 keypoints, pass 1"
+HSRS-SC/HSI/building/building_220.tif,HSRS-SC/HSI/building/building_229.tif,same_ground_rot180,0.5546,"66 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_001.tif,HSRS-SC/HSI/city building/city building_098.tif,same_ground_rot180,0.718,"131 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_002.tif,HSRS-SC/HSI/city building/city building_090.tif,same_ground_rot180,0.6221,"133 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_003.tif,HSRS-SC/HSI/city building/city building_004.tif,touching,0.0,edge continuity score 1.86
+HSRS-SC/HSI/city building/city building_003.tif,HSRS-SC/HSI/city building/city building_005.tif,touching,0.0,edge continuity score 1.64
+HSRS-SC/HSI/city building/city building_003.tif,HSRS-SC/HSI/city building/city building_077.tif,same_ground_rot180,0.4035,"80 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_003.tif,HSRS-SC/HSI/city building/city building_079.tif,same_ground_rot180,0.0987,"15 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_003.tif,HSRS-SC/HSI/city building/city building_080.tif,same_ground_rot180,0.0916,"12 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_005.tif,HSRS-SC/HSI/city building/city building_009.tif,touching,0.0,edge continuity score 1.67
+HSRS-SC/HSI/city building/city building_005.tif,HSRS-SC/HSI/city building/city building_076.tif,same_ground_rot180,0.3941,"74 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_005.tif,HSRS-SC/HSI/city building/city building_077.tif,same_ground_rot180,0.4115,"77 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_005.tif,HSRS-SC/HSI/city building/city building_078.tif,same_ground_rot180,0.1042,"20 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_005.tif,HSRS-SC/HSI/city building/city building_079.tif,same_ground_rot180,0.104,"26 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_006.tif,HSRS-SC/HSI/city building/city building_008.tif,touching,0.0,edge continuity score 1.49
+HSRS-SC/HSI/city building/city building_006.tif,HSRS-SC/HSI/city building/city building_076.tif,same_ground_rot180,0.0501,"7 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_006.tif,HSRS-SC/HSI/city building/city building_077.tif,same_ground_rot180,0.1483,"54 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_008.tif,HSRS-SC/HSI/city building/city building_072.tif,same_ground_rot180,0.0518,"4 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_008.tif,HSRS-SC/HSI/city building/city building_076.tif,same_ground_rot180,0.1526,"16 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_009.tif,HSRS-SC/HSI/city building/city building_072.tif,same_ground_rot180,0.3706,"61 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_009.tif,HSRS-SC/HSI/city building/city building_073.tif,same_ground_rot180,0.1052,"10 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_009.tif,HSRS-SC/HSI/city building/city building_076.tif,same_ground_rot180,0.398,"50 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_009.tif,HSRS-SC/HSI/city building/city building_078.tif,same_ground_rot180,0.0976,"10 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_010.tif,HSRS-SC/HSI/city building/city building_011.tif,touching,0.0,edge continuity score 1.62
+HSRS-SC/HSI/city building/city building_010.tif,HSRS-SC/HSI/city building/city building_062.tif,same_ground_rot180,0.3731,"26 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_010.tif,HSRS-SC/HSI/city building/city building_064.tif,same_ground_rot180,0.0981,"4 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_010.tif,HSRS-SC/HSI/city building/city building_072.tif,same_ground_rot180,0.3923,"70 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_010.tif,HSRS-SC/HSI/city building/city building_073.tif,same_ground_rot180,0.099,"4 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_011.tif,HSRS-SC/HSI/city building/city building_061.tif,same_ground_rot180,0.428,"55 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_011.tif,HSRS-SC/HSI/city building/city building_062.tif,same_ground_rot180,0.4108,"6 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_011.tif,HSRS-SC/HSI/city building/city building_063.tif,same_ground_rot180,0.0876,"8 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_012.tif,HSRS-SC/HSI/city building/city building_013.tif,touching,0.0,edge continuity score 1.40
+HSRS-SC/HSI/city building/city building_012.tif,HSRS-SC/HSI/city building/city building_056.tif,same_ground_rot180,0.4775,"69 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_012.tif,HSRS-SC/HSI/city building/city building_061.tif,same_ground_rot180,0.3959,"69 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_012.tif,HSRS-SC/HSI/city building/city building_063.tif,same_ground_rot180,0.0763,"17 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_013.tif,HSRS-SC/HSI/city building/city building_014.tif,touching,0.0,edge continuity score 1.66
+HSRS-SC/HSI/city building/city building_013.tif,HSRS-SC/HSI/city building/city building_042.tif,same_ground_rot180,0.4919,"35 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_013.tif,HSRS-SC/HSI/city building/city building_050.tif,same_ground_rot180,0.0651,"5 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_013.tif,HSRS-SC/HSI/city building/city building_056.tif,same_ground_rot180,0.3946,"54 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_014.tif,HSRS-SC/HSI/city building/city building_041.tif,same_ground_rot180,0.5584,"128 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_014.tif,HSRS-SC/HSI/city building/city building_042.tif,same_ground_rot180,0.3866,"10 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_015.tif,HSRS-SC/HSI/city building/city building_016.tif,same_pixels,0.0039,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/city building/city building_015.tif,HSRS-SC/HSI/city building/city building_040.tif,same_ground_rot180,0.555,"132 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_015.tif,HSRS-SC/HSI/city building/city building_041.tif,same_ground_rot180,0.3764,"46 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_015.tif,HSRS-SC/HSI/city building/city building_048.tif,same_ground_rot180,0.0422,"5 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_016.tif,HSRS-SC/HSI/city building/city building_017.tif,touching,0.0,edge continuity score 2.04
+HSRS-SC/HSI/city building/city building_016.tif,HSRS-SC/HSI/city building/city building_039.tif,same_ground_rot180,0.559,"136 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_016.tif,HSRS-SC/HSI/city building/city building_040.tif,same_ground_rot180,0.3384,"44 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_016.tif,HSRS-SC/HSI/city building/city building_047.tif,same_ground_rot180,0.0674,"7 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_016.tif,HSRS-SC/HSI/city building/city building_048.tif,same_ground_rot180,0.0419,"6 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_017.tif,HSRS-SC/HSI/city building/city building_018.tif,same_pixels,0.0039,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/city building/city building_017.tif,HSRS-SC/HSI/city building/city building_038.tif,same_ground_rot180,0.5491,"128 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_017.tif,HSRS-SC/HSI/city building/city building_039.tif,same_ground_rot180,0.3197,"58 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_017.tif,HSRS-SC/HSI/city building/city building_047.tif,same_ground_rot180,0.0513,"4 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_018.tif,HSRS-SC/HSI/city building/city building_036.tif,same_ground_rot180,0.5315,"178 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_018.tif,HSRS-SC/HSI/city building/city building_038.tif,same_ground_rot180,0.2599,"75 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_019.tif,HSRS-SC/HSI/city building/city building_020.tif,touching,0.0,edge continuity score 1.52
+HSRS-SC/HSI/city building/city building_019.tif,HSRS-SC/HSI/city building/city building_061.tif,same_ground_rot180,0.133,"11 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_025.tif,HSRS-SC/HSI/city building/city building_026.tif,same_pixels,0.0017,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/city building/city building_026.tif,HSRS-SC/HSI/city building/city building_038.tif,same_ground_rot180,0.054,"7 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_026.tif,HSRS-SC/HSI/city building/city building_039.tif,same_ground_rot180,0.0852,"13 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_027.tif,HSRS-SC/HSI/city building/city building_036.tif,same_ground_rot180,0.0761,"18 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_027.tif,HSRS-SC/HSI/city building/city building_038.tif,same_ground_rot180,0.12,"42 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_028.tif,HSRS-SC/HSI/city building/city building_036.tif,same_ground_rot180,0.0843,"8 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_036.tif,HSRS-SC/HSI/city building/city building_038.tif,touching,0.0,edge continuity score 1.74
+HSRS-SC/HSI/city building/city building_038.tif,HSRS-SC/HSI/city building/city building_039.tif,touching,0.0,edge continuity score 1.76
+HSRS-SC/HSI/city building/city building_039.tif,HSRS-SC/HSI/city building/city building_040.tif,touching,0.0,edge continuity score 2.25
+HSRS-SC/HSI/city building/city building_039.tif,HSRS-SC/HSI/city building/city building_047.tif,touching,0.0,edge continuity score 2.16
+HSRS-SC/HSI/city building/city building_040.tif,HSRS-SC/HSI/city building/city building_041.tif,touching,0.0,edge continuity score 1.51
+HSRS-SC/HSI/city building/city building_041.tif,HSRS-SC/HSI/city building/city building_042.tif,touching,0.0,edge continuity score 1.46
+HSRS-SC/HSI/city building/city building_047.tif,HSRS-SC/HSI/city building/city building_048.tif,touching,0.0,edge continuity score 1.57
+HSRS-SC/HSI/city building/city building_049.tif,HSRS-SC/HSI/city building/city building_052.tif,same_pixels,0.0057,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/city building/city building_050.tif,HSRS-SC/HSI/city building/city building_052.tif,same_pixels,0.0011,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/city building/city building_051.tif,HSRS-SC/HSI/water/water_204.tif,same_pixels,0.0824,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/city building/city building_052.tif,HSRS-SC/HSI/water/water_181.tif,touching,0.0,edge continuity score 2.05
+HSRS-SC/HSI/city building/city building_052.tif,HSRS-SC/HSI/water/water_204.tif,same_pixels,0.1794,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/city building/city building_053.tif,HSRS-SC/HSI/city building/city building_143.tif,same_ground_rot180,0.5464,"66 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_054.tif,HSRS-SC/HSI/city building/city building_055.tif,touching,0.0,edge continuity score 1.44
+HSRS-SC/HSI/city building/city building_054.tif,HSRS-SC/HSI/city building/city building_138.tif,same_ground_rot180,0.5628,"114 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_054.tif,HSRS-SC/HSI/city building/city building_143.tif,same_ground_rot180,0.2236,"29 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_055.tif,HSRS-SC/HSI/water/water_204.tif,same_pixels,0.0898,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/city building/city building_057.tif,HSRS-SC/HSI/city building/city building_065.tif,touching,0.0,edge continuity score 1.47
+HSRS-SC/HSI/city building/city building_060.tif,HSRS-SC/HSI/city building/city building_068.tif,touching,0.0,edge continuity score 1.59
+HSRS-SC/HSI/city building/city building_060.tif,HSRS-SC/HSI/city building/city building_135.tif,same_ground_rot180,0.5063,"36 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_063.tif,HSRS-SC/HSI/city building/city building_066.tif,touching,0.0,edge continuity score 2.00
+HSRS-SC/HSI/city building/city building_068.tif,HSRS-SC/HSI/city building/city building_131.tif,same_ground_rot180,0.5738,"35 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_069.tif,HSRS-SC/HSI/city building/city building_074.tif,touching,0.0,edge continuity score 1.44
+HSRS-SC/HSI/city building/city building_070.tif,HSRS-SC/HSI/city building/city building_127.tif,same_ground_rot180,0.3259,"11 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_075.tif,HSRS-SC/HSI/city building/city building_084.tif,touching,0.0,edge continuity score 1.51
+HSRS-SC/HSI/city building/city building_075.tif,HSRS-SC/HSI/city building/city building_122.tif,same_ground_rot180,0.3296,"23 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_077.tif,HSRS-SC/HSI/city building/city building_079.tif,touching,0.0,edge continuity score 1.41
+HSRS-SC/HSI/city building/city building_078.tif,HSRS-SC/HSI/city building/city building_079.tif,touching,0.0,edge continuity score 1.46
+HSRS-SC/HSI/city building/city building_081.tif,HSRS-SC/HSI/city building/city building_082.tif,touching,0.0,edge continuity score 1.54
+HSRS-SC/HSI/city building/city building_083.tif,HSRS-SC/HSI/city building/city building_087.tif,touching,0.0,edge continuity score 1.41
+HSRS-SC/HSI/city building/city building_084.tif,HSRS-SC/HSI/city building/city building_119.tif,same_ground_rot180,0.1624,"33 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_084.tif,HSRS-SC/HSI/city building/city building_122.tif,same_ground_rot180,0.0412,"6 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_085.tif,HSRS-SC/HSI/city building/city building_086.tif,touching,0.0,edge continuity score 1.52
+HSRS-SC/HSI/city building/city building_089.tif,HSRS-SC/HSI/city building/city building_105.tif,same_ground_rot180,0.3073,"16 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_089.tif,HSRS-SC/HSI/city building/city building_115.tif,same_ground_rot180,0.1391,"15 keypoints, pass 2 or 3, NCC 0.70"
+HSRS-SC/HSI/city building/city building_093.tif,HSRS-SC/HSI/city building/city building_104.tif,same_ground_rot180,0.6155,"143 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_093.tif,HSRS-SC/HSI/city building/city building_105.tif,same_ground_rot180,0.1641,"8 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_097.tif,HSRS-SC/HSI/city building/city building_102.tif,same_ground_rot180,0.6448,"123 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_097.tif,HSRS-SC/HSI/city building/city building_104.tif,same_ground_rot180,0.1345,"34 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_101.tif,HSRS-SC/HSI/city building/city building_103.tif,same_pixels,0.0022,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/city building/city building_102.tif,HSRS-SC/HSI/city building/city building_104.tif,touching,0.0,edge continuity score 2.00
+HSRS-SC/HSI/city building/city building_105.tif,HSRS-SC/HSI/city building/city building_115.tif,same_pixels,0.0039,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/city building/city building_109.tif,HSRS-SC/HSI/city building/city building_110.tif,same_pixels,0.0065,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/city building/city building_109.tif,HSRS-SC/HSI/water/water_133.tif,touching,0.0,edge continuity score 2.57
+HSRS-SC/HSI/city building/city building_112.tif,HSRS-SC/HSI/city building/city building_113.tif,touching,0.0,edge continuity score 1.98
+HSRS-SC/HSI/city building/city building_113.tif,HSRS-SC/HSI/city building/city building_114.tif,same_pixels,0.0078,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/city building/city building_116.tif,HSRS-SC/HSI/city building/city building_117.tif,same_pixels,0.0039,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/city building/city building_116.tif,HSRS-SC/HSI/city building/city building_120.tif,same_pixels,0.0039,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/city building/city building_116.tif,HSRS-SC/HSI/city building/city building_121.tif,same_pixels,0.0,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/city building/city building_118.tif,HSRS-SC/HSI/city building/city building_125.tif,same_pixels,0.0036,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/city building/city building_119.tif,HSRS-SC/HSI/city building/city building_120.tif,touching,0.0,edge continuity score 1.47
+HSRS-SC/HSI/city building/city building_119.tif,HSRS-SC/HSI/city building/city building_122.tif,touching,0.0,edge continuity score 1.50
+HSRS-SC/HSI/city building/city building_120.tif,HSRS-SC/HSI/city building/city building_123.tif,touching,0.0,edge continuity score 1.57
+HSRS-SC/HSI/city building/city building_123.tif,HSRS-SC/HSI/city building/city building_128.tif,same_pixels,0.0039,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/city building/city building_124.tif,HSRS-SC/HSI/city building/city building_129.tif,same_pixels,0.0039,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/city building/city building_125.tif,HSRS-SC/HSI/city building/city building_126.tif,same_pixels,0.0032,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/city building/city building_126.tif,HSRS-SC/HSI/city building/city building_130.tif,same_pixels,0.0039,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/city building/city building_127.tif,HSRS-SC/HSI/city building/city building_131.tif,touching,0.0,edge continuity score 1.44
+HSRS-SC/HSI/city building/city building_128.tif,HSRS-SC/HSI/city building/city building_129.tif,touching,0.0,edge continuity score 1.48
+HSRS-SC/HSI/city building/city building_128.tif,HSRS-SC/HSI/city building/city building_132.tif,touching,0.0,edge continuity score 1.44
+HSRS-SC/HSI/city building/city building_129.tif,HSRS-SC/HSI/city building/city building_133.tif,same_pixels,0.0039,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/city building/city building_138.tif,HSRS-SC/HSI/city building/city building_139.tif,touching,0.0,edge continuity score 1.49
+HSRS-SC/HSI/city building/city building_140.tif,HSRS-SC/HSI/city building/city building_142.tif,touching,0.0,edge continuity score 1.85
+HSRS-SC/HSI/city building/city building_140.tif,HSRS-SC/HSI/city building/city building_145.tif,same_pixels,0.0039,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/city building/city building_144.tif,HSRS-SC/HSI/city building/city building_145.tif,touching,0.0,edge continuity score 1.98
+HSRS-SC/HSI/city building/city building_147.tif,HSRS-SC/HSI/city building/city building_149.tif,same_pixels,0.001,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/city building/city building_152.tif,HSRS-SC/HSI/water/water_148.tif,same_ground_rot180,0.0809,"23 keypoints, pass 1"
+HSRS-SC/HSI/city building/city building_152.tif,HSRS-SC/HSI/water/water_191.tif,same_pixels,0.185,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/city building/city building_154.tif,HSRS-SC/HSI/water/water_183.tif,same_pixels,0.0119,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/idle region/idle region_006.tif,HSRS-SC/HSI/idle region/idle region_175.tif,same_ground_rot180,0.3236,"204 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_008.tif,HSRS-SC/HSI/idle region/idle region_172.tif,same_ground_rot180,0.6517,"393 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_008.tif,HSRS-SC/HSI/idle region/idle region_175.tif,same_ground_rot180,0.0543,"9 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_009.tif,HSRS-SC/HSI/idle region/idle region_171.tif,same_ground_rot180,0.3054,"184 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_009.tif,HSRS-SC/HSI/idle region/idle region_172.tif,same_ground_rot180,0.1048,"33 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_014.tif,HSRS-SC/HSI/idle region/idle region_159.tif,same_ground_rot180,0.0267,"8 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_017.tif,HSRS-SC/HSI/idle region/idle region_158.tif,same_ground_rot180,0.1122,"27 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_017.tif,HSRS-SC/HSI/idle region/idle region_159.tif,same_ground_rot180,0.4771,"263 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_022.tif,HSRS-SC/HSI/idle region/idle region_157.tif,same_ground_rot180,0.1866,"109 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_022.tif,HSRS-SC/HSI/idle region/idle region_158.tif,same_ground_rot180,0.6881,"361 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_030.tif,HSRS-SC/HSI/water/water_010.tif,same_pixels,0.1393,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/idle region/idle region_032.tif,HSRS-SC/HSI/water/water_016.tif,same_pixels,0.0614,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/idle region/idle region_032.tif,HSRS-SC/HSI/water/water_019.tif,same_pixels,0.079,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/idle region/idle region_033.tif,HSRS-SC/HSI/water/water_016.tif,same_pixels,0.0216,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/idle region/idle region_036.tif,HSRS-SC/HSI/water/water_019.tif,same_pixels,0.0237,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/idle region/idle region_036.tif,HSRS-SC/HSI/water/water_020.tif,same_pixels,0.1978,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/idle region/idle region_039.tif,HSRS-SC/HSI/idle region/idle region_145.tif,same_ground_rot180,0.0855,"5 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_039.tif,HSRS-SC/HSI/idle region/idle region_146.tif,same_ground_rot180,0.4312,"199 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_039.tif,HSRS-SC/HSI/water/water_022.tif,same_pixels,0.2139,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/idle region/idle region_040.tif,HSRS-SC/HSI/water/water_025.tif,same_pixels,0.1533,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/idle region/idle region_041.tif,HSRS-SC/HSI/idle region/idle region_144.tif,same_ground_rot180,0.1133,"24 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_041.tif,HSRS-SC/HSI/water/water_024.tif,same_pixels,0.0993,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/idle region/idle region_042.tif,HSRS-SC/HSI/water/water_026.tif,same_pixels,0.0151,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/idle region/idle region_054.tif,HSRS-SC/HSI/idle region/idle region_143.tif,same_ground_rot180,0.2953,"188 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_055.tif,HSRS-SC/HSI/idle region/idle region_142.tif,same_ground_rot180,0.0951,"31 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_062.tif,HSRS-SC/HSI/idle region/idle region_134.tif,same_ground_rot180,0.2191,"134 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_064.tif,HSRS-SC/HSI/idle region/idle region_134.tif,same_ground_rot180,0.1977,"103 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_073.tif,HSRS-SC/HSI/idle region/idle region_121.tif,same_ground_rot180,0.3137,"139 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_077.tif,HSRS-SC/HSI/idle region/idle region_116.tif,same_ground_rot180,0.0968,"53 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_077.tif,HSRS-SC/HSI/idle region/idle region_120.tif,same_ground_rot180,0.0378,"11 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_080.tif,HSRS-SC/HSI/idle region/idle region_113.tif,same_ground_rot180,0.1583,"71 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_082.tif,HSRS-SC/HSI/idle region/idle region_103.tif,same_ground_rot180,0.242,"84 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_085.tif,HSRS-SC/HSI/idle region/idle region_098.tif,same_ground_rot180,0.2754,"147 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_087.tif,HSRS-SC/HSI/idle region/idle region_094.tif,same_ground_rot180,0.2625,"103 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_097.tif,HSRS-SC/HSI/idle region/idle region_290.tif,same_ground_rot180,0.2235,"83 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_101.tif,HSRS-SC/HSI/idle region/idle region_290.tif,same_ground_rot180,0.3538,"121 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_106.tif,HSRS-SC/HSI/idle region/idle region_287.tif,same_ground_rot180,0.4702,"277 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_128.tif,HSRS-SC/HSI/idle region/idle region_273.tif,same_ground_rot180,0.1377,"27 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_129.tif,HSRS-SC/HSI/idle region/idle region_273.tif,same_ground_rot180,0.4325,"168 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_131.tif,HSRS-SC/HSI/idle region/idle region_271.tif,same_ground_rot180,0.7324,"445 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_146.tif,HSRS-SC/HSI/water/water_022.tif,same_ground_rot180,0.1958,"89 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_146.tif,HSRS-SC/HSI/water/water_036.tif,same_pixels,0.161,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/idle region/idle region_147.tif,HSRS-SC/HSI/water/water_041.tif,same_pixels,0.3735,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/idle region/idle region_148.tif,HSRS-SC/HSI/idle region/idle region_150.tif,touching,0.0,edge continuity score 1.43
+HSRS-SC/HSI/idle region/idle region_149.tif,HSRS-SC/HSI/idle region/idle region_270.tif,same_ground_rot180,0.3494,"82 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_150.tif,HSRS-SC/HSI/idle region/idle region_270.tif,same_ground_rot180,0.4164,"81 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_150.tif,HSRS-SC/HSI/water/water_046.tif,same_pixels,0.0934,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/idle region/idle region_151.tif,HSRS-SC/HSI/idle region/idle region_269.tif,same_ground_rot180,0.3765,"88 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_152.tif,HSRS-SC/HSI/idle region/idle region_268.tif,same_ground_rot180,0.0287,"4 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_152.tif,HSRS-SC/HSI/water/water_076.tif,same_ground_rot180,0.119,"42 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_153.tif,HSRS-SC/HSI/water/water_054.tif,same_pixels,0.0091,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/idle region/idle region_154.tif,HSRS-SC/HSI/water/water_074.tif,same_ground_rot180,0.0714,"13 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_155.tif,HSRS-SC/HSI/water/water_054.tif,same_pixels,0.0036,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/idle region/idle region_155.tif,HSRS-SC/HSI/water/water_055.tif,same_pixels,0.0008,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/idle region/idle region_161.tif,HSRS-SC/HSI/idle region/idle region_261.tif,same_ground_rot180,0.1359,"43 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_161.tif,HSRS-SC/HSI/water/water_071.tif,same_ground_rot180,0.1863,"88 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_162.tif,HSRS-SC/HSI/idle region/idle region_261.tif,same_ground_rot180,0.228,"64 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_163.tif,HSRS-SC/HSI/idle region/idle region_259.tif,same_ground_rot180,0.0828,"33 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_163.tif,HSRS-SC/HSI/idle region/idle region_261.tif,same_ground_rot180,0.2592,"91 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_163.tif,HSRS-SC/HSI/idle region/idle region_262.tif,same_ground_rot180,0.0507,"6 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_164.tif,HSRS-SC/HSI/idle region/idle region_261.tif,same_ground_rot180,0.276,"134 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_167.tif,HSRS-SC/HSI/idle region/idle region_259.tif,same_ground_rot180,0.4332,"222 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_169.tif,HSRS-SC/HSI/idle region/idle region_258.tif,same_ground_rot180,0.1674,"54 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_178.tif,HSRS-SC/HSI/idle region/idle region_248.tif,same_ground_rot180,0.1184,"50 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_178.tif,HSRS-SC/HSI/idle region/idle region_250.tif,same_ground_rot180,0.4058,"175 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_179.tif,HSRS-SC/HSI/idle region/idle region_248.tif,same_ground_rot180,0.2243,"127 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_180.tif,HSRS-SC/HSI/idle region/idle region_248.tif,same_ground_rot180,0.2451,"119 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_181.tif,HSRS-SC/HSI/idle region/idle region_242.tif,same_ground_rot180,0.5071,"293 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_182.tif,HSRS-SC/HSI/idle region/idle region_241.tif,same_ground_rot180,0.7103,"420 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_182.tif,HSRS-SC/HSI/idle region/idle region_242.tif,same_ground_rot180,0.1045,"22 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_184.tif,HSRS-SC/HSI/idle region/idle region_236.tif,same_ground_rot180,0.2645,"127 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_184.tif,HSRS-SC/HSI/idle region/idle region_241.tif,same_ground_rot180,0.078,"21 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_185.tif,HSRS-SC/HSI/idle region/idle region_236.tif,same_ground_rot180,0.0625,"27 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_188.tif,HSRS-SC/HSI/idle region/idle region_234.tif,same_ground_rot180,0.1395,"66 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_188.tif,HSRS-SC/HSI/idle region/idle region_236.tif,same_ground_rot180,0.2237,"110 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_189.tif,HSRS-SC/HSI/idle region/idle region_234.tif,same_ground_rot180,0.1474,"60 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_189.tif,HSRS-SC/HSI/idle region/idle region_236.tif,same_ground_rot180,0.2438,"132 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_191.tif,HSRS-SC/HSI/idle region/idle region_228.tif,same_ground_rot180,0.1393,"63 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_191.tif,HSRS-SC/HSI/idle region/idle region_234.tif,same_ground_rot180,0.4432,"265 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_192.tif,HSRS-SC/HSI/idle region/idle region_226.tif,same_ground_rot180,0.0384,"21 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_192.tif,HSRS-SC/HSI/idle region/idle region_228.tif,same_ground_rot180,0.2546,"106 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_192.tif,HSRS-SC/HSI/idle region/idle region_229.tif,same_ground_rot180,0.229,"104 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_193.tif,HSRS-SC/HSI/idle region/idle region_226.tif,same_ground_rot180,0.263,"97 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_193.tif,HSRS-SC/HSI/idle region/idle region_228.tif,same_ground_rot180,0.2591,"122 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_194.tif,HSRS-SC/HSI/idle region/idle region_224.tif,same_ground_rot180,0.8056,"321 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_194.tif,HSRS-SC/HSI/idle region/idle region_226.tif,same_ground_rot180,0.0373,"9 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_195.tif,HSRS-SC/HSI/idle region/idle region_226.tif,same_ground_rot180,0.3141,"104 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_260.tif,HSRS-SC/HSI/water/water_067.tif,same_pixels,0.1393,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/idle region/idle region_262.tif,HSRS-SC/HSI/water/water_070.tif,same_pixels,0.1157,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/idle region/idle region_263.tif,HSRS-SC/HSI/water/water_068.tif,same_pixels,0.1465,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/idle region/idle region_263.tif,HSRS-SC/HSI/water/water_085.tif,same_ground_rot180,0.1047,"37 keypoints, pass 1"
+HSRS-SC/HSI/idle region/idle region_264.tif,HSRS-SC/HSI/water/water_072.tif,same_pixels,0.1624,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/water/water_001.tif,HSRS-SC/HSI/water/water_103.tif,same_pixels,0.0028,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/water/water_002.tif,HSRS-SC/HSI/water/water_100.tif,same_ground_rot180,0.7534,"224 keypoints, pass 1"
+HSRS-SC/HSI/water/water_003.tif,HSRS-SC/HSI/water/water_094.tif,same_ground_rot180,0.1934,"26 keypoints, pass 1"
+HSRS-SC/HSI/water/water_003.tif,HSRS-SC/HSI/water/water_096.tif,same_ground_rot180,0.1131,"32 keypoints, pass 2 or 3, NCC 0.66"
+HSRS-SC/HSI/water/water_003.tif,HSRS-SC/HSI/water/water_113.tif,touching,0.0,edge continuity score 1.95
+HSRS-SC/HSI/water/water_003.tif,HSRS-SC/HSI/water/water_114.tif,touching,0.0,edge continuity score 1.69
+HSRS-SC/HSI/water/water_004.tif,HSRS-SC/HSI/water/water_093.tif,same_ground_rot180,0.1772,"44 keypoints, pass 1"
+HSRS-SC/HSI/water/water_004.tif,HSRS-SC/HSI/water/water_094.tif,same_ground_rot180,0.1621,"34 keypoints, pass 1"
+HSRS-SC/HSI/water/water_004.tif,HSRS-SC/HSI/water/water_114.tif,touching,0.0,edge continuity score 1.86
+HSRS-SC/HSI/water/water_005.tif,HSRS-SC/HSI/water/water_048.tif,same_ground_rot180,0.103,"13 keypoints, pass 1"
+HSRS-SC/HSI/water/water_005.tif,HSRS-SC/HSI/water/water_051.tif,same_ground_rot180,0.5642,"87 keypoints, pass 1"
+HSRS-SC/HSI/water/water_006.tif,HSRS-SC/HSI/water/water_048.tif,same_ground_rot180,0.7613,"64 keypoints, pass 1"
+HSRS-SC/HSI/water/water_007.tif,HSRS-SC/HSI/water/water_164.tif,same_ground_rot180,0.0463,"24 keypoints, pass 1"
+HSRS-SC/HSI/water/water_008.tif,HSRS-SC/HSI/water/water_117.tif,same_ground_rot180,0.1003,"25 keypoints, pass 1"
+HSRS-SC/HSI/water/water_008.tif,HSRS-SC/HSI/water/water_129.tif,same_ground_rot180,0.2824,"77 keypoints, pass 1"
+HSRS-SC/HSI/water/water_008.tif,HSRS-SC/HSI/water/water_130.tif,same_ground_rot180,0.1611,"12 keypoints, pass 1"
+HSRS-SC/HSI/water/water_009.tif,HSRS-SC/HSI/water/water_042.tif,same_ground_rot180,0.0872,"17 keypoints, pass 1"
+HSRS-SC/HSI/water/water_009.tif,HSRS-SC/HSI/water/water_045.tif,same_ground_rot180,0.7764,"244 keypoints, pass 1"
+HSRS-SC/HSI/water/water_010.tif,HSRS-SC/HSI/water/water_045.tif,same_ground_rot180,0.1272,"7 keypoints, pass 1"
+HSRS-SC/HSI/water/water_012.tif,HSRS-SC/HSI/water/water_042.tif,same_ground_rot180,0.1267,"13 keypoints, pass 1"
+HSRS-SC/HSI/water/water_013.tif,HSRS-SC/HSI/water/water_037.tif,same_ground_rot180,0.1359,"22 keypoints, pass 1"
+HSRS-SC/HSI/water/water_013.tif,HSRS-SC/HSI/water/water_039.tif,same_ground_rot180,0.7876,"231 keypoints, pass 1"
+HSRS-SC/HSI/water/water_013.tif,HSRS-SC/HSI/water/water_040.tif,same_ground_rot180,0.1137,"8 keypoints, pass 1"
+HSRS-SC/HSI/water/water_016.tif,HSRS-SC/HSI/water/water_019.tif,touching,0.0,edge continuity score 1.84
+HSRS-SC/HSI/water/water_017.tif,HSRS-SC/HSI/water/water_036.tif,same_ground_rot180,0.195,"10 keypoints, pass 1"
+HSRS-SC/HSI/water/water_017.tif,HSRS-SC/HSI/water/water_037.tif,same_ground_rot180,0.7055,"165 keypoints, pass 1"
+HSRS-SC/HSI/water/water_018.tif,HSRS-SC/HSI/water/water_036.tif,same_ground_rot180,0.0268,"8 keypoints, pass 1"
+HSRS-SC/HSI/water/water_018.tif,HSRS-SC/HSI/water/water_037.tif,same_ground_rot180,0.0949,"13 keypoints, pass 1"
+HSRS-SC/HSI/water/water_020.tif,HSRS-SC/HSI/water/water_023.tif,touching,0.0,edge continuity score 2.15
+HSRS-SC/HSI/water/water_022.tif,HSRS-SC/HSI/water/water_036.tif,same_ground_rot180,0.6064,"60 keypoints, pass 1"
+HSRS-SC/HSI/water/water_023.tif,HSRS-SC/HSI/water/water_026.tif,touching,0.0,edge continuity score 1.59
+HSRS-SC/HSI/water/water_027.tif,HSRS-SC/HSI/water/water_028.tif,touching,0.0,edge continuity score 1.56
+HSRS-SC/HSI/water/water_029.tif,HSRS-SC/HSI/water/water_181.tif,touching,0.0,edge continuity score 1.75
+HSRS-SC/HSI/water/water_033.tif,HSRS-SC/HSI/water/water_034.tif,touching,0.0,edge continuity score 1.59
+HSRS-SC/HSI/water/water_035.tif,HSRS-SC/HSI/water/water_148.tif,same_ground_rot180,0.1971,"6 keypoints, pass 1"
+HSRS-SC/HSI/water/water_035.tif,HSRS-SC/HSI/water/water_149.tif,same_ground_rot180,0.0405,"6 keypoints, pass 1"
+HSRS-SC/HSI/water/water_035.tif,HSRS-SC/HSI/water/water_188.tif,same_pixels,0.0372,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/water/water_036.tif,HSRS-SC/HSI/water/water_037.tif,touching,0.0,edge continuity score 1.61
+HSRS-SC/HSI/water/water_037.tif,HSRS-SC/HSI/water/water_039.tif,touching,0.0,edge continuity score 1.58
+HSRS-SC/HSI/water/water_038.tif,HSRS-SC/HSI/water/water_040.tif,touching,0.0,edge continuity score 1.63
+HSRS-SC/HSI/water/water_040.tif,HSRS-SC/HSI/water/water_041.tif,touching,0.0,edge continuity score 1.56
+HSRS-SC/HSI/water/water_040.tif,HSRS-SC/HSI/water/water_043.tif,touching,0.0,edge continuity score 1.50
+HSRS-SC/HSI/water/water_041.tif,HSRS-SC/HSI/water/water_044.tif,touching,0.0,edge continuity score 2.14
+HSRS-SC/HSI/water/water_042.tif,HSRS-SC/HSI/water/water_045.tif,touching,0.0,edge continuity score 2.28
+HSRS-SC/HSI/water/water_043.tif,HSRS-SC/HSI/water/water_044.tif,touching,0.0,edge continuity score 2.20
+HSRS-SC/HSI/water/water_045.tif,HSRS-SC/HSI/water/water_048.tif,touching,0.0,edge continuity score 1.73
+HSRS-SC/HSI/water/water_046.tif,HSRS-SC/HSI/water/water_050.tif,touching,0.0,edge continuity score 1.72
+HSRS-SC/HSI/water/water_053.tif,HSRS-SC/HSI/water/water_076.tif,same_ground_rot180,0.0587,"5 keypoints, pass 1"
+HSRS-SC/HSI/water/water_054.tif,HSRS-SC/HSI/water/water_055.tif,touching,0.0,edge continuity score 1.81
+HSRS-SC/HSI/water/water_057.tif,HSRS-SC/HSI/water/water_075.tif,same_ground_rot180,0.3352,"27 keypoints, pass 1"
+HSRS-SC/HSI/water/water_057.tif,HSRS-SC/HSI/water/water_076.tif,same_ground_rot180,0.6368,"139 keypoints, pass 1"
+HSRS-SC/HSI/water/water_058.tif,HSRS-SC/HSI/water/water_059.tif,touching,0.0,edge continuity score 1.49
+HSRS-SC/HSI/water/water_059.tif,HSRS-SC/HSI/water/water_074.tif,same_ground_rot180,0.1004,"5 keypoints, pass 1"
+HSRS-SC/HSI/water/water_059.tif,HSRS-SC/HSI/water/water_075.tif,same_ground_rot180,0.1534,"45 keypoints, pass 1"
+HSRS-SC/HSI/water/water_060.tif,HSRS-SC/HSI/water/water_074.tif,same_ground_rot180,0.2793,"33 keypoints, pass 1"
+HSRS-SC/HSI/water/water_060.tif,HSRS-SC/HSI/water/water_075.tif,same_ground_rot180,0.4588,"72 keypoints, pass 1"
+HSRS-SC/HSI/water/water_061.tif,HSRS-SC/HSI/water/water_071.tif,same_ground_rot180,0.2231,"8 keypoints, pass 1"
+HSRS-SC/HSI/water/water_061.tif,HSRS-SC/HSI/water/water_073.tif,same_ground_rot180,0.362,"5 keypoints, pass 1"
+HSRS-SC/HSI/water/water_061.tif,HSRS-SC/HSI/water/water_074.tif,same_ground_rot180,0.2545,"5 keypoints, pass 1"
+HSRS-SC/HSI/water/water_062.tif,HSRS-SC/HSI/water/water_063.tif,same_ground_rot180,0.7007,"93 keypoints, pass 1"
+HSRS-SC/HSI/water/water_064.tif,HSRS-SC/HSI/water/water_088.tif,same_ground_rot180,0.3192,"42 keypoints, pass 1"
+HSRS-SC/HSI/water/water_065.tif,HSRS-SC/HSI/water/water_086.tif,same_ground_rot180,0.2403,"9 keypoints, pass 1"
+HSRS-SC/HSI/water/water_065.tif,HSRS-SC/HSI/water/water_087.tif,same_ground_rot180,0.1939,"19 keypoints, pass 1"
+HSRS-SC/HSI/water/water_065.tif,HSRS-SC/HSI/water/water_088.tif,same_ground_rot180,0.5168,"84 keypoints, pass 1"
+HSRS-SC/HSI/water/water_066.tif,HSRS-SC/HSI/water/water_085.tif,same_ground_rot180,0.2091,"28 keypoints, pass 1"
+HSRS-SC/HSI/water/water_066.tif,HSRS-SC/HSI/water/water_086.tif,same_ground_rot180,0.6033,"22 keypoints, pass 1"
+HSRS-SC/HSI/water/water_067.tif,HSRS-SC/HSI/water/water_086.tif,same_ground_rot180,0.1034,"20 keypoints, pass 1"
+HSRS-SC/HSI/water/water_068.tif,HSRS-SC/HSI/water/water_085.tif,same_ground_rot180,0.4909,"118 keypoints, pass 1"
+HSRS-SC/HSI/water/water_070.tif,HSRS-SC/HSI/water/water_072.tif,touching,0.0,edge continuity score 1.75
+HSRS-SC/HSI/water/water_071.tif,HSRS-SC/HSI/water/water_073.tif,touching,0.0,edge continuity score 1.56
+HSRS-SC/HSI/water/water_073.tif,HSRS-SC/HSI/water/water_074.tif,same_pixels,0.0195,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/water/water_074.tif,HSRS-SC/HSI/water/water_075.tif,touching,0.0,edge continuity score 2.69
+HSRS-SC/HSI/water/water_075.tif,HSRS-SC/HSI/water/water_076.tif,touching,0.0,edge continuity score 1.50
+HSRS-SC/HSI/water/water_075.tif,HSRS-SC/HSI/water/water_133.tif,touching,0.0,edge continuity score 2.32
+HSRS-SC/HSI/water/water_081.tif,HSRS-SC/HSI/water/water_082.tif,touching,0.0,edge continuity score 1.81
+HSRS-SC/HSI/water/water_085.tif,HSRS-SC/HSI/water/water_086.tif,touching,0.0,edge continuity score 1.87
+HSRS-SC/HSI/water/water_085.tif,HSRS-SC/HSI/water/water_181.tif,touching,0.0,edge continuity score 2.12
+HSRS-SC/HSI/water/water_085.tif,HSRS-SC/HSI/water/water_207.tif,touching,0.0,edge continuity score 1.61
+HSRS-SC/HSI/water/water_086.tif,HSRS-SC/HSI/water/water_087.tif,same_pixels,0.0019,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/water/water_087.tif,HSRS-SC/HSI/water/water_088.tif,same_pixels,0.002,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/water/water_094.tif,HSRS-SC/HSI/water/water_114.tif,same_ground_rot180,0.6198,"49 keypoints, pass 1"
+HSRS-SC/HSI/water/water_095.tif,HSRS-SC/HSI/water/water_114.tif,same_ground_rot180,0.201,"8 keypoints, pass 1"
+HSRS-SC/HSI/water/water_096.tif,HSRS-SC/HSI/water/water_112.tif,same_ground_rot180,0.3299,"26 keypoints, pass 1"
+HSRS-SC/HSI/water/water_096.tif,HSRS-SC/HSI/water/water_113.tif,same_ground_rot180,0.499,"35 keypoints, pass 1"
+HSRS-SC/HSI/water/water_096.tif,HSRS-SC/HSI/water/water_114.tif,same_ground_rot180,0.0612,"5 keypoints, pass 1"
+HSRS-SC/HSI/water/water_097.tif,HSRS-SC/HSI/water/water_099.tif,touching,0.0,edge continuity score 1.97
+HSRS-SC/HSI/water/water_097.tif,HSRS-SC/HSI/water/water_112.tif,same_ground_rot180,0.5364,"43 keypoints, pass 1"
+HSRS-SC/HSI/water/water_097.tif,HSRS-SC/HSI/water/water_114.tif,same_ground_rot180,0.0928,"18 keypoints, pass 2 or 3, NCC 0.66"
+HSRS-SC/HSI/water/water_098.tif,HSRS-SC/HSI/water/water_110.tif,same_ground_rot180,0.1269,"9 keypoints, pass 1"
+HSRS-SC/HSI/water/water_098.tif,HSRS-SC/HSI/water/water_111.tif,same_ground_rot180,0.4887,"26 keypoints, pass 1"
+HSRS-SC/HSI/water/water_098.tif,HSRS-SC/HSI/water/water_112.tif,same_ground_rot180,0.0566,"10 keypoints, pass 2 or 3, NCC 0.85"
+HSRS-SC/HSI/water/water_098.tif,HSRS-SC/HSI/water/water_113.tif,same_ground_rot180,0.104,"9 keypoints, pass 1"
+HSRS-SC/HSI/water/water_099.tif,HSRS-SC/HSI/water/water_111.tif,same_ground_rot180,0.3303,"23 keypoints, pass 1"
+HSRS-SC/HSI/water/water_099.tif,HSRS-SC/HSI/water/water_112.tif,same_ground_rot180,0.0897,"5 keypoints, pass 1"
+HSRS-SC/HSI/water/water_100.tif,HSRS-SC/HSI/water/water_110.tif,same_ground_rot180,0.0318,"6 keypoints, pass 1"
+HSRS-SC/HSI/water/water_100.tif,HSRS-SC/HSI/water/water_111.tif,same_ground_rot180,0.1033,"8 keypoints, pass 1"
+HSRS-SC/HSI/water/water_101.tif,HSRS-SC/HSI/water/water_102.tif,touching,0.0,edge continuity score 1.81
+HSRS-SC/HSI/water/water_101.tif,HSRS-SC/HSI/water/water_120.tif,same_ground_rot180,0.4285,"65 keypoints, pass 1"
+HSRS-SC/HSI/water/water_101.tif,HSRS-SC/HSI/water/water_124.tif,same_ground_rot180,0.3047,"47 keypoints, pass 1"
+HSRS-SC/HSI/water/water_102.tif,HSRS-SC/HSI/water/water_119.tif,same_ground_rot180,0.4058,"40 keypoints, pass 1"
+HSRS-SC/HSI/water/water_102.tif,HSRS-SC/HSI/water/water_120.tif,same_ground_rot180,0.439,"43 keypoints, pass 1"
+HSRS-SC/HSI/water/water_102.tif,HSRS-SC/HSI/water/water_122.tif,same_ground_rot180,0.0826,"9 keypoints, pass 1"
+HSRS-SC/HSI/water/water_103.tif,HSRS-SC/HSI/water/water_119.tif,same_ground_rot180,0.2102,"27 keypoints, pass 1"
+HSRS-SC/HSI/water/water_104.tif,HSRS-SC/HSI/water/water_118.tif,same_ground_rot180,0.7583,"122 keypoints, pass 1"
+HSRS-SC/HSI/water/water_105.tif,HSRS-SC/HSI/water/water_106.tif,same_pixels,0.0016,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/water/water_105.tif,HSRS-SC/HSI/water/water_108.tif,same_pixels,0.0023,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/water/water_105.tif,HSRS-SC/HSI/water/water_118.tif,same_ground_rot180,0.1398,"18 keypoints, pass 1"
+HSRS-SC/HSI/water/water_111.tif,HSRS-SC/HSI/water/water_112.tif,touching,0.0,edge continuity score 1.69
+HSRS-SC/HSI/water/water_112.tif,HSRS-SC/HSI/water/water_113.tif,touching,0.0,edge continuity score 1.85
+HSRS-SC/HSI/water/water_112.tif,HSRS-SC/HSI/water/water_114.tif,touching,0.0,edge continuity score 2.19
+HSRS-SC/HSI/water/water_115.tif,HSRS-SC/HSI/water/water_188.tif,same_pixels,0.0069,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/water/water_115.tif,HSRS-SC/HSI/water/water_192.tif,same_pixels,0.0009,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/water/water_117.tif,HSRS-SC/HSI/water/water_129.tif,same_pixels,0.0545,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/water/water_117.tif,HSRS-SC/HSI/water/water_130.tif,touching,0.0,edge continuity score 1.71
+HSRS-SC/HSI/water/water_117.tif,HSRS-SC/HSI/water/water_147.tif,same_ground_rot180,0.1317,"22 keypoints, pass 1"
+HSRS-SC/HSI/water/water_119.tif,HSRS-SC/HSI/water/water_120.tif,touching,0.0,edge continuity score 1.64
+HSRS-SC/HSI/water/water_120.tif,HSRS-SC/HSI/water/water_124.tif,same_pixels,0.0019,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/water/water_125.tif,HSRS-SC/HSI/water/water_127.tif,touching,0.0,edge continuity score 1.72
+HSRS-SC/HSI/water/water_126.tif,HSRS-SC/HSI/water/water_147.tif,same_ground_rot180,0.1001,"17 keypoints, pass 1"
+HSRS-SC/HSI/water/water_129.tif,HSRS-SC/HSI/water/water_147.tif,same_ground_rot180,0.5322,"86 keypoints, pass 1"
+HSRS-SC/HSI/water/water_130.tif,HSRS-SC/HSI/water/water_131.tif,touching,0.0,edge continuity score 1.60
+HSRS-SC/HSI/water/water_130.tif,HSRS-SC/HSI/water/water_146.tif,same_ground_rot180,0.7329,"172 keypoints, pass 1"
+HSRS-SC/HSI/water/water_131.tif,HSRS-SC/HSI/water/water_144.tif,same_ground_rot180,0.3281,"30 keypoints, pass 1"
+HSRS-SC/HSI/water/water_131.tif,HSRS-SC/HSI/water/water_145.tif,same_ground_rot180,0.2317,"9 keypoints, pass 1"
+HSRS-SC/HSI/water/water_132.tif,HSRS-SC/HSI/water/water_145.tif,same_ground_rot180,0.7124,"128 keypoints, pass 1"
+HSRS-SC/HSI/water/water_133.tif,HSRS-SC/HSI/water/water_134.tif,same_pixels,0.0039,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/water/water_133.tif,HSRS-SC/HSI/water/water_162.tif,same_ground_rot180,0.333,"70 keypoints, pass 1"
+HSRS-SC/HSI/water/water_133.tif,HSRS-SC/HSI/water/water_163.tif,same_ground_rot180,0.0833,"7 keypoints, pass 1"
+HSRS-SC/HSI/water/water_133.tif,HSRS-SC/HSI/water/water_164.tif,same_ground_rot180,0.1935,"29 keypoints, pass 1"
+HSRS-SC/HSI/water/water_134.tif,HSRS-SC/HSI/water/water_161.tif,same_ground_rot180,0.3397,"61 keypoints, pass 1"
+HSRS-SC/HSI/water/water_134.tif,HSRS-SC/HSI/water/water_162.tif,same_ground_rot180,0.4063,"64 keypoints, pass 1"
+HSRS-SC/HSI/water/water_134.tif,HSRS-SC/HSI/water/water_163.tif,same_ground_rot180,0.1568,"28 keypoints, pass 1"
+HSRS-SC/HSI/water/water_135.tif,HSRS-SC/HSI/water/water_161.tif,same_ground_rot180,0.095,"4 keypoints, pass 1"
+HSRS-SC/HSI/water/water_136.tif,HSRS-SC/HSI/water/water_161.tif,same_ground_rot180,0.1168,"13 keypoints, pass 1"
+HSRS-SC/HSI/water/water_137.tif,HSRS-SC/HSI/water/water_138.tif,touching,0.0,edge continuity score 1.67
+HSRS-SC/HSI/water/water_137.tif,HSRS-SC/HSI/water/water_161.tif,same_ground_rot180,0.4607,"139 keypoints, pass 1"
+HSRS-SC/HSI/water/water_140.tif,HSRS-SC/HSI/water/water_142.tif,same_pixels,0.0004,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/water/water_141.tif,HSRS-SC/HSI/water/water_142.tif,same_pixels,0.0026,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/water/water_148.tif,HSRS-SC/HSI/water/water_191.tif,same_ground_rot180,0.5004,"86 keypoints, pass 1"
+HSRS-SC/HSI/water/water_149.tif,HSRS-SC/HSI/water/water_150.tif,touching,0.0,edge continuity score 1.48
+HSRS-SC/HSI/water/water_149.tif,HSRS-SC/HSI/water/water_189.tif,same_ground_rot180,0.3096,"36 keypoints, pass 1"
+HSRS-SC/HSI/water/water_151.tif,HSRS-SC/HSI/water/water_189.tif,same_ground_rot180,0.2928,"5 keypoints, pass 1"
+HSRS-SC/HSI/water/water_159.tif,HSRS-SC/HSI/water/water_160.tif,same_pixels,0.0078,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/water/water_159.tif,HSRS-SC/HSI/water/water_180.tif,same_ground_rot180,0.8254,"129 keypoints, pass 1"
+HSRS-SC/HSI/water/water_160.tif,HSRS-SC/HSI/water/water_179.tif,same_ground_rot180,0.8109,"175 keypoints, pass 1"
+HSRS-SC/HSI/water/water_161.tif,HSRS-SC/HSI/water/water_162.tif,touching,0.0,edge continuity score 1.73
+HSRS-SC/HSI/water/water_163.tif,HSRS-SC/HSI/water/water_164.tif,touching,0.0,edge continuity score 1.85
+HSRS-SC/HSI/water/water_168.tif,HSRS-SC/HSI/water/water_178.tif,same_ground_rot180,0.8971,"149 keypoints, pass 1"
+HSRS-SC/HSI/water/water_170.tif,HSRS-SC/HSI/water/water_200.tif,same_ground_rot180,0.7994,"234 keypoints, pass 1"
+HSRS-SC/HSI/water/water_173.tif,HSRS-SC/HSI/water/water_174.tif,touching,0.0,edge continuity score 1.70
+HSRS-SC/HSI/water/water_173.tif,HSRS-SC/HSI/water/water_199.tif,same_ground_rot180,0.0659,"15 keypoints, pass 1"
+HSRS-SC/HSI/water/water_174.tif,HSRS-SC/HSI/water/water_199.tif,same_ground_rot180,0.2093,"34 keypoints, pass 1"
+HSRS-SC/HSI/water/water_175.tif,HSRS-SC/HSI/water/water_197.tif,same_ground_rot180,0.5442,"77 keypoints, pass 1"
+HSRS-SC/HSI/water/water_175.tif,HSRS-SC/HSI/water/water_198.tif,same_ground_rot180,0.0861,"14 keypoints, pass 2 or 3, NCC 0.69"
+HSRS-SC/HSI/water/water_179.tif,HSRS-SC/HSI/water/water_180.tif,touching,0.0,edge continuity score 2.25
+HSRS-SC/HSI/water/water_181.tif,HSRS-SC/HSI/water/water_191.tif,touching,0.0,edge continuity score 1.70
+HSRS-SC/HSI/water/water_184.tif,HSRS-SC/HSI/water/water_187.tif,touching,0.0,edge continuity score 1.42
+HSRS-SC/HSI/water/water_185.tif,HSRS-SC/HSI/water/water_186.tif,touching,0.0,edge continuity score 1.98
+HSRS-SC/HSI/water/water_189.tif,HSRS-SC/HSI/water/water_190.tif,touching,0.0,edge continuity score 2.10
+HSRS-SC/HSI/water/water_197.tif,HSRS-SC/HSI/water/water_198.tif,same_pixels,0.0019,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/water/water_205.tif,HSRS-SC/HSI/water/water_206.tif,same_pixels,0.0038,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/water/water_205.tif,HSRS-SC/HSI/water/water_207.tif,same_pixels,0.0002,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/water/water_206.tif,HSRS-SC/HSI/water/water_207.tif,touching,0.0,edge continuity score 1.82
+HSRS-SC/HSI/water/water_206.tif,HSRS-SC/HSI/water/water_209.tif,same_pixels,0.0006,all 4 checked bands identical over the overlap
+HSRS-SC/HSI/water/water_208.tif,HSRS-SC/HSI/water/water_210.tif,same_pixels,0.0077,all 4 checked bands identical over the overlap

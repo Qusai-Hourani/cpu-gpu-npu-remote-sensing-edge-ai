@@ -1,185 +1,132 @@
-# CPU, GPU, and NPU Deployment for Remote-Sensing Image Classification on an Edge-Class Laptop
+# Latency and energy efficiency of an integrated neural processing unit for remote sensing image classification
 
-This repository contains the scripts, result tables, and figures supporting the paper:
+Code, data splits and result tables for the paper
 
-**CPU, GPU, and NPU Deployment for Remote-Sensing Image Classification on an Edge-Class Laptop: A Three-Dataset, Twelve-Model Study**
+> **Latency and energy efficiency of an integrated neural processing unit for remote sensing image classification**
+> Qusai Hourani, Zeeshan Abbas, Mobeen Ur Rehman. Manuscript under revision.
 
-## Overview
+The study compares seven *deployment paths* (a device with its runtime and its model file) on one laptop, with 12
+networks, three RGB datasets and one 48-band dataset, one image at a time.
 
-This project evaluates CPU, GPU, and NPU deployment performance for remote-sensing image classification on an edge-class laptop. The study compares twelve lightweight and modern vision models across three remote-sensing datasets using a single-image inference setting.
+| Path | Runtime | Model file |
+|---|---|---|
+| CPU, PyTorch | PyTorch | checkpoint, FP32 |
+| GPU, PyTorch | PyTorch, CUDA | checkpoint, FP32 |
+| GPU, ONNX Runtime | ONNX Runtime, CUDA execution provider | ONNX, FP32 |
+| CPU, OpenVINO | ONNX Runtime, OpenVINO execution provider | same ONNX, FP32 |
+| NPU, OpenVINO | ONNX Runtime, OpenVINO execution provider | same ONNX, FP32 (the NPU computes in FP16) |
+| CPU, OpenVINO, INT8 | ONNX Runtime, OpenVINO execution provider | ONNX, INT8 |
+| NPU, OpenVINO, INT8 | ONNX Runtime, OpenVINO execution provider | same ONNX, INT8 |
 
-The goal is to study practical deployment behavior rather than only theoretical model complexity. The reported latency values should be interpreted as single-image inference-path latency, including framework and runtime execution overhead, not isolated accelerator-kernel time.
+## Main results
+
+- With FP32 files, the NPU accuracy stays within 0.10 percentage points of the GPU on the three RGB datasets.
+- With back-to-back calls, the NPU path is 4.94 times faster than PyTorch on the CPU. A factor of 3.76 comes with the
+  change of runtime on the same CPU, and 1.32 with the change of device.
+- The lead of the NPU over the same ONNX file on the CPU or GPU is not statistically significant after correction, and
+  it is lost when calls are 20 ms apart.
+- From the encoded RGB image to the class, INT8 on the CPU is most often the fastest path (22 of 36 cases), but quantisation
+  costs more than 1 percentage point of accuracy on the CPU in 10 of 36 cases.
+- With back-to-back calls, the NPU path (FP32 file) uses less processor and GPU energy than every CPU and GPU path for
+  all 12 networks: on average 0.28 times that of ONNX Runtime on the GPU.
+
+These results hold for the tested laptop, drivers and runtimes.
+
+## Contents
+
+| Folder | Content |
+|---|---|
+| `main_scripts/` | Training, ONNX export and the first measurement series (June 2026) |
+| `benchmark/scripts/` | All later experiments, T0 to T5 (see below) |
+| `benchmark/results_new/t3_splits/` | Training, validation and test images of EuroSAT, AID and RESISC45 |
+| `benchmark/results_new/t4_splits/` | HSRS-SC: five folds, groups of tiles, and the links between overlapping tiles |
+| `paper_tables/` | Result tables behind the figures and tables of the paper |
+| `run_summaries/` | Summary and system state of every run |
+| `analysis/` | Scripts that draw the figures and recompute the main ratios, intervals and tests |
+| `figures/` | Figures 2 to 7 and S1 to S5 |
+| `results/` | First measurement series (June 2026). Read its note before you use it |
+| `requirements/` | Package lists of the four Python environments |
+
+The state of the repository when the paper was first submitted is kept under the tag `submitted-june-2026`.
+
+## Trained models
+
+The PyTorch checkpoints and the ONNX files of the 12 networks for the three RGB datasets are in the release
+[v1.0-models](https://github.com/Qusai-Hourani/cpu-gpu-npu-remote-sensing-edge-ai/releases/tag/v1.0-models)
+(about 1.1 GB each). Models trained on HSRS-SC are not shared, because its licence (CC BY-NC-ND 4.0) does not allow
+adapted versions. For the same reason we share only file names and groups of that dataset, no images.
 
 ## Datasets
 
-The experiments use three remote-sensing image classification datasets:
+| Dataset | Images | Classes | Folder expected by the scripts |
+|---|---|---|---|
+| EuroSAT (RGB) | 27,000 | 10 | `data/eurosat/2750/<class>/` |
+| AID | 10,000 | 30 | `data/AID/<class>/` |
+| NWPU-RESISC45 | 31,500 | 45 | `data/NWPU-RESISC45/<class>/` |
+| HSRS-SC (48 bands) | 1,385 | 5 | `data/HSRS-SC/HSI/<class>/` |
 
-* **EuroSAT**: 10 land-use and land-cover classes
-* **AID**: 30 aerial scene classes
-* **RESISC45**: 45 remote-sensing scene classes
+Please get the images from their publishers. HSRS-SC: https://doi.org/10.57760/sciencedb.j00240.00035
 
-Each dataset uses a deterministic 80/10/10 train/validation/test split with seed 42. Images are resized to 224 x 224 and normalized using ImageNet mean and standard deviation. Training uses random horizontal flipping, while validation and testing use deterministic preprocessing.
+The RGB datasets are split at random (80/10/10, seed 42). In HSRS-SC, 788 of the 1,385 tiles share ground with another
+tile, so linked tiles stay together in one of 735 groups, and no group is divided between training and test images.
 
-## Models
+## Recompute the figures and statistics
 
-The benchmark includes twelve models:
-
-* ResNet18
-* MobileNetV2
-* MobileNetV3-Small
-* MobileNetV3-Large
-* EfficientNet-B0
-* EfficientNetV2-S
-* ShuffleNetV2
-* ConvNeXt-Tiny
-* RepViT-M0.9
-* StarNet-S4
-* SHViT-S4
-* MambaOut-Kobe
-
-The models are trained using ImageNet-pretrained weights where available, with the final classification layer adapted to the number of classes in each dataset.
-
-## Hardware
-
-Experiments were conducted on an edge-class laptop with:
-
-* Intel Core Ultra 9 275HX CPU
-* NVIDIA GeForce RTX 5070 Ti Laptop GPU
-* Integrated Intel NPU
-* Windows 11
-
-## Software Environments
-
-Two environments were used:
-
-* `ai_env`: PyTorch CPU/GPU training, CPU/GPU inference, ONNX export, result merging, and plotting
-* `npu_env`: ONNX Runtime with OpenVINO Execution Provider for NPU inference
-
-The repository includes:
+This needs only Python with numpy, pandas, scipy and matplotlib. Run from the top folder of the repository:
 
 ```text
-requirements_ai_env.txt
-requirements_npu_env.txt
+python analysis/compute_statistics.py
+python analysis/make_figures.py paper_tables run_summaries/t0_npu_summary.csv run_summaries/t5_energy_probe_battery/blocks.csv
 ```
 
-These files were exported from the actual environments used during the project.
+Both write into the current folder. Figure 1 is a hand-drawn diagram and is not made by the script.
 
-## Deployment Paths
+## Repeat the measurements
 
-Three deployment paths are evaluated:
-
-1. **CPU**: PyTorch CPU inference
-2. **GPU**: PyTorch CUDA inference
-3. **NPU**: ONNX Runtime with OpenVINO Execution Provider using `device_type=NPU`
-
-The NPU path uses ONNX-exported models. ONNX CPU sanity checks were performed before NPU benchmarking to verify that exported models preserved the expected behavior.
-
-## Benchmark Protocol
-
-The official inference benchmark uses batch size 1 to represent single-image edge responsiveness.
-
-For each model-dataset-accelerator combination, the benchmark records:
-
-* Test accuracy
-* Macro precision
-* Macro recall
-* Macro F1-score
-* Mean latency
-* Median latency
-* P95 latency
-* FPS
-* Accelerator speedup or latency ratio metrics
-
-The final benchmark contains:
+The measurement scripts need Windows 11, an Intel NPU and an NVIDIA GPU, and were run only on the laptop of the paper
+(Acer Predator Helios Neo 16S AI, Intel Core Ultra 9 275HX, GeForce RTX 5070 Ti Laptop GPU). They expect these folders next to `benchmark/`:
 
 ```text
-3 datasets x 12 models x 3 accelerators = 108 deployment results
+data/                               the datasets, as above
+models_converged/                   PyTorch checkpoints from the release
+onnx_models_converged_3datasets/    ONNX files from the release
+ai_env/   npu_env/                  Python environments (requirements/ai_env.txt, npu_env.txt)
+benchmark/ort_cuda_env/             environment for ONNX Runtime with CUDA (requirements/ort_cuda_env.txt)
+benchmark/quant_env/                environment for NNCF (requirements/quant_env.txt)
 ```
 
-## Main Findings
+| Test | Question | Start with |
+|---|---|---|
+| T0 | Does a pause between calls change the latency? | `t0_idle_gap.py --backend npu --output-csv benchmark/results_new/t0_npu.csv` |
+| T1 | Latency of the five FP32 paths and two GPU controls (FP16, I/O binding) at pauses of 0, 5 and 20 ms | `t1_prepare.py`, then `t1_run_all.py --full --affinity default --gpu-mode dgpu --screen on` |
+| T2 | Operator profiles | `t2_run_all.py --full --gpu-mode dgpu` |
+| T3 | INT8: accuracy (A), latency (B), encoded image to class (C) | `t3_run_all.py --stage A --gpu-mode dgpu --full`, then the same with `--stage B` and `--stage C` |
+| T4 | 48 bands: training, accuracy, latency (B), encoded image to class (C) | see the order below |
+| T5 | Energy per image | `t5_run_energy.py --all` |
 
-The final batch-size-1 benchmark shows:
+The scripts are in `benchmark/scripts/`. Start each one from the top folder of the repository, for example
+`python benchmark/scripts/t5_run_energy.py --all`. Each script explains its options with `--help` or in its first lines.
+`dgpu` means that only the NVIDIA GPU is active.
 
-* Accuracy is preserved across CPU, GPU, and NPU deployment paths.
-* The maximum CPU-GPU and NPU-GPU accuracy differences are within 0.10 percentage points.
-* The NPU achieves the lowest latency in 29 out of 36 model-dataset cases.
-* The GPU is fastest in the remaining 7 cases.
-* The CPU is not the fastest deployment path for any model-dataset pair.
-* Accelerator performance is model-dependent and affected by runtime stack, operator composition, and batch size.
+Order of T4:
 
-## Repository Structure
+1. `t4_prepare.py`, then `t4_train.py --fold 1 --inputs all48` and `t4_train.py --fold 1 --inputs rgb3`. Training runs
+   offline and needs the ImageNet weights in the local cache of torchvision and timm. The June training script in
+   `main_scripts/` downloads them.
+2. `t4_export.py` and `t4_quantize.py` (files for the timing tests, fold 1).
+3. `t4_train_learn48.py` (fold 1, higher learning rate for the 45 extra bands), then `t4_train_folds.py` (folds 2 to 5).
+4. `t4_run_accuracy.py --gpu-mode dgpu` and `t4_run_folds_accuracy.py --gpu-mode dgpu`.
+5. `t4_run_timing.py --gpu-mode dgpu` with `--stage B` or `--stage C`, first with `--quick`, then with `--full`. The full
+   run starts only once the approval file named in its message exists.
 
-```text
-scripts/
-    Training, ONNX export, sanity checking, CPU/GPU/NPU benchmarking, merging, and plotting scripts.
+`t4_pilot.py` was a first check of the whole chain with two networks.
 
-results/
-    Final CSV and Markdown result tables used for the paper.
+The scripts in `benchmark/scripts/` stop rather than overwrite an earlier result. The older scripts in `main_scripts/`
+can overwrite checkpoints and training histories and add rows to existing tables, so give them an empty folder.
 
-figures/
-    Final publication figures generated from the result CSV files.
+Some checks (`t4_core_probe.py`, `t4_gpu_probe.py`, `t4_load_core_probe.py`, `t2_npu_probe.py`) were used to find
+problems and are included for completeness.
 
-paper/
-    Optional paper PDF, if included.
-```
+## Citation
 
-## Main Scripts
-
-The main pipeline scripts are:
-
-```text
-benchmark_train_gpu_v4_convergence_resisc45.py
-export_converged_3datasets_to_onnx.py
-onnx_cpu_sanity_converged_3datasets.py
-benchmark_gpu_batch1_3datasets.py
-benchmark_cpu_batch1_3datasets.py
-benchmark_npu_batch1_3datasets.py
-merge_batch1_cpu_gpu_npu_results.py
-plot_batch1_cpu_gpu_npu_results_publication.py
-```
-
-The intended workflow is:
-
-```text
-train models
-export trained checkpoints to ONNX
-run ONNX CPU sanity checks
-benchmark CPU, GPU, and NPU inference
-merge final results
-generate publication figures
-```
-
-## Final Result Files
-
-The final result files are:
-
-```text
-final_cpu_gpu_npu_batch1_comparison_3datasets.csv
-cpu_benchmark_results_batch1_3datasets.csv
-gpu_benchmark_results_batch1_3datasets.csv
-npu_benchmark_results_batch1_3datasets.csv
-table2_dataset_summary_batch1.csv
-table2_dataset_summary_batch1.md
-table3_best_fastest_batch1.csv
-table3_best_fastest_batch1.md
-batch1_merge_validation_report.txt
-```
-
-## Trained Models and ONNX Files
-
-Trained PyTorch checkpoints and ONNX model files are available as GitHub Release assets:
-
-[Download trained model checkpoints and ONNX files](https://github.com/Qusai-Hourani/cpu-gpu-npu-remote-sensing-edge-ai/releases/tag/v1.0-models)
-
-The release contains:
-
-- `trained_pytorch_checkpoints_converged_3datasets.zip`
-- `onnx_models_converged_3datasets.zip`
-
-These files are provided separately from the main repository to avoid bloating the source-code history.
-
-## Notes on Large Files
-
-Large datasets and Python virtual environment folders are not included in this repository due to size constraints.
-
-The repository provides the source code, evaluation scripts, trained model release assets, result tables, figures, and environment files needed to support the paper and reproduce the analysis workflow.
+Please cite the paper once it is published. Until then, please cite this repository.

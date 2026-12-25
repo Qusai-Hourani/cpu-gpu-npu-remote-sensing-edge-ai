@@ -1,0 +1,1386 @@
+split,position,relative_path,class_index,class_name,group
+train,0,HSRS-SC/HSI/building/building_051.tif,1,building,60
+train,1,HSRS-SC/HSI/water/water_070.tif,4,water,2
+train,2,HSRS-SC/HSI/city building/city building_008.tif,2,city building,1
+train,3,HSRS-SC/HSI/building/building_035.tif,1,building,20
+train,4,HSRS-SC/HSI/idle region/idle region_143.tif,3,idle region,165
+train,5,HSRS-SC/HSI/idle region/idle region_070.tif,3,idle region,549
+train,6,HSRS-SC/HSI/agriculture/agriculture_189.tif,0,agriculture,111
+train,7,HSRS-SC/HSI/water/water_035.tif,4,water,1
+train,8,HSRS-SC/HSI/agriculture/agriculture_373.tif,0,agriculture,329
+train,9,HSRS-SC/HSI/water/water_124.tif,4,water,17
+train,10,HSRS-SC/HSI/agriculture/agriculture_102.tif,0,agriculture,25
+train,11,HSRS-SC/HSI/city building/city building_070.tif,2,city building,29
+train,12,HSRS-SC/HSI/building/building_139.tif,1,building,69
+train,13,HSRS-SC/HSI/agriculture/agriculture_069.tif,0,agriculture,94
+train,14,HSRS-SC/HSI/agriculture/agriculture_107.tif,0,agriculture,45
+train,15,HSRS-SC/HSI/building/building_013.tif,1,building,18
+train,16,HSRS-SC/HSI/agriculture/agriculture_086.tif,0,agriculture,97
+train,17,HSRS-SC/HSI/agriculture/agriculture_299.tif,0,agriculture,37
+train,18,HSRS-SC/HSI/city building/city building_050.tif,2,city building,1
+train,19,HSRS-SC/HSI/city building/city building_068.tif,2,city building,29
+train,20,HSRS-SC/HSI/idle region/idle region_238.tif,3,idle region,640
+train,21,HSRS-SC/HSI/water/water_209.tif,4,water,1
+train,22,HSRS-SC/HSI/agriculture/agriculture_407.tif,0,agriculture,3
+train,23,HSRS-SC/HSI/agriculture/agriculture_313.tif,0,agriculture,303
+train,24,HSRS-SC/HSI/agriculture/agriculture_296.tif,0,agriculture,37
+train,25,HSRS-SC/HSI/agriculture/agriculture_316.tif,0,agriculture,19
+train,26,HSRS-SC/HSI/building/building_161.tif,1,building,14
+train,27,HSRS-SC/HSI/agriculture/agriculture_080.tif,0,agriculture,42
+train,28,HSRS-SC/HSI/idle region/idle region_186.tif,3,idle region,607
+train,29,HSRS-SC/HSI/building/building_109.tif,1,building,146
+train,30,HSRS-SC/HSI/idle region/idle region_133.tif,3,idle region,3
+train,31,HSRS-SC/HSI/agriculture/agriculture_242.tif,0,agriculture,23
+train,32,HSRS-SC/HSI/idle region/idle region_261.tif,3,idle region,2
+train,33,HSRS-SC/HSI/water/water_057.tif,4,water,2
+train,34,HSRS-SC/HSI/city building/city building_028.tif,2,city building,1
+train,35,HSRS-SC/HSI/building/building_118.tif,1,building,24
+train,36,HSRS-SC/HSI/agriculture/agriculture_089.tif,0,agriculture,32
+train,37,HSRS-SC/HSI/city building/city building_136.tif,2,city building,491
+train,38,HSRS-SC/HSI/agriculture/agriculture_361.tif,0,agriculture,321
+train,39,HSRS-SC/HSI/agriculture/agriculture_432.tif,0,agriculture,74
+train,40,HSRS-SC/HSI/agriculture/agriculture_425.tif,0,agriculture,3
+train,41,HSRS-SC/HSI/water/water_181.tif,4,water,1
+train,42,HSRS-SC/HSI/agriculture/agriculture_280.tif,0,agriculture,285
+train,43,HSRS-SC/HSI/idle region/idle region_003.tif,3,idle region,501
+train,44,HSRS-SC/HSI/building/building_083.tif,1,building,102
+train,45,HSRS-SC/HSI/water/water_053.tif,4,water,2
+train,46,HSRS-SC/HSI/agriculture/agriculture_222.tif,0,agriculture,116
+train,47,HSRS-SC/HSI/building/building_221.tif,1,building,51
+train,48,HSRS-SC/HSI/city building/city building_025.tif,2,city building,1
+train,49,HSRS-SC/HSI/idle region/idle region_067.tif,3,idle region,546
+train,50,HSRS-SC/HSI/agriculture/agriculture_176.tif,0,agriculture,63
+train,51,HSRS-SC/HSI/building/building_056.tif,1,building,25
+train,52,HSRS-SC/HSI/idle region/idle region_228.tif,3,idle region,6
+train,53,HSRS-SC/HSI/agriculture/agriculture_054.tif,0,agriculture,206
+train,54,HSRS-SC/HSI/agriculture/agriculture_337.tif,0,agriculture,38
+train,55,HSRS-SC/HSI/city building/city building_003.tif,2,city building,1
+train,56,HSRS-SC/HSI/water/water_122.tif,4,water,17
+train,57,HSRS-SC/HSI/building/building_044.tif,1,building,16
+train,58,HSRS-SC/HSI/city building/city building_114.tif,2,city building,76
+train,59,HSRS-SC/HSI/agriculture/agriculture_065.tif,0,agriculture,92
+train,60,HSRS-SC/HSI/idle region/idle region_098.tif,3,idle region,170
+train,61,HSRS-SC/HSI/agriculture/agriculture_226.tif,0,agriculture,266
+train,62,HSRS-SC/HSI/agriculture/agriculture_177.tif,0,agriculture,5
+train,63,HSRS-SC/HSI/agriculture/agriculture_127.tif,0,agriculture,235
+train,64,HSRS-SC/HSI/agriculture/agriculture_186.tif,0,agriculture,110
+train,65,HSRS-SC/HSI/agriculture/agriculture_259.tif,0,agriculture,273
+train,66,HSRS-SC/HSI/idle region/idle region_189.tif,3,idle region,6
+train,67,HSRS-SC/HSI/agriculture/agriculture_333.tif,0,agriculture,8
+train,68,HSRS-SC/HSI/idle region/idle region_108.tif,3,idle region,575
+train,69,HSRS-SC/HSI/idle region/idle region_282.tif,3,idle region,665
+train,70,HSRS-SC/HSI/agriculture/agriculture_301.tif,0,agriculture,297
+train,71,HSRS-SC/HSI/building/building_167.tif,1,building,27
+train,72,HSRS-SC/HSI/idle region/idle region_247.tif,3,idle region,647
+train,73,HSRS-SC/HSI/idle region/idle region_008.tif,3,idle region,30
+train,74,HSRS-SC/HSI/building/building_054.tif,1,building,44
+train,75,HSRS-SC/HSI/water/water_198.tif,4,water,84
+train,76,HSRS-SC/HSI/water/water_078.tif,4,water,694
+train,77,HSRS-SC/HSI/building/building_076.tif,1,building,404
+train,78,HSRS-SC/HSI/idle region/idle region_150.tif,3,idle region,8
+train,79,HSRS-SC/HSI/idle region/idle region_092.tif,3,idle region,565
+train,80,HSRS-SC/HSI/city building/city building_085.tif,2,city building,160
+train,81,HSRS-SC/HSI/idle region/idle region_058.tif,3,idle region,539
+train,82,HSRS-SC/HSI/idle region/idle region_191.tif,3,idle region,6
+train,83,HSRS-SC/HSI/building/building_175.tif,1,building,421
+train,84,HSRS-SC/HSI/building/building_062.tif,1,building,33
+train,85,HSRS-SC/HSI/agriculture/agriculture_264.tif,0,agriculture,12
+train,86,HSRS-SC/HSI/building/building_131.tif,1,building,151
+train,87,HSRS-SC/HSI/agriculture/agriculture_429.tif,0,agriculture,3
+train,88,HSRS-SC/HSI/city building/city building_047.tif,2,city building,1
+train,89,HSRS-SC/HSI/building/building_173.tif,1,building,127
+train,90,HSRS-SC/HSI/agriculture/agriculture_093.tif,0,agriculture,222
+train,91,HSRS-SC/HSI/agriculture/agriculture_406.tif,0,agriculture,3
+train,92,HSRS-SC/HSI/agriculture/agriculture_419.tif,0,agriculture,350
+train,93,HSRS-SC/HSI/city building/city building_154.tif,2,city building,163
+train,94,HSRS-SC/HSI/agriculture/agriculture_308.tif,0,agriculture,122
+train,95,HSRS-SC/HSI/building/building_001.tif,1,building,85
+train,96,HSRS-SC/HSI/agriculture/agriculture_221.tif,0,agriculture,27
+train,97,HSRS-SC/HSI/water/water_019.tif,4,water,15
+train,98,HSRS-SC/HSI/idle region/idle region_020.tif,3,idle region,513
+train,99,HSRS-SC/HSI/idle region/idle region_300.tif,3,idle region,681
+train,100,HSRS-SC/HSI/building/building_176.tif,1,building,73
+train,101,HSRS-SC/HSI/building/building_015.tif,1,building,18
+train,102,HSRS-SC/HSI/city building/city building_039.tif,2,city building,1
+train,103,HSRS-SC/HSI/building/building_068.tif,1,building,46
+train,104,HSRS-SC/HSI/agriculture/agriculture_109.tif,0,agriculture,224
+train,105,HSRS-SC/HSI/agriculture/agriculture_398.tif,0,agriculture,5
+train,106,HSRS-SC/HSI/idle region/idle region_257.tif,3,idle region,655
+train,107,HSRS-SC/HSI/water/water_052.tif,4,water,690
+train,108,HSRS-SC/HSI/agriculture/agriculture_140.tif,0,agriculture,3
+train,109,HSRS-SC/HSI/agriculture/agriculture_238.tif,0,agriculture,20
+train,110,HSRS-SC/HSI/agriculture/agriculture_485.tif,0,agriculture,394
+train,111,HSRS-SC/HSI/agriculture/agriculture_330.tif,0,agriculture,8
+train,112,HSRS-SC/HSI/agriculture/agriculture_204.tif,0,agriculture,66
+train,113,HSRS-SC/HSI/agriculture/agriculture_170.tif,0,agriculture,62
+train,114,HSRS-SC/HSI/agriculture/agriculture_433.tif,0,agriculture,360
+train,115,HSRS-SC/HSI/idle region/idle region_280.tif,3,idle region,663
+train,116,HSRS-SC/HSI/water/water_190.tif,4,water,1
+train,117,HSRS-SC/HSI/water/water_188.tif,4,water,1
+train,118,HSRS-SC/HSI/idle region/idle region_122.tif,3,idle region,585
+train,119,HSRS-SC/HSI/agriculture/agriculture_236.tif,0,agriculture,6
+train,120,HSRS-SC/HSI/idle region/idle region_059.tif,3,idle region,540
+train,121,HSRS-SC/HSI/agriculture/agriculture_161.tif,0,agriculture,48
+train,122,HSRS-SC/HSI/agriculture/agriculture_470.tif,0,agriculture,384
+train,123,HSRS-SC/HSI/agriculture/agriculture_248.tif,0,agriculture,57
+train,124,HSRS-SC/HSI/idle region/idle region_258.tif,3,idle region,174
+train,125,HSRS-SC/HSI/idle region/idle region_169.tif,3,idle region,174
+train,126,HSRS-SC/HSI/agriculture/agriculture_422.tif,0,agriculture,353
+train,127,HSRS-SC/HSI/water/water_163.tif,4,water,2
+train,128,HSRS-SC/HSI/agriculture/agriculture_258.tif,0,agriculture,40
+train,129,HSRS-SC/HSI/building/building_171.tif,1,building,72
+train,130,HSRS-SC/HSI/idle region/idle region_149.tif,3,idle region,8
+train,131,HSRS-SC/HSI/agriculture/agriculture_459.tif,0,agriculture,377
+train,132,HSRS-SC/HSI/agriculture/agriculture_030.tif,0,agriculture,201
+train,133,HSRS-SC/HSI/agriculture/agriculture_460.tif,0,agriculture,378
+train,134,HSRS-SC/HSI/building/building_169.tif,1,building,420
+train,135,HSRS-SC/HSI/city building/city building_038.tif,2,city building,1
+train,136,HSRS-SC/HSI/water/water_016.tif,4,water,15
+train,137,HSRS-SC/HSI/agriculture/agriculture_417.tif,0,agriculture,3
+train,138,HSRS-SC/HSI/city building/city building_016.tif,2,city building,1
+train,139,HSRS-SC/HSI/idle region/idle region_009.tif,3,idle region,30
+train,140,HSRS-SC/HSI/idle region/idle region_267.tif,3,idle region,124
+train,141,HSRS-SC/HSI/idle region/idle region_266.tif,3,idle region,657
+train,142,HSRS-SC/HSI/building/building_017.tif,1,building,12
+train,143,HSRS-SC/HSI/building/building_097.tif,1,building,5
+train,144,HSRS-SC/HSI/agriculture/agriculture_185.tif,0,agriculture,109
+train,145,HSRS-SC/HSI/agriculture/agriculture_008.tif,0,agriculture,87
+train,146,HSRS-SC/HSI/agriculture/agriculture_179.tif,0,agriculture,34
+train,147,HSRS-SC/HSI/idle region/idle region_242.tif,3,idle region,6
+train,148,HSRS-SC/HSI/water/water_047.tif,4,water,688
+train,149,HSRS-SC/HSI/building/building_086.tif,1,building,407
+train,150,HSRS-SC/HSI/idle region/idle region_101.tif,3,idle region,80
+train,151,HSRS-SC/HSI/agriculture/agriculture_119.tif,0,agriculture,47
+train,152,HSRS-SC/HSI/agriculture/agriculture_435.tif,0,agriculture,74
+train,153,HSRS-SC/HSI/building/building_055.tif,1,building,44
+train,154,HSRS-SC/HSI/building/building_145.tif,1,building,50
+train,155,HSRS-SC/HSI/idle region/idle region_049.tif,3,idle region,532
+train,156,HSRS-SC/HSI/city building/city building_037.tif,2,city building,469
+train,157,HSRS-SC/HSI/city building/city building_011.tif,2,city building,1
+train,158,HSRS-SC/HSI/agriculture/agriculture_276.tif,0,agriculture,282
+train,159,HSRS-SC/HSI/building/building_016.tif,1,building,398
+train,160,HSRS-SC/HSI/water/water_096.tif,4,water,9
+train,161,HSRS-SC/HSI/building/building_019.tif,1,building,12
+train,162,HSRS-SC/HSI/building/building_064.tif,1,building,99
+train,163,HSRS-SC/HSI/agriculture/agriculture_409.tif,0,agriculture,3
+train,164,HSRS-SC/HSI/water/water_032.tif,4,water,92
+train,165,HSRS-SC/HSI/agriculture/agriculture_145.tif,0,agriculture,3
+train,166,HSRS-SC/HSI/idle region/idle region_063.tif,3,idle region,543
+train,167,HSRS-SC/HSI/building/building_095.tif,1,building,5
+train,168,HSRS-SC/HSI/idle region/idle region_175.tif,3,idle region,30
+train,169,HSRS-SC/HSI/idle region/idle region_116.tif,3,idle region,79
+train,170,HSRS-SC/HSI/idle region/idle region_271.tif,3,idle region,3
+train,171,HSRS-SC/HSI/agriculture/agriculture_314.tif,0,agriculture,19
+train,172,HSRS-SC/HSI/agriculture/agriculture_018.tif,0,agriculture,191
+train,173,HSRS-SC/HSI/idle region/idle region_043.tif,3,idle region,527
+train,174,HSRS-SC/HSI/idle region/idle region_260.tif,3,idle region,1
+train,175,HSRS-SC/HSI/building/building_152.tif,1,building,416
+train,176,HSRS-SC/HSI/agriculture/agriculture_443.tif,0,agriculture,365
+train,177,HSRS-SC/HSI/agriculture/agriculture_043.tif,0,agriculture,57
+train,178,HSRS-SC/HSI/idle region/idle region_012.tif,3,idle region,507
+train,179,HSRS-SC/HSI/building/building_089.tif,1,building,3
+train,180,HSRS-SC/HSI/agriculture/agriculture_377.tif,0,agriculture,26
+train,181,HSRS-SC/HSI/agriculture/agriculture_347.tif,0,agriculture,316
+train,182,HSRS-SC/HSI/water/water_076.tif,4,water,2
+train,183,HSRS-SC/HSI/building/building_130.tif,1,building,27
+train,184,HSRS-SC/HSI/building/building_091.tif,1,building,5
+train,185,HSRS-SC/HSI/agriculture/agriculture_148.tif,0,agriculture,3
+train,186,HSRS-SC/HSI/agriculture/agriculture_162.tif,0,agriculture,48
+train,187,HSRS-SC/HSI/idle region/idle region_290.tif,3,idle region,80
+train,188,HSRS-SC/HSI/building/building_155.tif,1,building,37
+train,189,HSRS-SC/HSI/idle region/idle region_203.tif,3,idle region,615
+train,190,HSRS-SC/HSI/agriculture/agriculture_084.tif,0,agriculture,16
+train,191,HSRS-SC/HSI/agriculture/agriculture_021.tif,0,agriculture,194
+train,192,HSRS-SC/HSI/building/building_049.tif,1,building,43
+train,193,HSRS-SC/HSI/agriculture/agriculture_218.tif,0,agriculture,94
+train,194,HSRS-SC/HSI/water/water_074.tif,4,water,2
+train,195,HSRS-SC/HSI/building/building_018.tif,1,building,12
+train,196,HSRS-SC/HSI/agriculture/agriculture_331.tif,0,agriculture,8
+train,197,HSRS-SC/HSI/water/water_205.tif,4,water,1
+train,198,HSRS-SC/HSI/agriculture/agriculture_011.tif,0,agriculture,19
+train,199,HSRS-SC/HSI/building/building_125.tif,1,building,115
+train,200,HSRS-SC/HSI/agriculture/agriculture_359.tif,0,agriculture,73
+train,201,HSRS-SC/HSI/building/building_080.tif,1,building,108
+train,202,HSRS-SC/HSI/idle region/idle region_241.tif,3,idle region,6
+train,203,HSRS-SC/HSI/idle region/idle region_087.tif,3,idle region,171
+train,204,HSRS-SC/HSI/agriculture/agriculture_317.tif,0,agriculture,70
+train,205,HSRS-SC/HSI/building/building_223.tif,1,building,447
+train,206,HSRS-SC/HSI/building/building_099.tif,1,building,63
+train,207,HSRS-SC/HSI/agriculture/agriculture_234.tif,0,agriculture,20
+train,208,HSRS-SC/HSI/agriculture/agriculture_167.tif,0,agriculture,5
+train,209,HSRS-SC/HSI/agriculture/agriculture_150.tif,0,agriculture,105
+train,210,HSRS-SC/HSI/city building/city building_086.tif,2,city building,160
+train,211,HSRS-SC/HSI/agriculture/agriculture_022.tif,0,agriculture,40
+train,212,HSRS-SC/HSI/city building/city building_152.tif,2,city building,1
+train,213,HSRS-SC/HSI/city building/city building_018.tif,2,city building,1
+train,214,HSRS-SC/HSI/water/water_191.tif,4,water,1
+train,215,HSRS-SC/HSI/building/building_182.tif,1,building,131
+train,216,HSRS-SC/HSI/building/building_230.tif,1,building,452
+train,217,HSRS-SC/HSI/city building/city building_065.tif,2,city building,156
+train,218,HSRS-SC/HSI/building/building_007.tif,1,building,88
+train,219,HSRS-SC/HSI/building/building_163.tif,1,building,70
+train,220,HSRS-SC/HSI/idle region/idle region_041.tif,3,idle region,77
+train,221,HSRS-SC/HSI/building/building_036.tif,1,building,20
+train,222,HSRS-SC/HSI/water/water_003.tif,4,water,9
+train,223,HSRS-SC/HSI/idle region/idle region_048.tif,3,idle region,48
+train,224,HSRS-SC/HSI/idle region/idle region_235.tif,3,idle region,638
+train,225,HSRS-SC/HSI/idle region/idle region_128.tif,3,idle region,81
+train,226,HSRS-SC/HSI/idle region/idle region_076.tif,3,idle region,554
+train,227,HSRS-SC/HSI/water/water_063.tif,4,water,176
+train,228,HSRS-SC/HSI/agriculture/agriculture_463.tif,0,agriculture,381
+train,229,HSRS-SC/HSI/water/water_115.tif,4,water,1
+train,230,HSRS-SC/HSI/agriculture/agriculture_326.tif,0,agriculture,309
+train,231,HSRS-SC/HSI/idle region/idle region_226.tif,3,idle region,6
+train,232,HSRS-SC/HSI/idle region/idle region_216.tif,3,idle region,625
+train,233,HSRS-SC/HSI/agriculture/agriculture_142.tif,0,agriculture,3
+train,234,HSRS-SC/HSI/agriculture/agriculture_344.tif,0,agriculture,314
+train,235,HSRS-SC/HSI/idle region/idle region_032.tif,3,idle region,15
+train,236,HSRS-SC/HSI/idle region/idle region_131.tif,3,idle region,3
+train,237,HSRS-SC/HSI/building/building_075.tif,1,building,147
+train,238,HSRS-SC/HSI/city building/city building_020.tif,2,city building,1
+train,239,HSRS-SC/HSI/idle region/idle region_141.tif,3,idle region,596
+train,240,HSRS-SC/HSI/idle region/idle region_166.tif,3,idle region,600
+train,241,HSRS-SC/HSI/agriculture/agriculture_007.tif,0,agriculture,18
+train,242,HSRS-SC/HSI/agriculture/agriculture_268.tif,0,agriculture,119
+train,243,HSRS-SC/HSI/water/water_087.tif,4,water,1
+train,244,HSRS-SC/HSI/agriculture/agriculture_196.tif,0,agriculture,45
+train,245,HSRS-SC/HSI/building/building_203.tif,1,building,152
+train,246,HSRS-SC/HSI/agriculture/agriculture_480.tif,0,agriculture,138
+train,247,HSRS-SC/HSI/city building/city building_055.tif,2,city building,1
+train,248,HSRS-SC/HSI/city building/city building_112.tif,2,city building,76
+train,249,HSRS-SC/HSI/idle region/idle region_190.tif,3,idle region,23
+train,250,HSRS-SC/HSI/water/water_165.tif,4,water,718
+train,251,HSRS-SC/HSI/building/building_098.tif,1,building,5
+train,252,HSRS-SC/HSI/agriculture/agriculture_058.tif,0,agriculture,20
+train,253,HSRS-SC/HSI/idle region/idle region_239.tif,3,idle region,641
+train,254,HSRS-SC/HSI/agriculture/agriculture_180.tif,0,agriculture,106
+train,255,HSRS-SC/HSI/idle region/idle region_215.tif,3,idle region,624
+train,256,HSRS-SC/HSI/idle region/idle region_237.tif,3,idle region,639
+train,257,HSRS-SC/HSI/city building/city building_118.tif,2,city building,52
+train,258,HSRS-SC/HSI/water/water_178.tif,4,water,179
+train,259,HSRS-SC/HSI/building/building_066.tif,1,building,401
+train,260,HSRS-SC/HSI/agriculture/agriculture_262.tif,0,agriculture,12
+train,261,HSRS-SC/HSI/agriculture/agriculture_076.tif,0,agriculture,42
+train,262,HSRS-SC/HSI/agriculture/agriculture_284.tif,0,agriculture,289
+train,263,HSRS-SC/HSI/agriculture/agriculture_081.tif,0,agriculture,59
+train,264,HSRS-SC/HSI/water/water_001.tif,4,water,17
+train,265,HSRS-SC/HSI/idle region/idle region_097.tif,3,idle region,80
+train,266,HSRS-SC/HSI/city building/city building_034.tif,2,city building,467
+train,267,HSRS-SC/HSI/water/water_099.tif,4,water,9
+train,268,HSRS-SC/HSI/agriculture/agriculture_101.tif,0,agriculture,25
+train,269,HSRS-SC/HSI/building/building_102.tif,1,building,47
+train,270,HSRS-SC/HSI/water/water_114.tif,4,water,9
+train,271,HSRS-SC/HSI/idle region/idle region_298.tif,3,idle region,679
+train,272,HSRS-SC/HSI/idle region/idle region_096.tif,3,idle region,568
+train,273,HSRS-SC/HSI/city building/city building_109.tif,2,city building,2
+train,274,HSRS-SC/HSI/agriculture/agriculture_135.tif,0,agriculture,242
+train,275,HSRS-SC/HSI/water/water_103.tif,4,water,17
+train,276,HSRS-SC/HSI/water/water_059.tif,4,water,2
+train,277,HSRS-SC/HSI/idle region/idle region_163.tif,3,idle region,2
+train,278,HSRS-SC/HSI/water/water_206.tif,4,water,1
+train,279,HSRS-SC/HSI/agriculture/agriculture_195.tif,0,agriculture,26
+train,280,HSRS-SC/HSI/agriculture/agriculture_113.tif,0,agriculture,100
+train,281,HSRS-SC/HSI/water/water_098.tif,4,water,9
+train,282,HSRS-SC/HSI/agriculture/agriculture_172.tif,0,agriculture,5
+train,283,HSRS-SC/HSI/agriculture/agriculture_143.tif,0,agriculture,104
+train,284,HSRS-SC/HSI/water/water_158.tif,4,water,717
+train,285,HSRS-SC/HSI/city building/city building_103.tif,2,city building,161
+train,286,HSRS-SC/HSI/idle region/idle region_181.tif,3,idle region,6
+train,287,HSRS-SC/HSI/building/building_138.tif,1,building,40
+train,288,HSRS-SC/HSI/agriculture/agriculture_099.tif,0,agriculture,43
+train,289,HSRS-SC/HSI/agriculture/agriculture_070.tif,0,agriculture,212
+train,290,HSRS-SC/HSI/water/water_102.tif,4,water,17
+train,291,HSRS-SC/HSI/city building/city building_015.tif,2,city building,1
+train,292,HSRS-SC/HSI/agriculture/agriculture_048.tif,0,agriculture,203
+train,293,HSRS-SC/HSI/idle region/idle region_173.tif,3,idle region,603
+train,294,HSRS-SC/HSI/idle region/idle region_152.tif,3,idle region,2
+train,295,HSRS-SC/HSI/idle region/idle region_207.tif,3,idle region,617
+train,296,HSRS-SC/HSI/building/building_002.tif,1,building,395
+train,297,HSRS-SC/HSI/water/water_060.tif,4,water,2
+train,298,HSRS-SC/HSI/agriculture/agriculture_353.tif,0,agriculture,126
+train,299,HSRS-SC/HSI/water/water_024.tif,4,water,77
+train,300,HSRS-SC/HSI/water/water_202.tif,4,water,732
+train,301,HSRS-SC/HSI/idle region/idle region_065.tif,3,idle region,544
+train,302,HSRS-SC/HSI/agriculture/agriculture_104.tif,0,agriculture,25
+train,303,HSRS-SC/HSI/idle region/idle region_099.tif,3,idle region,569
+train,304,HSRS-SC/HSI/agriculture/agriculture_163.tif,0,agriculture,5
+train,305,HSRS-SC/HSI/water/water_199.tif,4,water,83
+train,306,HSRS-SC/HSI/idle region/idle region_050.tif,3,idle region,533
+train,307,HSRS-SC/HSI/agriculture/agriculture_241.tif,0,agriculture,91
+train,308,HSRS-SC/HSI/idle region/idle region_086.tif,3,idle region,560
+train,309,HSRS-SC/HSI/agriculture/agriculture_206.tif,0,agriculture,114
+train,310,HSRS-SC/HSI/idle region/idle region_252.tif,3,idle region,650
+train,311,HSRS-SC/HSI/agriculture/agriculture_304.tif,0,agriculture,299
+train,312,HSRS-SC/HSI/agriculture/agriculture_166.tif,0,agriculture,5
+train,313,HSRS-SC/HSI/water/water_176.tif,4,water,724
+train,314,HSRS-SC/HSI/building/building_156.tif,1,building,418
+train,315,HSRS-SC/HSI/idle region/idle region_033.tif,3,idle region,15
+train,316,HSRS-SC/HSI/water/water_120.tif,4,water,17
+train,317,HSRS-SC/HSI/agriculture/agriculture_208.tif,0,agriculture,260
+train,318,HSRS-SC/HSI/agriculture/agriculture_389.tif,0,agriculture,335
+train,319,HSRS-SC/HSI/building/building_164.tif,1,building,125
+train,320,HSRS-SC/HSI/agriculture/agriculture_122.tif,0,agriculture,231
+train,321,HSRS-SC/HSI/agriculture/agriculture_279.tif,0,agriculture,120
+train,322,HSRS-SC/HSI/agriculture/agriculture_047.tif,0,agriculture,90
+train,323,HSRS-SC/HSI/idle region/idle region_120.tif,3,idle region,79
+train,324,HSRS-SC/HSI/agriculture/agriculture_111.tif,0,agriculture,46
+train,325,HSRS-SC/HSI/agriculture/agriculture_092.tif,0,agriculture,16
+train,326,HSRS-SC/HSI/agriculture/agriculture_484.tif,0,agriculture,393
+train,327,HSRS-SC/HSI/city building/city building_010.tif,2,city building,1
+train,328,HSRS-SC/HSI/water/water_152.tif,4,water,711
+train,329,HSRS-SC/HSI/water/water_174.tif,4,water,83
+train,330,HSRS-SC/HSI/water/water_015.tif,4,water,684
+train,331,HSRS-SC/HSI/agriculture/agriculture_400.tif,0,agriculture,339
+train,332,HSRS-SC/HSI/agriculture/agriculture_060.tif,0,agriculture,20
+train,333,HSRS-SC/HSI/water/water_148.tif,4,water,1
+train,334,HSRS-SC/HSI/city building/city building_139.tif,2,city building,1
+train,335,HSRS-SC/HSI/agriculture/agriculture_141.tif,0,agriculture,3
+train,336,HSRS-SC/HSI/agriculture/agriculture_368.tif,0,agriculture,129
+train,337,HSRS-SC/HSI/water/water_161.tif,4,water,2
+train,338,HSRS-SC/HSI/agriculture/agriculture_444.tif,0,agriculture,366
+train,339,HSRS-SC/HSI/idle region/idle region_016.tif,3,idle region,510
+train,340,HSRS-SC/HSI/city building/city building_054.tif,2,city building,1
+train,341,HSRS-SC/HSI/agriculture/agriculture_165.tif,0,agriculture,5
+train,342,HSRS-SC/HSI/idle region/idle region_275.tif,3,idle region,75
+train,343,HSRS-SC/HSI/building/building_101.tif,1,building,106
+train,344,HSRS-SC/HSI/building/building_123.tif,1,building,21
+train,345,HSRS-SC/HSI/city building/city building_019.tif,2,city building,1
+train,346,HSRS-SC/HSI/water/water_162.tif,4,water,2
+train,347,HSRS-SC/HSI/building/building_108.tif,1,building,145
+train,348,HSRS-SC/HSI/water/water_126.tif,4,water,11
+train,349,HSRS-SC/HSI/building/building_070.tif,1,building,100
+train,350,HSRS-SC/HSI/agriculture/agriculture_229.tif,0,agriculture,8
+train,351,HSRS-SC/HSI/building/building_111.tif,1,building,149
+train,352,HSRS-SC/HSI/idle region/idle region_079.tif,3,idle region,556
+train,353,HSRS-SC/HSI/idle region/idle region_130.tif,3,idle region,591
+train,354,HSRS-SC/HSI/agriculture/agriculture_372.tif,0,agriculture,129
+train,355,HSRS-SC/HSI/agriculture/agriculture_187.tif,0,agriculture,253
+train,356,HSRS-SC/HSI/building/building_197.tif,1,building,5
+train,357,HSRS-SC/HSI/water/water_113.tif,4,water,9
+train,358,HSRS-SC/HSI/building/building_039.tif,1,building,42
+train,359,HSRS-SC/HSI/city building/city building_149.tif,2,city building,162
+train,360,HSRS-SC/HSI/idle region/idle region_214.tif,3,idle region,623
+train,361,HSRS-SC/HSI/building/building_158.tif,1,building,69
+train,362,HSRS-SC/HSI/idle region/idle region_270.tif,3,idle region,8
+train,363,HSRS-SC/HSI/agriculture/agriculture_071.tif,0,agriculture,213
+train,364,HSRS-SC/HSI/idle region/idle region_066.tif,3,idle region,545
+train,365,HSRS-SC/HSI/idle region/idle region_229.tif,3,idle region,6
+train,366,HSRS-SC/HSI/agriculture/agriculture_364.tif,0,agriculture,324
+train,367,HSRS-SC/HSI/water/water_058.tif,4,water,2
+train,368,HSRS-SC/HSI/idle region/idle region_208.tif,3,idle region,122
+train,369,HSRS-SC/HSI/city building/city building_052.tif,2,city building,1
+train,370,HSRS-SC/HSI/water/water_197.tif,4,water,84
+train,371,HSRS-SC/HSI/water/water_160.tif,4,water,55
+train,372,HSRS-SC/HSI/agriculture/agriculture_243.tif,0,agriculture,23
+train,373,HSRS-SC/HSI/idle region/idle region_249.tif,3,idle region,648
+train,374,HSRS-SC/HSI/city building/city building_115.tif,2,city building,22
+train,375,HSRS-SC/HSI/water/water_186.tif,4,water,182
+train,376,HSRS-SC/HSI/idle region/idle region_182.tif,3,idle region,6
+train,377,HSRS-SC/HSI/building/building_085.tif,1,building,62
+train,378,HSRS-SC/HSI/agriculture/agriculture_106.tif,0,agriculture,99
+train,379,HSRS-SC/HSI/city building/city building_051.tif,2,city building,1
+train,380,HSRS-SC/HSI/agriculture/agriculture_203.tif,0,agriculture,66
+train,381,HSRS-SC/HSI/idle region/idle region_185.tif,3,idle region,6
+train,382,HSRS-SC/HSI/building/building_050.tif,1,building,24
+train,383,HSRS-SC/HSI/agriculture/agriculture_246.tif,0,agriculture,19
+train,384,HSRS-SC/HSI/building/building_060.tif,1,building,45
+train,385,HSRS-SC/HSI/idle region/idle region_085.tif,3,idle region,170
+train,386,HSRS-SC/HSI/agriculture/agriculture_181.tif,0,agriculture,47
+train,387,HSRS-SC/HSI/agriculture/agriculture_388.tif,0,agriculture,134
+train,388,HSRS-SC/HSI/idle region/idle region_167.tif,3,idle region,2
+train,389,HSRS-SC/HSI/agriculture/agriculture_010.tif,0,agriculture,56
+train,390,HSRS-SC/HSI/idle region/idle region_015.tif,3,idle region,509
+train,391,HSRS-SC/HSI/building/building_081.tif,1,building,406
+train,392,HSRS-SC/HSI/city building/city building_078.tif,2,city building,1
+train,393,HSRS-SC/HSI/agriculture/agriculture_378.tif,0,agriculture,26
+train,394,HSRS-SC/HSI/city building/city building_024.tif,2,city building,461
+train,395,HSRS-SC/HSI/agriculture/agriculture_390.tif,0,agriculture,107
+train,396,HSRS-SC/HSI/building/building_151.tif,1,building,50
+train,397,HSRS-SC/HSI/building/building_199.tif,1,building,3
+train,398,HSRS-SC/HSI/water/water_086.tif,4,water,1
+train,399,HSRS-SC/HSI/building/building_193.tif,1,building,34
+train,400,HSRS-SC/HSI/agriculture/agriculture_260.tif,0,agriculture,118
+train,401,HSRS-SC/HSI/idle region/idle region_162.tif,3,idle region,2
+train,402,HSRS-SC/HSI/agriculture/agriculture_040.tif,0,agriculture,57
+train,403,HSRS-SC/HSI/water/water_090.tif,4,water,700
+train,404,HSRS-SC/HSI/agriculture/agriculture_273.tif,0,agriculture,279
+train,405,HSRS-SC/HSI/agriculture/agriculture_059.tif,0,agriculture,20
+train,406,HSRS-SC/HSI/idle region/idle region_278.tif,3,idle region,661
+train,407,HSRS-SC/HSI/water/water_207.tif,4,water,1
+train,408,HSRS-SC/HSI/idle region/idle region_103.tif,3,idle region,169
+train,409,HSRS-SC/HSI/agriculture/agriculture_154.tif,0,agriculture,3
+train,410,HSRS-SC/HSI/city building/city building_004.tif,2,city building,1
+train,411,HSRS-SC/HSI/city building/city building_130.tif,2,city building,52
+train,412,HSRS-SC/HSI/idle region/idle region_268.tif,3,idle region,2
+train,413,HSRS-SC/HSI/water/water_020.tif,4,water,15
+train,414,HSRS-SC/HSI/agriculture/agriculture_094.tif,0,agriculture,32
+train,415,HSRS-SC/HSI/agriculture/agriculture_015.tif,0,agriculture,12
+train,416,HSRS-SC/HSI/city building/city building_062.tif,2,city building,1
+train,417,HSRS-SC/HSI/city building/city building_013.tif,2,city building,1
+train,418,HSRS-SC/HSI/agriculture/agriculture_227.tif,0,agriculture,8
+train,419,HSRS-SC/HSI/building/building_042.tif,1,building,16
+train,420,HSRS-SC/HSI/agriculture/agriculture_471.tif,0,agriculture,51
+train,421,HSRS-SC/HSI/building/building_057.tif,1,building,25
+train,422,HSRS-SC/HSI/agriculture/agriculture_355.tif,0,agriculture,21
+train,423,HSRS-SC/HSI/idle region/idle region_289.tif,3,idle region,671
+train,424,HSRS-SC/HSI/agriculture/agriculture_085.tif,0,agriculture,96
+train,425,HSRS-SC/HSI/water/water_195.tif,4,water,729
+train,426,HSRS-SC/HSI/water/water_014.tif,4,water,683
+train,427,HSRS-SC/HSI/building/building_189.tif,1,building,134
+train,428,HSRS-SC/HSI/agriculture/agriculture_310.tif,0,agriculture,14
+train,429,HSRS-SC/HSI/agriculture/agriculture_097.tif,0,agriculture,43
+train,430,HSRS-SC/HSI/agriculture/agriculture_112.tif,0,agriculture,225
+train,431,HSRS-SC/HSI/water/water_138.tif,4,water,2
+train,432,HSRS-SC/HSI/agriculture/agriculture_309.tif,0,agriculture,14
+train,433,HSRS-SC/HSI/building/building_143.tif,1,building,12
+train,434,HSRS-SC/HSI/building/building_140.tif,1,building,68
+train,435,HSRS-SC/HSI/building/building_041.tif,1,building,97
+train,436,HSRS-SC/HSI/agriculture/agriculture_108.tif,0,agriculture,223
+train,437,HSRS-SC/HSI/agriculture/agriculture_050.tif,0,agriculture,23
+train,438,HSRS-SC/HSI/city building/city building_081.tif,2,city building,158
+train,439,HSRS-SC/HSI/agriculture/agriculture_281.tif,0,agriculture,286
+train,440,HSRS-SC/HSI/agriculture/agriculture_146.tif,0,agriculture,3
+train,441,HSRS-SC/HSI/building/building_090.tif,1,building,3
+train,442,HSRS-SC/HSI/building/building_072.tif,1,building,146
+train,443,HSRS-SC/HSI/water/water_007.tif,4,water,2
+train,444,HSRS-SC/HSI/water/water_168.tif,4,water,179
+train,445,HSRS-SC/HSI/idle region/idle region_273.tif,3,idle region,81
+train,446,HSRS-SC/HSI/city building/city building_031.tif,2,city building,464
+train,447,HSRS-SC/HSI/agriculture/agriculture_418.tif,0,agriculture,349
+train,448,HSRS-SC/HSI/city building/city building_102.tif,2,city building,22
+train,449,HSRS-SC/HSI/building/building_094.tif,1,building,5
+train,450,HSRS-SC/HSI/city building/city building_064.tif,2,city building,1
+train,451,HSRS-SC/HSI/idle region/idle region_154.tif,3,idle region,2
+train,452,HSRS-SC/HSI/agriculture/agriculture_247.tif,0,agriculture,19
+train,453,HSRS-SC/HSI/idle region/idle region_243.tif,3,idle region,643
+train,454,HSRS-SC/HSI/agriculture/agriculture_338.tif,0,agriculture,27
+train,455,HSRS-SC/HSI/agriculture/agriculture_207.tif,0,agriculture,32
+train,456,HSRS-SC/HSI/agriculture/agriculture_458.tif,0,agriculture,376
+train,457,HSRS-SC/HSI/water/water_135.tif,4,water,2
+train,458,HSRS-SC/HSI/agriculture/agriculture_023.tif,0,agriculture,195
+train,459,HSRS-SC/HSI/city building/city building_029.tif,2,city building,462
+train,460,HSRS-SC/HSI/agriculture/agriculture_461.tif,0,agriculture,379
+train,461,HSRS-SC/HSI/agriculture/agriculture_006.tif,0,agriculture,86
+train,462,HSRS-SC/HSI/city building/city building_111.tif,2,city building,489
+train,463,HSRS-SC/HSI/agriculture/agriculture_066.tif,0,agriculture,93
+train,464,HSRS-SC/HSI/city building/city building_066.tif,2,city building,1
+train,465,HSRS-SC/HSI/idle region/idle region_042.tif,3,idle region,15
+train,466,HSRS-SC/HSI/water/water_095.tif,4,water,9
+train,467,HSRS-SC/HSI/idle region/idle region_134.tif,3,idle region,78
+train,468,HSRS-SC/HSI/building/building_100.tif,1,building,34
+train,469,HSRS-SC/HSI/agriculture/agriculture_068.tif,0,agriculture,211
+train,470,HSRS-SC/HSI/building/building_082.tif,1,building,47
+train,471,HSRS-SC/HSI/city building/city building_131.tif,2,city building,29
+train,472,HSRS-SC/HSI/agriculture/agriculture_230.tif,0,agriculture,8
+train,473,HSRS-SC/HSI/city building/city building_135.tif,2,city building,29
+train,474,HSRS-SC/HSI/city building/city building_089.tif,2,city building,22
+train,475,HSRS-SC/HSI/building/building_149.tif,1,building,18
+train,476,HSRS-SC/HSI/idle region/idle region_138.tif,3,idle region,595
+train,477,HSRS-SC/HSI/agriculture/agriculture_356.tif,0,agriculture,320
+train,478,HSRS-SC/HSI/city building/city building_147.tif,2,city building,162
+train,479,HSRS-SC/HSI/water/water_029.tif,4,water,1
+train,480,HSRS-SC/HSI/idle region/idle region_187.tif,3,idle region,608
+train,481,HSRS-SC/HSI/city building/city building_036.tif,2,city building,1
+train,482,HSRS-SC/HSI/agriculture/agriculture_474.tif,0,agriculture,385
+train,483,HSRS-SC/HSI/building/building_134.tif,1,building,14
+train,484,HSRS-SC/HSI/water/water_050.tif,4,water,8
+train,485,HSRS-SC/HSI/building/building_147.tif,1,building,415
+train,486,HSRS-SC/HSI/agriculture/agriculture_303.tif,0,agriculture,121
+train,487,HSRS-SC/HSI/agriculture/agriculture_416.tif,0,agriculture,3
+train,488,HSRS-SC/HSI/water/water_119.tif,4,water,17
+train,489,HSRS-SC/HSI/building/building_166.tif,1,building,38
+train,490,HSRS-SC/HSI/water/water_110.tif,4,water,9
+train,491,HSRS-SC/HSI/water/water_179.tif,4,water,55
+train,492,HSRS-SC/HSI/agriculture/agriculture_096.tif,0,agriculture,24
+train,493,HSRS-SC/HSI/city building/city building_040.tif,2,city building,1
+train,494,HSRS-SC/HSI/water/water_150.tif,4,water,1
+train,495,HSRS-SC/HSI/agriculture/agriculture_168.tif,0,agriculture,5
+train,496,HSRS-SC/HSI/idle region/idle region_234.tif,3,idle region,6
+train,497,HSRS-SC/HSI/idle region/idle region_036.tif,3,idle region,15
+train,498,HSRS-SC/HSI/agriculture/agriculture_194.tif,0,agriculture,26
+train,499,HSRS-SC/HSI/water/water_067.tif,4,water,1
+train,500,HSRS-SC/HSI/idle region/idle region_281.tif,3,idle region,664
+train,501,HSRS-SC/HSI/water/water_136.tif,4,water,2
+train,502,HSRS-SC/HSI/idle region/idle region_277.tif,3,idle region,660
+train,503,HSRS-SC/HSI/agriculture/agriculture_305.tif,0,agriculture,300
+train,504,HSRS-SC/HSI/building/building_174.tif,1,building,21
+train,505,HSRS-SC/HSI/agriculture/agriculture_329.tif,0,agriculture,8
+train,506,HSRS-SC/HSI/idle region/idle region_174.tif,3,idle region,151
+train,507,HSRS-SC/HSI/agriculture/agriculture_134.tif,0,agriculture,241
+train,508,HSRS-SC/HSI/agriculture/agriculture_098.tif,0,agriculture,98
+train,509,HSRS-SC/HSI/agriculture/agriculture_219.tif,0,agriculture,93
+train,510,HSRS-SC/HSI/idle region/idle region_259.tif,3,idle region,2
+train,511,HSRS-SC/HSI/city building/city building_012.tif,2,city building,1
+train,512,HSRS-SC/HSI/agriculture/agriculture_287.tif,0,agriculture,291
+train,513,HSRS-SC/HSI/agriculture/agriculture_116.tif,0,agriculture,227
+train,514,HSRS-SC/HSI/city building/city building_017.tif,2,city building,1
+train,515,HSRS-SC/HSI/building/building_183.tif,1,building,150
+train,516,HSRS-SC/HSI/water/water_149.tif,4,water,1
+train,517,HSRS-SC/HSI/agriculture/agriculture_420.tif,0,agriculture,351
+train,518,HSRS-SC/HSI/building/building_034.tif,1,building,23
+train,519,HSRS-SC/HSI/water/water_026.tif,4,water,15
+train,520,HSRS-SC/HSI/water/water_117.tif,4,water,11
+train,521,HSRS-SC/HSI/building/building_029.tif,1,building,90
+train,522,HSRS-SC/HSI/idle region/idle region_115.tif,3,idle region,581
+train,523,HSRS-SC/HSI/idle region/idle region_299.tif,3,idle region,680
+train,524,HSRS-SC/HSI/agriculture/agriculture_468.tif,0,agriculture,135
+train,525,HSRS-SC/HSI/city building/city building_073.tif,2,city building,1
+train,526,HSRS-SC/HSI/agriculture/agriculture_415.tif,0,agriculture,3
+train,527,HSRS-SC/HSI/agriculture/agriculture_088.tif,0,agriculture,16
+train,528,HSRS-SC/HSI/water/water_192.tif,4,water,1
+train,529,HSRS-SC/HSI/building/building_059.tif,1,building,25
+train,530,HSRS-SC/HSI/building/building_146.tif,1,building,50
+train,531,HSRS-SC/HSI/agriculture/agriculture_374.tif,0,agriculture,330
+train,532,HSRS-SC/HSI/agriculture/agriculture_397.tif,0,agriculture,3
+train,533,HSRS-SC/HSI/agriculture/agriculture_214.tif,0,agriculture,115
+train,534,HSRS-SC/HSI/water/water_083.tif,4,water,697
+train,535,HSRS-SC/HSI/agriculture/agriculture_209.tif,0,agriculture,96
+train,536,HSRS-SC/HSI/agriculture/agriculture_438.tif,0,agriculture,135
+train,537,HSRS-SC/HSI/agriculture/agriculture_267.tif,0,agriculture,18
+train,538,HSRS-SC/HSI/agriculture/agriculture_160.tif,0,agriculture,5
+train,539,HSRS-SC/HSI/water/water_133.tif,4,water,2
+train,540,HSRS-SC/HSI/water/water_004.tif,4,water,9
+train,541,HSRS-SC/HSI/idle region/idle region_161.tif,3,idle region,2
+train,542,HSRS-SC/HSI/agriculture/agriculture_123.tif,0,agriculture,232
+train,543,HSRS-SC/HSI/agriculture/agriculture_095.tif,0,agriculture,60
+train,544,HSRS-SC/HSI/idle region/idle region_095.tif,3,idle region,567
+train,545,HSRS-SC/HSI/idle region/idle region_075.tif,3,idle region,553
+train,546,HSRS-SC/HSI/idle region/idle region_151.tif,3,idle region,173
+train,547,HSRS-SC/HSI/agriculture/agriculture_371.tif,0,agriculture,26
+train,548,HSRS-SC/HSI/idle region/idle region_052.tif,3,idle region,535
+train,549,HSRS-SC/HSI/agriculture/agriculture_348.tif,0,agriculture,317
+train,550,HSRS-SC/HSI/city building/city building_113.tif,2,city building,76
+train,551,HSRS-SC/HSI/water/water_183.tif,4,water,163
+train,552,HSRS-SC/HSI/city building/city building_021.tif,2,city building,458
+train,553,HSRS-SC/HSI/water/water_146.tif,4,water,11
+train,554,HSRS-SC/HSI/building/building_067.tif,1,building,46
+train,555,HSRS-SC/HSI/idle region/idle region_062.tif,3,idle region,78
+train,556,HSRS-SC/HSI/building/building_198.tif,1,building,431
+train,557,HSRS-SC/HSI/city building/city building_077.tif,2,city building,1
+train,558,HSRS-SC/HSI/idle region/idle region_222.tif,3,idle region,630
+train,559,HSRS-SC/HSI/idle region/idle region_269.tif,3,idle region,173
+train,560,HSRS-SC/HSI/agriculture/agriculture_250.tif,0,agriculture,270
+train,561,HSRS-SC/HSI/water/water_105.tif,4,water,39
+train,562,HSRS-SC/HSI/agriculture/agriculture_358.tif,0,agriculture,21
+train,563,HSRS-SC/HSI/agriculture/agriculture_263.tif,0,agriculture,68
+train,564,HSRS-SC/HSI/agriculture/agriculture_213.tif,0,agriculture,21
+train,565,HSRS-SC/HSI/water/water_131.tif,4,water,11
+train,566,HSRS-SC/HSI/building/building_038.tif,1,building,59
+train,567,HSRS-SC/HSI/agriculture/agriculture_297.tif,0,agriculture,69
+train,568,HSRS-SC/HSI/agriculture/agriculture_073.tif,0,agriculture,95
+train,569,HSRS-SC/HSI/water/water_144.tif,4,water,11
+train,570,HSRS-SC/HSI/building/building_172.tif,1,building,126
+train,571,HSRS-SC/HSI/agriculture/agriculture_257.tif,0,agriculture,40
+train,572,HSRS-SC/HSI/city building/city building_079.tif,2,city building,1
+train,573,HSRS-SC/HSI/agriculture/agriculture_149.tif,0,agriculture,3
+train,574,HSRS-SC/HSI/idle region/idle region_285.tif,3,idle region,668
+train,575,HSRS-SC/HSI/agriculture/agriculture_121.tif,0,agriculture,230
+train,576,HSRS-SC/HSI/agriculture/agriculture_139.tif,0,agriculture,48
+train,577,HSRS-SC/HSI/agriculture/agriculture_327.tif,0,agriculture,8
+train,578,HSRS-SC/HSI/idle region/idle region_206.tif,3,idle region,121
+train,579,HSRS-SC/HSI/idle region/idle region_056.tif,3,idle region,537
+train,580,HSRS-SC/HSI/agriculture/agriculture_469.tif,0,agriculture,139
+train,581,HSRS-SC/HSI/water/water_154.tif,4,water,713
+train,582,HSRS-SC/HSI/agriculture/agriculture_205.tif,0,agriculture,259
+train,583,HSRS-SC/HSI/agriculture/agriculture_175.tif,0,agriculture,63
+train,584,HSRS-SC/HSI/agriculture/agriculture_184.tif,0,agriculture,252
+train,585,HSRS-SC/HSI/agriculture/agriculture_144.tif,0,agriculture,3
+train,586,HSRS-SC/HSI/idle region/idle region_094.tif,3,idle region,171
+train,587,HSRS-SC/HSI/city building/city building_093.tif,2,city building,22
+train,588,HSRS-SC/HSI/water/water_031.tif,4,water,687
+train,589,HSRS-SC/HSI/agriculture/agriculture_354.tif,0,agriculture,127
+train,590,HSRS-SC/HSI/agriculture/agriculture_325.tif,0,agriculture,8
+train,591,HSRS-SC/HSI/water/water_147.tif,4,water,11
+train,592,HSRS-SC/HSI/idle region/idle region_200.tif,3,idle region,612
+train,593,HSRS-SC/HSI/water/water_189.tif,4,water,1
+train,594,HSRS-SC/HSI/agriculture/agriculture_320.tif,0,agriculture,125
+train,595,HSRS-SC/HSI/agriculture/agriculture_394.tif,0,agriculture,5
+train,596,HSRS-SC/HSI/idle region/idle region_176.tif,3,idle region,604
+train,597,HSRS-SC/HSI/water/water_073.tif,4,water,2
+train,598,HSRS-SC/HSI/building/building_012.tif,1,building,56
+train,599,HSRS-SC/HSI/city building/city building_014.tif,2,city building,1
+train,600,HSRS-SC/HSI/idle region/idle region_171.tif,3,idle region,30
+train,601,HSRS-SC/HSI/building/building_063.tif,1,building,33
+train,602,HSRS-SC/HSI/idle region/idle region_080.tif,3,idle region,168
+train,603,HSRS-SC/HSI/agriculture/agriculture_090.tif,0,agriculture,220
+train,604,HSRS-SC/HSI/city building/city building_063.tif,2,city building,1
+train,605,HSRS-SC/HSI/agriculture/agriculture_478.tif,0,agriculture,389
+train,606,HSRS-SC/HSI/agriculture/agriculture_339.tif,0,agriculture,27
+train,607,HSRS-SC/HSI/building/building_121.tif,1,building,32
+train,608,HSRS-SC/HSI/building/building_092.tif,1,building,5
+train,609,HSRS-SC/HSI/idle region/idle region_205.tif,3,idle region,616
+train,610,HSRS-SC/HSI/agriculture/agriculture_074.tif,0,agriculture,215
+train,611,HSRS-SC/HSI/idle region/idle region_061.tif,3,idle region,542
+train,612,HSRS-SC/HSI/water/water_100.tif,4,water,9
+train,613,HSRS-SC/HSI/agriculture/agriculture_117.tif,0,agriculture,228
+train,614,HSRS-SC/HSI/idle region/idle region_233.tif,3,idle region,637
+train,615,HSRS-SC/HSI/agriculture/agriculture_063.tif,0,agriculture,209
+train,616,HSRS-SC/HSI/idle region/idle region_051.tif,3,idle region,534
+train,617,HSRS-SC/HSI/water/water_049.tif,4,water,689
+train,618,HSRS-SC/HSI/idle region/idle region_188.tif,3,idle region,6
+train,619,HSRS-SC/HSI/water/water_145.tif,4,water,11
+train,620,HSRS-SC/HSI/agriculture/agriculture_103.tif,0,agriculture,44
+train,621,HSRS-SC/HSI/agriculture/agriculture_352.tif,0,agriculture,72
+train,622,HSRS-SC/HSI/city building/city building_094.tif,2,city building,481
+train,623,HSRS-SC/HSI/water/water_130.tif,4,water,11
+train,624,HSRS-SC/HSI/water/water_064.tif,4,water,1
+train,625,HSRS-SC/HSI/idle region/idle region_126.tif,3,idle region,589
+train,626,HSRS-SC/HSI/agriculture/agriculture_295.tif,0,agriculture,68
+train,627,HSRS-SC/HSI/agriculture/agriculture_183.tif,0,agriculture,108
+train,628,HSRS-SC/HSI/agriculture/agriculture_293.tif,0,agriculture,37
+train,629,HSRS-SC/HSI/agriculture/agriculture_178.tif,0,agriculture,34
+train,630,HSRS-SC/HSI/idle region/idle region_194.tif,3,idle region,6
+train,631,HSRS-SC/HSI/agriculture/agriculture_083.tif,0,agriculture,16
+train,632,HSRS-SC/HSI/building/building_205.tif,1,building,70
+train,633,HSRS-SC/HSI/agriculture/agriculture_087.tif,0,agriculture,219
+train,634,HSRS-SC/HSI/agriculture/agriculture_255.tif,0,agriculture,272
+train,635,HSRS-SC/HSI/city building/city building_048.tif,2,city building,1
+train,636,HSRS-SC/HSI/city building/city building_140.tif,2,city building,53
+train,637,HSRS-SC/HSI/agriculture/agriculture_251.tif,0,agriculture,14
+train,638,HSRS-SC/HSI/idle region/idle region_028.tif,3,idle region,520
+train,639,HSRS-SC/HSI/water/water_065.tif,4,water,1
+train,640,HSRS-SC/HSI/agriculture/agriculture_057.tif,0,agriculture,91
+train,641,HSRS-SC/HSI/water/water_164.tif,4,water,2
+train,642,HSRS-SC/HSI/building/building_126.tif,1,building,72
+train,643,HSRS-SC/HSI/building/building_058.tif,1,building,33
+train,644,HSRS-SC/HSI/idle region/idle region_110.tif,3,idle region,577
+train,645,HSRS-SC/HSI/city building/city building_080.tif,2,city building,1
+train,646,HSRS-SC/HSI/water/water_116.tif,4,water,705
+train,647,HSRS-SC/HSI/idle region/idle region_105.tif,3,idle region,573
+train,648,HSRS-SC/HSI/agriculture/agriculture_155.tif,0,agriculture,246
+train,649,HSRS-SC/HSI/idle region/idle region_129.tif,3,idle region,81
+train,650,HSRS-SC/HSI/building/building_120.tif,1,building,114
+train,651,HSRS-SC/HSI/agriculture/agriculture_212.tif,0,agriculture,21
+train,652,HSRS-SC/HSI/idle region/idle region_007.tif,3,idle region,504
+train,653,HSRS-SC/HSI/idle region/idle region_177.tif,3,idle region,605
+train,654,HSRS-SC/HSI/agriculture/agriculture_152.tif,0,agriculture,3
+train,655,HSRS-SC/HSI/idle region/idle region_064.tif,3,idle region,78
+train,656,HSRS-SC/HSI/idle region/idle region_018.tif,3,idle region,511
+train,657,HSRS-SC/HSI/agriculture/agriculture_254.tif,0,agriculture,67
+train,658,HSRS-SC/HSI/idle region/idle region_119.tif,3,idle region,584
+train,659,HSRS-SC/HSI/water/water_075.tif,4,water,2
+train,660,HSRS-SC/HSI/agriculture/agriculture_147.tif,0,agriculture,3
+train,661,HSRS-SC/HSI/idle region/idle region_127.tif,3,idle region,590
+train,662,HSRS-SC/HSI/water/water_129.tif,4,water,11
+train,663,HSRS-SC/HSI/idle region/idle region_287.tif,3,idle region,172
+train,664,HSRS-SC/HSI/water/water_137.tif,4,water,2
+train,665,HSRS-SC/HSI/water/water_093.tif,4,water,9
+train,666,HSRS-SC/HSI/agriculture/agriculture_100.tif,0,agriculture,60
+train,667,HSRS-SC/HSI/city building/city building_145.tif,2,city building,53
+train,668,HSRS-SC/HSI/building/building_107.tif,1,building,147
+train,669,HSRS-SC/HSI/agriculture/agriculture_125.tif,0,agriculture,234
+train,670,HSRS-SC/HSI/agriculture/agriculture_454.tif,0,agriculture,138
+train,671,HSRS-SC/HSI/building/building_128.tif,1,building,42
+train,672,HSRS-SC/HSI/agriculture/agriculture_105.tif,0,agriculture,33
+train,673,HSRS-SC/HSI/idle region/idle region_006.tif,3,idle region,30
+train,674,HSRS-SC/HSI/city building/city building_044.tif,2,city building,471
+train,675,HSRS-SC/HSI/city building/city building_142.tif,2,city building,53
+train,676,HSRS-SC/HSI/agriculture/agriculture_336.tif,0,agriculture,38
+train,677,HSRS-SC/HSI/agriculture/agriculture_275.tif,0,agriculture,281
+train,678,HSRS-SC/HSI/building/building_224.tif,1,building,448
+train,679,HSRS-SC/HSI/idle region/idle region_124.tif,3,idle region,587
+train,680,HSRS-SC/HSI/agriculture/agriculture_285.tif,0,agriculture,119
+train,681,HSRS-SC/HSI/idle region/idle region_132.tif,3,idle region,592
+train,682,HSRS-SC/HSI/water/water_068.tif,4,water,1
+train,683,HSRS-SC/HSI/idle region/idle region_240.tif,3,idle region,642
+train,684,HSRS-SC/HSI/agriculture/agriculture_472.tif,0,agriculture,51
+train,685,HSRS-SC/HSI/agriculture/agriculture_136.tif,0,agriculture,62
+train,686,HSRS-SC/HSI/idle region/idle region_172.tif,3,idle region,30
+train,687,HSRS-SC/HSI/idle region/idle region_029.tif,3,idle region,521
+train,688,HSRS-SC/HSI/water/water_180.tif,4,water,55
+train,689,HSRS-SC/HSI/water/water_046.tif,4,water,8
+train,690,HSRS-SC/HSI/idle region/idle region_031.tif,3,idle region,522
+train,691,HSRS-SC/HSI/water/water_061.tif,4,water,2
+train,692,HSRS-SC/HSI/agriculture/agriculture_465.tif,0,agriculture,382
+train,693,HSRS-SC/HSI/city building/city building_076.tif,2,city building,1
+train,694,HSRS-SC/HSI/building/building_157.tif,1,building,37
+train,695,HSRS-SC/HSI/agriculture/agriculture_171.tif,0,agriculture,5
+train,696,HSRS-SC/HSI/water/water_185.tif,4,water,182
+train,697,HSRS-SC/HSI/building/building_135.tif,1,building,67
+train,698,HSRS-SC/HSI/idle region/idle region_265.tif,3,idle region,656
+train,699,HSRS-SC/HSI/agriculture/agriculture_288.tif,0,agriculture,50
+train,700,HSRS-SC/HSI/building/building_037.tif,1,building,95
+train,701,HSRS-SC/HSI/water/water_008.tif,4,water,11
+train,702,HSRS-SC/HSI/building/building_214.tif,1,building,442
+train,703,HSRS-SC/HSI/agriculture/agriculture_455.tif,0,agriculture,374
+train,704,HSRS-SC/HSI/city building/city building_104.tif,2,city building,22
+train,705,HSRS-SC/HSI/agriculture/agriculture_387.tif,0,agriculture,334
+train,706,HSRS-SC/HSI/agriculture/agriculture_056.tif,0,agriculture,208
+train,707,HSRS-SC/HSI/idle region/idle region_111.tif,3,idle region,578
+train,708,HSRS-SC/HSI/agriculture/agriculture_252.tif,0,agriculture,14
+train,709,HSRS-SC/HSI/building/building_052.tif,1,building,399
+train,710,HSRS-SC/HSI/city building/city building_126.tif,2,city building,52
+train,711,HSRS-SC/HSI/building/building_014.tif,1,building,19
+train,712,HSRS-SC/HSI/agriculture/agriculture_332.tif,0,agriculture,38
+train,713,HSRS-SC/HSI/idle region/idle region_083.tif,3,idle region,558
+train,714,HSRS-SC/HSI/building/building_088.tif,1,building,409
+train,715,HSRS-SC/HSI/idle region/idle region_213.tif,3,idle region,622
+train,716,HSRS-SC/HSI/agriculture/agriculture_437.tif,0,agriculture,75
+train,717,HSRS-SC/HSI/building/building_114.tif,1,building,45
+train,718,HSRS-SC/HSI/agriculture/agriculture_392.tif,0,agriculture,34
+train,719,HSRS-SC/HSI/city building/city building_127.tif,2,city building,29
+train,720,HSRS-SC/HSI/agriculture/agriculture_272.tif,0,agriculture,278
+train,721,HSRS-SC/HSI/agriculture/agriculture_343.tif,0,agriculture,313
+train,722,HSRS-SC/HSI/idle region/idle region_244.tif,3,idle region,644
+train,723,HSRS-SC/HSI/building/building_185.tif,1,building,149
+train,724,HSRS-SC/HSI/water/water_118.tif,4,water,39
+train,725,HSRS-SC/HSI/agriculture/agriculture_312.tif,0,agriculture,14
+train,726,HSRS-SC/HSI/building/building_212.tif,1,building,152
+train,727,HSRS-SC/HSI/idle region/idle region_160.tif,3,idle region,598
+train,728,HSRS-SC/HSI/agriculture/agriculture_399.tif,0,agriculture,3
+train,729,HSRS-SC/HSI/agriculture/agriculture_328.tif,0,agriculture,310
+train,730,HSRS-SC/HSI/idle region/idle region_139.tif,3,idle region,3
+train,731,HSRS-SC/HSI/building/building_110.tif,1,building,111
+train,732,HSRS-SC/HSI/agriculture/agriculture_202.tif,0,agriculture,24
+train,733,HSRS-SC/HSI/building/building_124.tif,1,building,21
+train,734,HSRS-SC/HSI/building/building_009.tif,1,building,56
+train,735,HSRS-SC/HSI/agriculture/agriculture_053.tif,0,agriculture,23
+train,736,HSRS-SC/HSI/building/building_200.tif,1,building,3
+train,737,HSRS-SC/HSI/agriculture/agriculture_473.tif,0,agriculture,140
+train,738,HSRS-SC/HSI/building/building_112.tif,1,building,150
+train,739,HSRS-SC/HSI/idle region/idle region_136.tif,3,idle region,104
+train,740,HSRS-SC/HSI/building/building_141.tif,1,building,12
+train,741,HSRS-SC/HSI/agriculture/agriculture_477.tif,0,agriculture,388
+train,742,HSRS-SC/HSI/city building/city building_061.tif,2,city building,1
+train,743,HSRS-SC/HSI/water/water_030.tif,4,water,686
+train,744,HSRS-SC/HSI/agriculture/agriculture_446.tif,0,agriculture,38
+train,745,HSRS-SC/HSI/building/building_217.tif,1,building,444
+train,746,HSRS-SC/HSI/idle region/idle region_060.tif,3,idle region,541
+train,747,HSRS-SC/HSI/water/water_104.tif,4,water,39
+train,748,HSRS-SC/HSI/agriculture/agriculture_289.tif,0,agriculture,292
+train,749,HSRS-SC/HSI/building/building_137.tif,1,building,118
+train,750,HSRS-SC/HSI/water/water_151.tif,4,water,1
+train,751,HSRS-SC/HSI/agriculture/agriculture_151.tif,0,agriculture,3
+train,752,HSRS-SC/HSI/water/water_088.tif,4,water,1
+train,753,HSRS-SC/HSI/idle region/idle region_232.tif,3,idle region,636
+train,754,HSRS-SC/HSI/agriculture/agriculture_157.tif,0,agriculture,3
+train,755,HSRS-SC/HSI/idle region/idle region_263.tif,3,idle region,1
+train,756,HSRS-SC/HSI/idle region/idle region_279.tif,3,idle region,662
+train,757,HSRS-SC/HSI/water/water_109.tif,4,water,704
+train,758,HSRS-SC/HSI/building/building_117.tif,1,building,66
+train,759,HSRS-SC/HSI/water/water_204.tif,4,water,1
+train,760,HSRS-SC/HSI/agriculture/agriculture_013.tif,0,agriculture,18
+train,761,HSRS-SC/HSI/building/building_071.tif,1,building,145
+train,762,HSRS-SC/HSI/building/building_187.tif,1,building,133
+train,763,HSRS-SC/HSI/city building/city building_005.tif,2,city building,1
+train,764,HSRS-SC/HSI/city building/city building_110.tif,2,city building,2
+train,765,HSRS-SC/HSI/city building/city building_108.tif,2,city building,488
+train,766,HSRS-SC/HSI/idle region/idle region_184.tif,3,idle region,6
+train,767,HSRS-SC/HSI/idle region/idle region_284.tif,3,idle region,667
+train,768,HSRS-SC/HSI/idle region/idle region_117.tif,3,idle region,582
+train,769,HSRS-SC/HSI/idle region/idle region_256.tif,3,idle region,654
+train,770,HSRS-SC/HSI/city building/city building_067.tif,2,city building,476
+train,771,HSRS-SC/HSI/idle region/idle region_113.tif,3,idle region,168
+train,772,HSRS-SC/HSI/agriculture/agriculture_220.tif,0,agriculture,27
+train,773,HSRS-SC/HSI/building/building_142.tif,1,building,12
+train,774,HSRS-SC/HSI/building/building_096.tif,1,building,5
+train,775,HSRS-SC/HSI/city building/city building_125.tif,2,city building,52
+train,776,HSRS-SC/HSI/agriculture/agriculture_024.tif,0,agriculture,196
+train,777,HSRS-SC/HSI/city building/city building_107.tif,2,city building,487
+train,778,HSRS-SC/HSI/water/water_062.tif,4,water,176
+train,779,HSRS-SC/HSI/city building/city building_041.tif,2,city building,1
+train,780,HSRS-SC/HSI/city building/city building_042.tif,2,city building,1
+train,781,HSRS-SC/HSI/idle region/idle region_013.tif,3,idle region,508
+train,782,HSRS-SC/HSI/city building/city building_060.tif,2,city building,29
+train,783,HSRS-SC/HSI/agriculture/agriculture_182.tif,0,agriculture,107
+train,784,HSRS-SC/HSI/agriculture/agriculture_318.tif,0,agriculture,124
+train,785,HSRS-SC/HSI/idle region/idle region_204.tif,3,idle region,67
+train,786,HSRS-SC/HSI/city building/city building_027.tif,2,city building,1
+train,787,HSRS-SC/HSI/building/building_213.tif,1,building,441
+train,788,HSRS-SC/HSI/agriculture/agriculture_009.tif,0,agriculture,88
+train,789,HSRS-SC/HSI/water/water_066.tif,4,water,1
+train,790,HSRS-SC/HSI/agriculture/agriculture_379.tif,0,agriculture,332
+train,791,HSRS-SC/HSI/agriculture/agriculture_462.tif,0,agriculture,380
+train,792,HSRS-SC/HSI/agriculture/agriculture_249.tif,0,agriculture,14
+train,793,HSRS-SC/HSI/water/water_106.tif,4,water,39
+train,794,HSRS-SC/HSI/building/building_148.tif,1,building,18
+train,795,HSRS-SC/HSI/city building/city building_026.tif,2,city building,1
+train,796,HSRS-SC/HSI/agriculture/agriculture_290.tif,0,agriculture,293
+train,797,HSRS-SC/HSI/water/water_077.tif,4,water,693
+train,798,HSRS-SC/HSI/city building/city building_056.tif,2,city building,1
+train,799,HSRS-SC/HSI/agriculture/agriculture_396.tif,0,agriculture,5
+train,800,HSRS-SC/HSI/city building/city building_101.tif,2,city building,161
+train,801,HSRS-SC/HSI/idle region/idle region_148.tif,3,idle region,8
+train,802,HSRS-SC/HSI/water/water_212.tif,4,water,735
+train,803,HSRS-SC/HSI/idle region/idle region_144.tif,3,idle region,77
+train,804,HSRS-SC/HSI/agriculture/agriculture_424.tif,0,agriculture,3
+train,805,HSRS-SC/HSI/idle region/idle region_274.tif,3,idle region,75
+train,806,HSRS-SC/HSI/building/building_040.tif,1,building,16
+train,807,HSRS-SC/HSI/city building/city building_006.tif,2,city building,1
+train,808,HSRS-SC/HSI/agriculture/agriculture_380.tif,0,agriculture,131
+train,809,HSRS-SC/HSI/city building/city building_057.tif,2,city building,156
+train,810,HSRS-SC/HSI/idle region/idle region_025.tif,3,idle region,517
+train,811,HSRS-SC/HSI/idle region/idle region_193.tif,3,idle region,6
+train,812,HSRS-SC/HSI/building/building_046.tif,1,building,98
+train,813,HSRS-SC/HSI/building/building_011.tif,1,building,87
+train,814,HSRS-SC/HSI/idle region/idle region_140.tif,3,idle region,105
+train,815,HSRS-SC/HSI/water/water_132.tif,4,water,11
+train,816,HSRS-SC/HSI/building/building_162.tif,1,building,14
+train,817,HSRS-SC/HSI/water/water_071.tif,4,water,2
+train,818,HSRS-SC/HSI/water/water_108.tif,4,water,39
+train,819,HSRS-SC/HSI/water/water_112.tif,4,water,9
+train,820,HSRS-SC/HSI/idle region/idle region_264.tif,3,idle region,2
+train,821,HSRS-SC/HSI/agriculture/agriculture_271.tif,0,agriculture,120
+train,822,HSRS-SC/HSI/idle region/idle region_045.tif,3,idle region,529
+train,823,HSRS-SC/HSI/city building/city building_097.tif,2,city building,22
+train,824,HSRS-SC/HSI/agriculture/agriculture_442.tif,0,agriculture,74
+train,825,HSRS-SC/HSI/agriculture/agriculture_323.tif,0,agriculture,307
+train,826,HSRS-SC/HSI/agriculture/agriculture_410.tif,0,agriculture,3
+train,827,HSRS-SC/HSI/agriculture/agriculture_082.tif,0,agriculture,16
+train,828,HSRS-SC/HSI/agriculture/agriculture_158.tif,0,agriculture,5
+train,829,HSRS-SC/HSI/idle region/idle region_254.tif,3,idle region,652
+train,830,HSRS-SC/HSI/agriculture/agriculture_110.tif,0,agriculture,46
+train,831,HSRS-SC/HSI/agriculture/agriculture_025.tif,0,agriculture,197
+train,832,HSRS-SC/HSI/agriculture/agriculture_385.tif,0,agriculture,133
+train,833,HSRS-SC/HSI/agriculture/agriculture_423.tif,0,agriculture,354
+train,834,HSRS-SC/HSI/agriculture/agriculture_386.tif,0,agriculture,110
+train,835,HSRS-SC/HSI/agriculture/agriculture_464.tif,0,agriculture,51
+train,836,HSRS-SC/HSI/idle region/idle region_077.tif,3,idle region,79
+train,837,HSRS-SC/HSI/idle region/idle region_230.tif,3,idle region,634
+train,838,HSRS-SC/HSI/building/building_216.tif,1,building,139
+train,839,HSRS-SC/HSI/idle region/idle region_082.tif,3,idle region,169
+train,840,HSRS-SC/HSI/idle region/idle region_262.tif,3,idle region,2
+train,841,HSRS-SC/HSI/city building/city building_082.tif,2,city building,158
+train,842,HSRS-SC/HSI/building/building_048.tif,1,building,24
+train,843,HSRS-SC/HSI/idle region/idle region_164.tif,3,idle region,2
+train,844,HSRS-SC/HSI/agriculture/agriculture_357.tif,0,agriculture,73
+train,845,HSRS-SC/HSI/agriculture/agriculture_479.tif,0,agriculture,390
+train,846,HSRS-SC/HSI/idle region/idle region_195.tif,3,idle region,6
+train,847,HSRS-SC/HSI/agriculture/agriculture_001.tif,0,agriculture,85
+train,848,HSRS-SC/HSI/water/water_173.tif,4,water,83
+train,849,HSRS-SC/HSI/water/water_085.tif,4,water,1
+train,850,HSRS-SC/HSI/water/water_097.tif,4,water,9
+train,851,HSRS-SC/HSI/city building/city building_091.tif,2,city building,479
+train,852,HSRS-SC/HSI/building/building_061.tif,1,building,33
+train,853,HSRS-SC/HSI/agriculture/agriculture_193.tif,0,agriculture,257
+train,854,HSRS-SC/HSI/city building/city building_105.tif,2,city building,22
+train,855,HSRS-SC/HSI/city building/city building_148.tif,2,city building,495
+train,856,HSRS-SC/HSI/building/building_228.tif,1,building,451
+train,857,HSRS-SC/HSI/building/building_093.tif,1,building,5
+train,858,HSRS-SC/HSI/agriculture/agriculture_078.tif,0,agriculture,59
+train,859,HSRS-SC/HSI/water/water_072.tif,4,water,2
+train,860,HSRS-SC/HSI/building/building_045.tif,1,building,32
+train,861,HSRS-SC/HSI/building/building_053.tif,1,building,44
+train,862,HSRS-SC/HSI/agriculture/agriculture_413.tif,0,agriculture,347
+train,863,HSRS-SC/HSI/idle region/idle region_224.tif,3,idle region,6
+train,864,HSRS-SC/HSI/water/water_094.tif,4,water,9
+train,865,HSRS-SC/HSI/city building/city building_144.tif,2,city building,53
+train,866,HSRS-SC/HSI/agriculture/agriculture_411.tif,0,agriculture,3
+train,867,HSRS-SC/HSI/city building/city building_143.tif,2,city building,1
+train,868,HSRS-SC/HSI/agriculture/agriculture_164.tif,0,agriculture,248
+train,869,HSRS-SC/HSI/water/water_175.tif,4,water,84
+train,870,HSRS-SC/HSI/city building/city building_009.tif,2,city building,1
+train,871,HSRS-SC/HSI/water/water_111.tif,4,water,9
+train,872,HSRS-SC/HSI/building/building_165.tif,1,building,8
+train,873,HSRS-SC/HSI/city building/city building_138.tif,2,city building,1
+train,874,HSRS-SC/HSI/agriculture/agriculture_159.tif,0,agriculture,5
+train,875,HSRS-SC/HSI/water/water_023.tif,4,water,15
+train,876,HSRS-SC/HSI/water/water_134.tif,4,water,2
+train,877,HSRS-SC/HSI/agriculture/agriculture_342.tif,0,agriculture,116
+train,878,HSRS-SC/HSI/city building/city building_072.tif,2,city building,1
+train,879,HSRS-SC/HSI/agriculture/agriculture_124.tif,0,agriculture,233
+train,880,HSRS-SC/HSI/agriculture/agriculture_456.tif,0,agriculture,375
+train,881,HSRS-SC/HSI/agriculture/agriculture_447.tif,0,agriculture,368
+train,882,HSRS-SC/HSI/agriculture/agriculture_014.tif,0,agriculture,12
+train,883,HSRS-SC/HSI/water/water_159.tif,4,water,55
+train,884,HSRS-SC/HSI/water/water_002.tif,4,water,9
+train,885,HSRS-SC/HSI/idle region/idle region_106.tif,3,idle region,172
+train,886,HSRS-SC/HSI/city building/city building_049.tif,2,city building,1
+train,887,HSRS-SC/HSI/building/building_222.tif,1,building,140
+train,888,HSRS-SC/HSI/agriculture/agriculture_198.tif,0,agriculture,26
+train,889,HSRS-SC/HSI/idle region/idle region_236.tif,3,idle region,6
+train,890,HSRS-SC/HSI/idle region/idle region_004.tif,3,idle region,502
+train,891,HSRS-SC/HSI/agriculture/agriculture_126.tif,0,agriculture,102
+train,892,HSRS-SC/HSI/building/building_231.tif,1,building,453
+train,893,HSRS-SC/HSI/building/building_047.tif,1,building,43
+train,894,HSRS-SC/HSI/water/water_101.tif,4,water,17
+train,895,HSRS-SC/HSI/building/building_119.tif,1,building,24
+train,896,HSRS-SC/HSI/idle region/idle region_107.tif,3,idle region,574
+train,897,HSRS-SC/HSI/idle region/idle region_294.tif,3,idle region,675
+train,898,HSRS-SC/HSI/idle region/idle region_054.tif,3,idle region,165
+train,899,HSRS-SC/HSI/idle region/idle region_199.tif,3,idle region,19
+train,900,HSRS-SC/HSI/idle region/idle region_192.tif,3,idle region,6
+train,901,HSRS-SC/HSI/building/building_104.tif,1,building,109
+train,902,HSRS-SC/HSI/idle region/idle region_005.tif,3,idle region,503
+train,903,HSRS-SC/HSI/city building/city building_053.tif,2,city building,1
+train,904,HSRS-SC/HSI/building/building_006.tif,1,building,86
+val,0,HSRS-SC/HSI/building/building_150.tif,1,building,143
+val,1,HSRS-SC/HSI/building/building_106.tif,1,building,411
+val,2,HSRS-SC/HSI/idle region/idle region_093.tif,3,idle region,566
+val,3,HSRS-SC/HSI/agriculture/agriculture_077.tif,0,agriculture,217
+val,4,HSRS-SC/HSI/agriculture/agriculture_091.tif,0,agriculture,221
+val,5,HSRS-SC/HSI/agriculture/agriculture_300.tif,0,agriculture,296
+val,6,HSRS-SC/HSI/idle region/idle region_272.tif,3,idle region,658
+val,7,HSRS-SC/HSI/agriculture/agriculture_055.tif,0,agriculture,207
+val,8,HSRS-SC/HSI/idle region/idle region_053.tif,3,idle region,536
+val,9,HSRS-SC/HSI/idle region/idle region_046.tif,3,idle region,530
+val,10,HSRS-SC/HSI/idle region/idle region_196.tif,3,idle region,609
+val,11,HSRS-SC/HSI/city building/city building_088.tif,2,city building,478
+val,12,HSRS-SC/HSI/water/water_081.tif,4,water,177
+val,13,HSRS-SC/HSI/agriculture/agriculture_350.tif,0,agriculture,319
+val,14,HSRS-SC/HSI/agriculture/agriculture_156.tif,0,agriculture,247
+val,15,HSRS-SC/HSI/water/water_056.tif,4,water,691
+val,16,HSRS-SC/HSI/water/water_208.tif,4,water,183
+val,17,HSRS-SC/HSI/agriculture/agriculture_298.tif,0,agriculture,295
+val,18,HSRS-SC/HSI/agriculture/agriculture_334.tif,0,agriculture,311
+val,19,HSRS-SC/HSI/agriculture/agriculture_130.tif,0,agriculture,237
+val,20,HSRS-SC/HSI/agriculture/agriculture_191.tif,0,agriculture,255
+val,21,HSRS-SC/HSI/agriculture/agriculture_131.tif,0,agriculture,238
+val,22,HSRS-SC/HSI/agriculture/agriculture_138.tif,0,agriculture,244
+val,23,HSRS-SC/HSI/idle region/idle region_210.tif,3,idle region,619
+val,24,HSRS-SC/HSI/agriculture/agriculture_225.tif,0,agriculture,265
+val,25,HSRS-SC/HSI/building/building_191.tif,1,building,426
+val,26,HSRS-SC/HSI/idle region/idle region_026.tif,3,idle region,518
+val,27,HSRS-SC/HSI/city building/city building_095.tif,2,city building,482
+val,28,HSRS-SC/HSI/agriculture/agriculture_031.tif,0,agriculture,202
+val,29,HSRS-SC/HSI/water/water_184.tif,4,water,181
+val,30,HSRS-SC/HSI/idle region/idle region_001.tif,3,idle region,499
+val,31,HSRS-SC/HSI/idle region/idle region_035.tif,3,idle region,524
+val,32,HSRS-SC/HSI/city building/city building_096.tif,2,city building,483
+val,33,HSRS-SC/HSI/agriculture/agriculture_366.tif,0,agriculture,326
+val,34,HSRS-SC/HSI/agriculture/agriculture_278.tif,0,agriculture,284
+val,35,HSRS-SC/HSI/water/water_080.tif,4,water,696
+val,36,HSRS-SC/HSI/city building/city building_090.tif,2,city building,155
+val,37,HSRS-SC/HSI/city building/city building_035.tif,2,city building,468
+val,38,HSRS-SC/HSI/city building/city building_087.tif,2,city building,159
+val,39,HSRS-SC/HSI/agriculture/agriculture_240.tif,0,agriculture,269
+val,40,HSRS-SC/HSI/building/building_127.tif,1,building,413
+val,41,HSRS-SC/HSI/city building/city building_069.tif,2,city building,157
+val,42,HSRS-SC/HSI/city building/city building_083.tif,2,city building,159
+val,43,HSRS-SC/HSI/agriculture/agriculture_169.tif,0,agriculture,249
+val,44,HSRS-SC/HSI/agriculture/agriculture_445.tif,0,agriculture,367
+val,45,HSRS-SC/HSI/building/building_219.tif,1,building,446
+val,46,HSRS-SC/HSI/city building/city building_106.tif,2,city building,486
+val,47,HSRS-SC/HSI/idle region/idle region_088.tif,3,idle region,561
+val,48,HSRS-SC/HSI/agriculture/agriculture_072.tif,0,agriculture,214
+val,49,HSRS-SC/HSI/water/water_156.tif,4,water,715
+val,50,HSRS-SC/HSI/building/building_234.tif,1,building,456
+val,51,HSRS-SC/HSI/agriculture/agriculture_075.tif,0,agriculture,216
+val,52,HSRS-SC/HSI/city building/city building_098.tif,2,city building,154
+val,53,HSRS-SC/HSI/building/building_190.tif,1,building,148
+val,54,HSRS-SC/HSI/building/building_003.tif,1,building,142
+val,55,HSRS-SC/HSI/city building/city building_059.tif,2,city building,475
+val,56,HSRS-SC/HSI/idle region/idle region_081.tif,3,idle region,557
+val,57,HSRS-SC/HSI/city building/city building_023.tif,2,city building,460
+val,58,HSRS-SC/HSI/building/building_196.tif,1,building,430
+val,59,HSRS-SC/HSI/building/building_129.tif,1,building,414
+val,60,HSRS-SC/HSI/building/building_206.tif,1,building,435
+val,61,HSRS-SC/HSI/agriculture/agriculture_261.tif,0,agriculture,274
+val,62,HSRS-SC/HSI/city building/city building_100.tif,2,city building,485
+val,63,HSRS-SC/HSI/building/building_008.tif,1,building,143
+val,64,HSRS-SC/HSI/agriculture/agriculture_453.tif,0,agriculture,373
+val,65,HSRS-SC/HSI/building/building_204.tif,1,building,434
+val,66,HSRS-SC/HSI/idle region/idle region_125.tif,3,idle region,588
+val,67,HSRS-SC/HSI/idle region/idle region_246.tif,3,idle region,646
+val,68,HSRS-SC/HSI/agriculture/agriculture_137.tif,0,agriculture,243
+val,69,HSRS-SC/HSI/agriculture/agriculture_402.tif,0,agriculture,341
+val,70,HSRS-SC/HSI/idle region/idle region_072.tif,3,idle region,551
+val,71,HSRS-SC/HSI/idle region/idle region_209.tif,3,idle region,618
+val,72,HSRS-SC/HSI/idle region/idle region_297.tif,3,idle region,678
+val,73,HSRS-SC/HSI/water/water_210.tif,4,water,183
+val,74,HSRS-SC/HSI/idle region/idle region_024.tif,3,idle region,516
+val,75,HSRS-SC/HSI/agriculture/agriculture_019.tif,0,agriculture,192
+val,76,HSRS-SC/HSI/water/water_028.tif,4,water,175
+val,77,HSRS-SC/HSI/agriculture/agriculture_005.tif,0,agriculture,187
+val,78,HSRS-SC/HSI/agriculture/agriculture_475.tif,0,agriculture,386
+val,79,HSRS-SC/HSI/water/water_194.tif,4,water,728
+val,80,HSRS-SC/HSI/agriculture/agriculture_174.tif,0,agriculture,251
+val,81,HSRS-SC/HSI/agriculture/agriculture_319.tif,0,agriculture,304
+val,82,HSRS-SC/HSI/water/water_107.tif,4,water,703
+val,83,HSRS-SC/HSI/idle region/idle region_211.tif,3,idle region,620
+val,84,HSRS-SC/HSI/water/water_082.tif,4,water,177
+val,85,HSRS-SC/HSI/agriculture/agriculture_277.tif,0,agriculture,283
+val,86,HSRS-SC/HSI/agriculture/agriculture_381.tif,0,agriculture,333
+val,87,HSRS-SC/HSI/water/water_011.tif,4,water,682
+val,88,HSRS-SC/HSI/building/building_004.tif,1,building,142
+val,89,HSRS-SC/HSI/idle region/idle region_078.tif,3,idle region,555
+val,90,HSRS-SC/HSI/agriculture/agriculture_253.tif,0,agriculture,271
+val,91,HSRS-SC/HSI/water/water_171.tif,4,water,722
+val,92,HSRS-SC/HSI/water/water_139.tif,4,water,709
+val,93,HSRS-SC/HSI/agriculture/agriculture_118.tif,0,agriculture,229
+val,94,HSRS-SC/HSI/city building/city building_001.tif,2,city building,154
+val,95,HSRS-SC/HSI/idle region/idle region_068.tif,3,idle region,547
+val,96,HSRS-SC/HSI/agriculture/agriculture_294.tif,0,agriculture,294
+val,97,HSRS-SC/HSI/building/building_179.tif,1,building,423
+val,98,HSRS-SC/HSI/water/water_091.tif,4,water,701
+val,99,HSRS-SC/HSI/agriculture/agriculture_286.tif,0,agriculture,290
+val,100,HSRS-SC/HSI/building/building_207.tif,1,building,436
+val,101,HSRS-SC/HSI/idle region/idle region_074.tif,3,idle region,552
+val,102,HSRS-SC/HSI/building/building_122.tif,1,building,144
+val,103,HSRS-SC/HSI/building/building_215.tif,1,building,443
+val,104,HSRS-SC/HSI/city building/city building_002.tif,2,city building,155
+val,105,HSRS-SC/HSI/water/water_123.tif,4,water,707
+val,106,HSRS-SC/HSI/water/water_121.tif,4,water,706
+val,107,HSRS-SC/HSI/building/building_202.tif,1,building,433
+val,108,HSRS-SC/HSI/idle region/idle region_227.tif,3,idle region,633
+val,109,HSRS-SC/HSI/building/building_043.tif,1,building,144
+val,110,HSRS-SC/HSI/building/building_065.tif,1,building,400
+val,111,HSRS-SC/HSI/agriculture/agriculture_302.tif,0,agriculture,298
+val,112,HSRS-SC/HSI/water/water_069.tif,4,water,692
+val,113,HSRS-SC/HSI/idle region/idle region_183.tif,3,idle region,606
+val,114,HSRS-SC/HSI/building/building_103.tif,1,building,410
+val,115,HSRS-SC/HSI/city building/city building_030.tif,2,city building,463
+val,116,HSRS-SC/HSI/idle region/idle region_021.tif,3,idle region,514
+val,117,HSRS-SC/HSI/idle region/idle region_165.tif,3,idle region,599
+val,118,HSRS-SC/HSI/building/building_227.tif,1,building,450
+val,119,HSRS-SC/HSI/water/water_125.tif,4,water,178
+val,120,HSRS-SC/HSI/city building/city building_153.tif,2,city building,498
+val,121,HSRS-SC/HSI/idle region/idle region_034.tif,3,idle region,523
+val,122,HSRS-SC/HSI/building/building_218.tif,1,building,445
+val,123,HSRS-SC/HSI/building/building_184.tif,1,building,424
+val,124,HSRS-SC/HSI/idle region/idle region_104.tif,3,idle region,572
+val,125,HSRS-SC/HSI/agriculture/agriculture_283.tif,0,agriculture,288
+val,126,HSRS-SC/HSI/water/water_127.tif,4,water,178
+val,127,HSRS-SC/HSI/agriculture/agriculture_237.tif,0,agriculture,267
+val,128,HSRS-SC/HSI/idle region/idle region_276.tif,3,idle region,659
+val,129,HSRS-SC/HSI/water/water_079.tif,4,water,695
+val,130,HSRS-SC/HSI/water/water_153.tif,4,water,712
+val,131,HSRS-SC/HSI/water/water_193.tif,4,water,727
+val,132,HSRS-SC/HSI/idle region/idle region_168.tif,3,idle region,601
+val,133,HSRS-SC/HSI/idle region/idle region_089.tif,3,idle region,562
+val,134,HSRS-SC/HSI/agriculture/agriculture_441.tif,0,agriculture,364
+val,135,HSRS-SC/HSI/agriculture/agriculture_210.tif,0,agriculture,261
+val,136,HSRS-SC/HSI/building/building_116.tif,1,building,412
+val,137,HSRS-SC/HSI/agriculture/agriculture_192.tif,0,agriculture,256
+val,138,HSRS-SC/HSI/idle region/idle region_011.tif,3,idle region,506
+val,139,HSRS-SC/HSI/idle region/idle region_114.tif,3,idle region,580
+val,140,HSRS-SC/HSI/idle region/idle region_296.tif,3,idle region,677
+val,141,HSRS-SC/HSI/agriculture/agriculture_217.tif,0,agriculture,263
+val,142,HSRS-SC/HSI/agriculture/agriculture_370.tif,0,agriculture,328
+val,143,HSRS-SC/HSI/agriculture/agriculture_376.tif,0,agriculture,331
+val,144,HSRS-SC/HSI/idle region/idle region_220.tif,3,idle region,628
+val,145,HSRS-SC/HSI/agriculture/agriculture_321.tif,0,agriculture,305
+val,146,HSRS-SC/HSI/agriculture/agriculture_404.tif,0,agriculture,343
+val,147,HSRS-SC/HSI/agriculture/agriculture_476.tif,0,agriculture,387
+val,148,HSRS-SC/HSI/agriculture/agriculture_436.tif,0,agriculture,362
+val,149,HSRS-SC/HSI/agriculture/agriculture_428.tif,0,agriculture,357
+val,150,HSRS-SC/HSI/water/water_177.tif,4,water,725
+val,151,HSRS-SC/HSI/building/building_069.tif,1,building,402
+val,152,HSRS-SC/HSI/agriculture/agriculture_051.tif,0,agriculture,204
+val,153,HSRS-SC/HSI/idle region/idle region_255.tif,3,idle region,653
+val,154,HSRS-SC/HSI/agriculture/agriculture_282.tif,0,agriculture,287
+val,155,HSRS-SC/HSI/agriculture/agriculture_002.tif,0,agriculture,184
+val,156,HSRS-SC/HSI/agriculture/agriculture_133.tif,0,agriculture,240
+val,157,HSRS-SC/HSI/idle region/idle region_090.tif,3,idle region,563
+val,158,HSRS-SC/HSI/agriculture/agriculture_345.tif,0,agriculture,315
+val,159,HSRS-SC/HSI/water/water_027.tif,4,water,175
+val,160,HSRS-SC/HSI/building/building_232.tif,1,building,454
+val,161,HSRS-SC/HSI/agriculture/agriculture_363.tif,0,agriculture,323
+val,162,HSRS-SC/HSI/idle region/idle region_197.tif,3,idle region,610
+val,163,HSRS-SC/HSI/water/water_169.tif,4,water,721
+val,164,HSRS-SC/HSI/city building/city building_022.tif,2,city building,459
+val,165,HSRS-SC/HSI/idle region/idle region_198.tif,3,idle region,611
+val,166,HSRS-SC/HSI/agriculture/agriculture_403.tif,0,agriculture,342
+val,167,HSRS-SC/HSI/building/building_105.tif,1,building,148
+val,168,HSRS-SC/HSI/agriculture/agriculture_405.tif,0,agriculture,344
+val,169,HSRS-SC/HSI/agriculture/agriculture_079.tif,0,agriculture,218
+val,170,HSRS-SC/HSI/agriculture/agriculture_393.tif,0,agriculture,337
+val,171,HSRS-SC/HSI/city building/city building_137.tif,2,city building,492
+val,172,HSRS-SC/HSI/building/building_154.tif,1,building,417
+val,173,HSRS-SC/HSI/water/water_167.tif,4,water,720
+val,174,HSRS-SC/HSI/water/water_182.tif,4,water,726
+val,175,HSRS-SC/HSI/city building/city building_074.tif,2,city building,157
+val,176,HSRS-SC/HSI/agriculture/agriculture_395.tif,0,agriculture,338
+val,177,HSRS-SC/HSI/idle region/idle region_253.tif,3,idle region,651
+val,178,HSRS-SC/HSI/building/building_077.tif,1,building,405
+val,179,HSRS-SC/HSI/idle region/idle region_112.tif,3,idle region,579
+val,180,HSRS-SC/HSI/idle region/idle region_057.tif,3,idle region,538
+val,181,HSRS-SC/HSI/city building/city building_134.tif,2,city building,490
+val,182,HSRS-SC/HSI/idle region/idle region_291.tif,3,idle region,672
+val,183,HSRS-SC/HSI/building/building_195.tif,1,building,429
+val,184,HSRS-SC/HSI/agriculture/agriculture_450.tif,0,agriculture,371
+val,185,HSRS-SC/HSI/agriculture/agriculture_408.tif,0,agriculture,345
+val,186,HSRS-SC/HSI/agriculture/agriculture_365.tif,0,agriculture,325
+val,187,HSRS-SC/HSI/water/water_201.tif,4,water,731
+val,188,HSRS-SC/HSI/city building/city building_099.tif,2,city building,484
+val,189,HSRS-SC/HSI/water/water_166.tif,4,water,719
+val,190,HSRS-SC/HSI/agriculture/agriculture_367.tif,0,agriculture,327
+val,191,HSRS-SC/HSI/agriculture/agriculture_434.tif,0,agriculture,361
+val,192,HSRS-SC/HSI/agriculture/agriculture_153.tif,0,agriculture,245
+val,193,HSRS-SC/HSI/building/building_194.tif,1,building,428
+val,194,HSRS-SC/HSI/idle region/idle region_069.tif,3,idle region,548
+val,195,HSRS-SC/HSI/idle region/idle region_109.tif,3,idle region,576
+val,196,HSRS-SC/HSI/agriculture/agriculture_391.tif,0,agriculture,336
+val,197,HSRS-SC/HSI/city building/city building_043.tif,2,city building,470
+val,198,HSRS-SC/HSI/building/building_192.tif,1,building,427
+val,199,HSRS-SC/HSI/agriculture/agriculture_362.tif,0,agriculture,322
+val,200,HSRS-SC/HSI/idle region/idle region_288.tif,3,idle region,670
+val,201,HSRS-SC/HSI/water/water_172.tif,4,water,723
+val,202,HSRS-SC/HSI/agriculture/agriculture_004.tif,0,agriculture,186
+val,203,HSRS-SC/HSI/agriculture/agriculture_016.tif,0,agriculture,189
+val,204,HSRS-SC/HSI/agriculture/agriculture_311.tif,0,agriculture,302
+val,205,HSRS-SC/HSI/agriculture/agriculture_017.tif,0,agriculture,190
+val,206,HSRS-SC/HSI/water/water_187.tif,4,water,181
+val,207,HSRS-SC/HSI/building/building_177.tif,1,building,422
+test,0,HSRS-SC/HSI/agriculture/agriculture_482.tif,0,agriculture,141
+test,1,HSRS-SC/HSI/city building/city building_033.tif,2,city building,466
+test,2,HSRS-SC/HSI/idle region/idle region_044.tif,3,idle region,528
+test,3,HSRS-SC/HSI/idle region/idle region_223.tif,3,idle region,631
+test,4,HSRS-SC/HSI/building/building_084.tif,1,building,103
+test,5,HSRS-SC/HSI/building/building_186.tif,1,building,425
+test,6,HSRS-SC/HSI/water/water_018.tif,4,water,7
+test,7,HSRS-SC/HSI/building/building_133.tif,1,building,4
+test,8,HSRS-SC/HSI/idle region/idle region_010.tif,3,idle region,505
+test,9,HSRS-SC/HSI/water/water_084.tif,4,water,698
+test,10,HSRS-SC/HSI/idle region/idle region_022.tif,3,idle region,31
+test,11,HSRS-SC/HSI/idle region/idle region_023.tif,3,idle region,515
+test,12,HSRS-SC/HSI/agriculture/agriculture_215.tif,0,agriculture,35
+test,13,HSRS-SC/HSI/building/building_022.tif,1,building,4
+test,14,HSRS-SC/HSI/agriculture/agriculture_188.tif,0,agriculture,64
+test,15,HSRS-SC/HSI/water/water_048.tif,4,water,13
+test,16,HSRS-SC/HSI/idle region/idle region_251.tif,3,idle region,649
+test,17,HSRS-SC/HSI/agriculture/agriculture_340.tif,0,agriculture,71
+test,18,HSRS-SC/HSI/building/building_020.tif,1,building,4
+test,19,HSRS-SC/HSI/water/water_009.tif,4,water,13
+test,20,HSRS-SC/HSI/agriculture/agriculture_449.tif,0,agriculture,370
+test,21,HSRS-SC/HSI/city building/city building_128.tif,2,city building,10
+test,22,HSRS-SC/HSI/idle region/idle region_179.tif,3,idle region,28
+test,23,HSRS-SC/HSI/agriculture/agriculture_375.tif,0,agriculture,130
+test,24,HSRS-SC/HSI/idle region/idle region_248.tif,3,idle region,28
+test,25,HSRS-SC/HSI/agriculture/agriculture_324.tif,0,agriculture,308
+test,26,HSRS-SC/HSI/agriculture/agriculture_346.tif,0,agriculture,35
+test,27,HSRS-SC/HSI/agriculture/agriculture_197.tif,0,agriculture,258
+test,28,HSRS-SC/HSI/agriculture/agriculture_349.tif,0,agriculture,318
+test,29,HSRS-SC/HSI/idle region/idle region_225.tif,3,idle region,632
+test,30,HSRS-SC/HSI/agriculture/agriculture_045.tif,0,agriculture,4
+test,31,HSRS-SC/HSI/agriculture/agriculture_430.tif,0,agriculture,358
+test,32,HSRS-SC/HSI/city building/city building_046.tif,2,city building,473
+test,33,HSRS-SC/HSI/building/building_024.tif,1,building,4
+test,34,HSRS-SC/HSI/idle region/idle region_047.tif,3,idle region,531
+test,35,HSRS-SC/HSI/agriculture/agriculture_062.tif,0,agriculture,41
+test,36,HSRS-SC/HSI/agriculture/agriculture_360.tif,0,agriculture,128
+test,37,HSRS-SC/HSI/building/building_233.tif,1,building,455
+test,38,HSRS-SC/HSI/building/building_188.tif,1,building,132
+test,39,HSRS-SC/HSI/agriculture/agriculture_190.tif,0,agriculture,254
+test,40,HSRS-SC/HSI/agriculture/agriculture_049.tif,0,agriculture,4
+test,41,HSRS-SC/HSI/agriculture/agriculture_452.tif,0,agriculture,137
+test,42,HSRS-SC/HSI/city building/city building_150.tif,2,city building,496
+test,43,HSRS-SC/HSI/building/building_208.tif,1,building,437
+test,44,HSRS-SC/HSI/agriculture/agriculture_322.tif,0,agriculture,306
+test,45,HSRS-SC/HSI/idle region/idle region_145.tif,3,idle region,7
+test,46,HSRS-SC/HSI/idle region/idle region_147.tif,3,idle region,7
+test,47,HSRS-SC/HSI/idle region/idle region_071.tif,3,idle region,550
+test,48,HSRS-SC/HSI/agriculture/agriculture_224.tif,0,agriculture,7
+test,49,HSRS-SC/HSI/building/building_078.tif,1,building,61
+test,50,HSRS-SC/HSI/city building/city building_032.tif,2,city building,465
+test,51,HSRS-SC/HSI/water/water_042.tif,4,water,13
+test,52,HSRS-SC/HSI/agriculture/agriculture_232.tif,0,agriculture,41
+test,53,HSRS-SC/HSI/building/building_005.tif,1,building,396
+test,54,HSRS-SC/HSI/agriculture/agriculture_382.tif,0,agriculture,132
+test,55,HSRS-SC/HSI/idle region/idle region_156.tif,3,idle region,597
+test,56,HSRS-SC/HSI/agriculture/agriculture_036.tif,0,agriculture,4
+test,57,HSRS-SC/HSI/idle region/idle region_155.tif,3,idle region,54
+test,58,HSRS-SC/HSI/building/building_027.tif,1,building,4
+test,59,HSRS-SC/HSI/building/building_032.tif,1,building,4
+test,60,HSRS-SC/HSI/building/building_023.tif,1,building,4
+test,61,HSRS-SC/HSI/water/water_142.tif,4,water,82
+test,62,HSRS-SC/HSI/agriculture/agriculture_035.tif,0,agriculture,4
+test,63,HSRS-SC/HSI/building/building_226.tif,1,building,141
+test,64,HSRS-SC/HSI/agriculture/agriculture_042.tif,0,agriculture,4
+test,65,HSRS-SC/HSI/idle region/idle region_027.tif,3,idle region,519
+test,66,HSRS-SC/HSI/idle region/idle region_286.tif,3,idle region,669
+test,67,HSRS-SC/HSI/agriculture/agriculture_044.tif,0,agriculture,4
+test,68,HSRS-SC/HSI/water/water_055.tif,4,water,54
+test,69,HSRS-SC/HSI/city building/city building_045.tif,2,city building,472
+test,70,HSRS-SC/HSI/agriculture/agriculture_291.tif,0,agriculture,36
+test,71,HSRS-SC/HSI/idle region/idle region_091.tif,3,idle region,564
+test,72,HSRS-SC/HSI/agriculture/agriculture_256.tif,0,agriculture,49
+test,73,HSRS-SC/HSI/city building/city building_123.tif,2,city building,10
+test,74,HSRS-SC/HSI/agriculture/agriculture_315.tif,0,agriculture,123
+test,75,HSRS-SC/HSI/agriculture/agriculture_233.tif,0,agriculture,117
+test,76,HSRS-SC/HSI/agriculture/agriculture_414.tif,0,agriculture,348
+test,77,HSRS-SC/HSI/agriculture/agriculture_216.tif,0,agriculture,35
+test,78,HSRS-SC/HSI/water/water_128.tif,4,water,708
+test,79,HSRS-SC/HSI/idle region/idle region_137.tif,3,idle region,594
+test,80,HSRS-SC/HSI/building/building_144.tif,1,building,36
+test,81,HSRS-SC/HSI/agriculture/agriculture_039.tif,0,agriculture,4
+test,82,HSRS-SC/HSI/water/water_143.tif,4,water,710
+test,83,HSRS-SC/HSI/water/water_034.tif,4,water,58
+test,84,HSRS-SC/HSI/agriculture/agriculture_132.tif,0,agriculture,239
+test,85,HSRS-SC/HSI/city building/city building_133.tif,2,city building,10
+test,86,HSRS-SC/HSI/agriculture/agriculture_369.tif,0,agriculture,113
+test,87,HSRS-SC/HSI/idle region/idle region_030.tif,3,idle region,13
+test,88,HSRS-SC/HSI/agriculture/agriculture_037.tif,0,agriculture,4
+test,89,HSRS-SC/HSI/agriculture/agriculture_046.tif,0,agriculture,4
+test,90,HSRS-SC/HSI/idle region/idle region_159.tif,3,idle region,31
+test,91,HSRS-SC/HSI/agriculture/agriculture_012.tif,0,agriculture,188
+test,92,HSRS-SC/HSI/agriculture/agriculture_412.tif,0,agriculture,346
+test,93,HSRS-SC/HSI/agriculture/agriculture_266.tif,0,agriculture,36
+test,94,HSRS-SC/HSI/idle region/idle region_180.tif,3,idle region,28
+test,95,HSRS-SC/HSI/agriculture/agriculture_201.tif,0,agriculture,65
+test,96,HSRS-SC/HSI/water/water_010.tif,4,water,13
+test,97,HSRS-SC/HSI/agriculture/agriculture_200.tif,0,agriculture,113
+test,98,HSRS-SC/HSI/water/water_038.tif,4,water,7
+test,99,HSRS-SC/HSI/agriculture/agriculture_245.tif,0,agriculture,4
+test,100,HSRS-SC/HSI/idle region/idle region_158.tif,3,idle region,31
+test,101,HSRS-SC/HSI/agriculture/agriculture_028.tif,0,agriculture,200
+test,102,HSRS-SC/HSI/building/building_201.tif,1,building,432
+test,103,HSRS-SC/HSI/idle region/idle region_221.tif,3,idle region,629
+test,104,HSRS-SC/HSI/water/water_054.tif,4,water,54
+test,105,HSRS-SC/HSI/building/building_079.tif,1,building,61
+test,106,HSRS-SC/HSI/agriculture/agriculture_239.tif,0,agriculture,268
+test,107,HSRS-SC/HSI/building/building_181.tif,1,building,130
+test,108,HSRS-SC/HSI/agriculture/agriculture_115.tif,0,agriculture,226
+test,109,HSRS-SC/HSI/agriculture/agriculture_033.tif,0,agriculture,4
+test,110,HSRS-SC/HSI/agriculture/agriculture_265.tif,0,agriculture,275
+test,111,HSRS-SC/HSI/city building/city building_151.tif,2,city building,497
+test,112,HSRS-SC/HSI/building/building_160.tif,1,building,49
+test,113,HSRS-SC/HSI/agriculture/agriculture_003.tif,0,agriculture,185
+test,114,HSRS-SC/HSI/idle region/idle region_293.tif,3,idle region,674
+test,115,HSRS-SC/HSI/building/building_026.tif,1,building,4
+test,116,HSRS-SC/HSI/idle region/idle region_283.tif,3,idle region,666
+test,117,HSRS-SC/HSI/idle region/idle region_017.tif,3,idle region,31
+test,118,HSRS-SC/HSI/water/water_006.tif,4,water,13
+test,119,HSRS-SC/HSI/city building/city building_121.tif,2,city building,10
+test,120,HSRS-SC/HSI/city building/city building_117.tif,2,city building,10
+test,121,HSRS-SC/HSI/idle region/idle region_292.tif,3,idle region,673
+test,122,HSRS-SC/HSI/idle region/idle region_201.tif,3,idle region,613
+test,123,HSRS-SC/HSI/water/water_039.tif,4,water,7
+test,124,HSRS-SC/HSI/idle region/idle region_014.tif,3,idle region,31
+test,125,HSRS-SC/HSI/idle region/idle region_170.tif,3,idle region,602
+test,126,HSRS-SC/HSI/building/building_210.tif,1,building,439
+test,127,HSRS-SC/HSI/agriculture/agriculture_431.tif,0,agriculture,359
+test,128,HSRS-SC/HSI/building/building_229.tif,1,building,153
+test,129,HSRS-SC/HSI/building/building_113.tif,1,building,112
+test,130,HSRS-SC/HSI/water/water_041.tif,4,water,7
+test,131,HSRS-SC/HSI/agriculture/agriculture_244.tif,0,agriculture,4
+test,132,HSRS-SC/HSI/agriculture/agriculture_269.tif,0,agriculture,276
+test,133,HSRS-SC/HSI/building/building_178.tif,1,building,128
+test,134,HSRS-SC/HSI/city building/city building_141.tif,2,city building,493
+test,135,HSRS-SC/HSI/water/water_012.tif,4,water,13
+test,136,HSRS-SC/HSI/agriculture/agriculture_426.tif,0,agriculture,355
+test,137,HSRS-SC/HSI/agriculture/agriculture_440.tif,0,agriculture,363
+test,138,HSRS-SC/HSI/idle region/idle region_142.tif,3,idle region,166
+test,139,HSRS-SC/HSI/building/building_168.tif,1,building,71
+test,140,HSRS-SC/HSI/water/water_037.tif,4,water,7
+test,141,HSRS-SC/HSI/building/building_136.tif,1,building,49
+test,142,HSRS-SC/HSI/agriculture/agriculture_029.tif,0,agriculture,89
+test,143,HSRS-SC/HSI/agriculture/agriculture_421.tif,0,agriculture,352
+test,144,HSRS-SC/HSI/idle region/idle region_219.tif,3,idle region,627
+test,145,HSRS-SC/HSI/water/water_211.tif,4,water,734
+test,146,HSRS-SC/HSI/city building/city building_071.tif,2,city building,477
+test,147,HSRS-SC/HSI/building/building_153.tif,1,building,36
+test,148,HSRS-SC/HSI/building/building_220.tif,1,building,153
+test,149,HSRS-SC/HSI/water/water_013.tif,4,water,7
+test,150,HSRS-SC/HSI/water/water_155.tif,4,water,714
+test,151,HSRS-SC/HSI/agriculture/agriculture_466.tif,0,agriculture,136
+test,152,HSRS-SC/HSI/city building/city building_146.tif,2,city building,494
+test,153,HSRS-SC/HSI/agriculture/agriculture_061.tif,0,agriculture,41
+test,154,HSRS-SC/HSI/city building/city building_122.tif,2,city building,10
+test,155,HSRS-SC/HSI/building/building_132.tif,1,building,117
+test,156,HSRS-SC/HSI/agriculture/agriculture_274.tif,0,agriculture,280
+test,157,HSRS-SC/HSI/agriculture/agriculture_027.tif,0,agriculture,199
+test,158,HSRS-SC/HSI/water/water_022.tif,4,water,7
+test,159,HSRS-SC/HSI/building/building_030.tif,1,building,4
+test,160,HSRS-SC/HSI/agriculture/agriculture_067.tif,0,agriculture,58
+test,161,HSRS-SC/HSI/agriculture/agriculture_383.tif,0,agriculture,64
+test,162,HSRS-SC/HSI/agriculture/agriculture_306.tif,0,agriculture,49
+test,163,HSRS-SC/HSI/water/water_045.tif,4,water,13
+test,164,HSRS-SC/HSI/water/water_036.tif,4,water,7
+test,165,HSRS-SC/HSI/agriculture/agriculture_064.tif,0,agriculture,210
+test,166,HSRS-SC/HSI/water/water_203.tif,4,water,733
+test,167,HSRS-SC/HSI/building/building_225.tif,1,building,449
+test,168,HSRS-SC/HSI/agriculture/agriculture_231.tif,0,agriculture,41
+test,169,HSRS-SC/HSI/idle region/idle region_231.tif,3,idle region,635
+test,170,HSRS-SC/HSI/idle region/idle region_121.tif,3,idle region,167
+test,171,HSRS-SC/HSI/water/water_141.tif,4,water,82
+test,172,HSRS-SC/HSI/water/water_021.tif,4,water,685
+test,173,HSRS-SC/HSI/agriculture/agriculture_020.tif,0,agriculture,193
+test,174,HSRS-SC/HSI/building/building_087.tif,1,building,408
+test,175,HSRS-SC/HSI/agriculture/agriculture_439.tif,0,agriculture,136
+test,176,HSRS-SC/HSI/water/water_200.tif,4,water,180
+test,177,HSRS-SC/HSI/water/water_043.tif,4,water,7
+test,178,HSRS-SC/HSI/idle region/idle region_157.tif,3,idle region,31
+test,179,HSRS-SC/HSI/idle region/idle region_250.tif,3,idle region,28
+test,180,HSRS-SC/HSI/agriculture/agriculture_481.tif,0,agriculture,391
+test,181,HSRS-SC/HSI/idle region/idle region_146.tif,3,idle region,7
+test,182,HSRS-SC/HSI/idle region/idle region_118.tif,3,idle region,583
+test,183,HSRS-SC/HSI/city building/city building_119.tif,2,city building,10
+test,184,HSRS-SC/HSI/agriculture/agriculture_034.tif,0,agriculture,4
+test,185,HSRS-SC/HSI/agriculture/agriculture_235.tif,0,agriculture,28
+test,186,HSRS-SC/HSI/building/building_159.tif,1,building,419
+test,187,HSRS-SC/HSI/water/water_040.tif,4,water,7
+test,188,HSRS-SC/HSI/idle region/idle region_245.tif,3,idle region,645
+test,189,HSRS-SC/HSI/city building/city building_132.tif,2,city building,10
+test,190,HSRS-SC/HSI/agriculture/agriculture_457.tif,0,agriculture,137
+test,191,HSRS-SC/HSI/agriculture/agriculture_307.tif,0,agriculture,301
+test,192,HSRS-SC/HSI/idle region/idle region_073.tif,3,idle region,167
+test,193,HSRS-SC/HSI/agriculture/agriculture_211.tif,0,agriculture,262
+test,194,HSRS-SC/HSI/water/water_157.tif,4,water,716
+test,195,HSRS-SC/HSI/idle region/idle region_040.tif,3,idle region,164
+test,196,HSRS-SC/HSI/building/building_074.tif,1,building,403
+test,197,HSRS-SC/HSI/building/building_073.tif,1,building,101
+test,198,HSRS-SC/HSI/agriculture/agriculture_401.tif,0,agriculture,340
+test,199,HSRS-SC/HSI/water/water_089.tif,4,water,699
+test,200,HSRS-SC/HSI/water/water_044.tif,4,water,7
+test,201,HSRS-SC/HSI/city building/city building_075.tif,2,city building,10
+test,202,HSRS-SC/HSI/city building/city building_007.tif,2,city building,457
+test,203,HSRS-SC/HSI/idle region/idle region_218.tif,3,idle region,123
+test,204,HSRS-SC/HSI/building/building_031.tif,1,building,4
+test,205,HSRS-SC/HSI/building/building_211.tif,1,building,440
+test,206,HSRS-SC/HSI/agriculture/agriculture_270.tif,0,agriculture,277
+test,207,HSRS-SC/HSI/building/building_028.tif,1,building,4
+test,208,HSRS-SC/HSI/agriculture/agriculture_335.tif,0,agriculture,71
+test,209,HSRS-SC/HSI/building/building_170.tif,1,building,35
+test,210,HSRS-SC/HSI/idle region/idle region_135.tif,3,idle region,593
+test,211,HSRS-SC/HSI/building/building_180.tif,1,building,65
+test,212,HSRS-SC/HSI/agriculture/agriculture_427.tif,0,agriculture,356
+test,213,HSRS-SC/HSI/idle region/idle region_084.tif,3,idle region,559
+test,214,HSRS-SC/HSI/agriculture/agriculture_351.tif,0,agriculture,35
+test,215,HSRS-SC/HSI/idle region/idle region_002.tif,3,idle region,500
+test,216,HSRS-SC/HSI/water/water_005.tif,4,water,13
+test,217,HSRS-SC/HSI/agriculture/agriculture_026.tif,0,agriculture,198
+test,218,HSRS-SC/HSI/idle region/idle region_217.tif,3,idle region,626
+test,219,HSRS-SC/HSI/water/water_196.tif,4,water,730
+test,220,HSRS-SC/HSI/agriculture/agriculture_038.tif,0,agriculture,4
+test,221,HSRS-SC/HSI/city building/city building_116.tif,2,city building,10
+test,222,HSRS-SC/HSI/agriculture/agriculture_292.tif,0,agriculture,36
+test,223,HSRS-SC/HSI/city building/city building_058.tif,2,city building,474
+test,224,HSRS-SC/HSI/agriculture/agriculture_129.tif,0,agriculture,103
+test,225,HSRS-SC/HSI/water/water_033.tif,4,water,58
+test,226,HSRS-SC/HSI/city building/city building_124.tif,2,city building,10
+test,227,HSRS-SC/HSI/agriculture/agriculture_199.tif,0,agriculture,112
+test,228,HSRS-SC/HSI/building/building_033.tif,1,building,4
+test,229,HSRS-SC/HSI/building/building_010.tif,1,building,397
+test,230,HSRS-SC/HSI/idle region/idle region_037.tif,3,idle region,525
+test,231,HSRS-SC/HSI/agriculture/agriculture_041.tif,0,agriculture,4
+test,232,HSRS-SC/HSI/idle region/idle region_295.tif,3,idle region,676
+test,233,HSRS-SC/HSI/agriculture/agriculture_341.tif,0,agriculture,312
+test,234,HSRS-SC/HSI/city building/city building_120.tif,2,city building,10
+test,235,HSRS-SC/HSI/water/water_140.tif,4,water,82
+test,236,HSRS-SC/HSI/agriculture/agriculture_384.tif,0,agriculture,64
+test,237,HSRS-SC/HSI/idle region/idle region_055.tif,3,idle region,166
+test,238,HSRS-SC/HSI/agriculture/agriculture_128.tif,0,agriculture,236
+test,239,HSRS-SC/HSI/agriculture/agriculture_451.tif,0,agriculture,372
+test,240,HSRS-SC/HSI/building/building_209.tif,1,building,438
+test,241,HSRS-SC/HSI/water/water_017.tif,4,water,7
+test,242,HSRS-SC/HSI/agriculture/agriculture_228.tif,0,agriculture,7
+test,243,HSRS-SC/HSI/agriculture/agriculture_223.tif,0,agriculture,264
+test,244,HSRS-SC/HSI/idle region/idle region_212.tif,3,idle region,621
+test,245,HSRS-SC/HSI/building/building_021.tif,1,building,89
+test,246,HSRS-SC/HSI/idle region/idle region_153.tif,3,idle region,54
+test,247,HSRS-SC/HSI/water/water_025.tif,4,water,164
+test,248,HSRS-SC/HSI/agriculture/agriculture_448.tif,0,agriculture,369
+test,249,HSRS-SC/HSI/idle region/idle region_123.tif,3,idle region,586
+test,250,HSRS-SC/HSI/idle region/idle region_100.tif,3,idle region,570
+test,251,HSRS-SC/HSI/city building/city building_092.tif,2,city building,480
+test,252,HSRS-SC/HSI/agriculture/agriculture_052.tif,0,agriculture,205
+test,253,HSRS-SC/HSI/agriculture/agriculture_032.tif,0,agriculture,4
+test,254,HSRS-SC/HSI/water/water_092.tif,4,water,702
+test,255,HSRS-SC/HSI/building/building_115.tif,1,building,65
+test,256,HSRS-SC/HSI/city building/city building_084.tif,2,city building,10
+test,257,HSRS-SC/HSI/idle region/idle region_178.tif,3,idle region,28
+test,258,HSRS-SC/HSI/idle region/idle region_019.tif,3,idle region,512
+test,259,HSRS-SC/HSI/idle region/idle region_039.tif,3,idle region,7
+test,260,HSRS-SC/HSI/building/building_025.tif,1,building,4
+test,261,HSRS-SC/HSI/idle region/idle region_202.tif,3,idle region,614
+test,262,HSRS-SC/HSI/water/water_170.tif,4,water,180
+test,263,HSRS-SC/HSI/agriculture/agriculture_114.tif,0,agriculture,101
+test,264,HSRS-SC/HSI/city building/city building_129.tif,2,city building,10
+test,265,HSRS-SC/HSI/idle region/idle region_102.tif,3,idle region,571
+test,266,HSRS-SC/HSI/agriculture/agriculture_483.tif,0,agriculture,392
+test,267,HSRS-SC/HSI/agriculture/agriculture_120.tif,0,agriculture,61
+test,268,HSRS-SC/HSI/idle region/idle region_038.tif,3,idle region,526
+test,269,HSRS-SC/HSI/agriculture/agriculture_173.tif,0,agriculture,250
+test,270,HSRS-SC/HSI/agriculture/agriculture_467.tif,0,agriculture,383
+test,271,HSRS-SC/HSI/water/water_051.tif,4,water,13
